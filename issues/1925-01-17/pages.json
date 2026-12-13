@@ -3,7 +3,7 @@
  "version": "issue-pages/5",
  "issue": "1925-01-17",
  "publication": "afro",
- "made": "2026-12-13T19:12:09Z",
+ "made": "2026-12-13T21:11:49Z",
  "tool": "blitz 0.1.0",
  "clue_number_dash": true,
  "scans": [
@@ -89,7 +89,7 @@
       "...#..."
      ],
      "pitch": 103.0,
-     "from": "drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder))"
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder))"
     }
    ],
    "lines": 1731,
@@ -664,5 +664,8 @@
  },
  "drawn": [
   "afro-american-1925-01-17/0/[[549, 507], [1301, 504], [1299, 1197], [549, 1197]]/7x7"
+ ],
+ "provenance_only_since": [
+  "sha256:6542d4fe245ba48a80a89ce58b52a69e700483ca1bc66048f0de123b48c265c1"
  ]
 }

@@ -2,7 +2,7 @@
  "format": "issue-pairing/1",
  "version": "pair/2",
  "issue": "1925-03-21",
- "made": "2026-12-13T20:27:44Z",
+ "made": "2026-12-13T21:13:23Z",
  "tool": "blitz 0.1.0",
  "pins": "sha256:7e144eba189c1a3d5f275afe75b5e4be1152d0ca583f68065854d95feccf5c6a",
  "puzzles": [
@@ -19,7 +19,7 @@
     "1925-03-28"
    ],
    "decision": "unsolved",
-   "pinned_unsolved": "a person said to read it unsolved (Claude for the owner): 2026-12-13: the owner's rule for this batch, applied here: \"you can leave key-less puzzles unsolved; we can fill in the keys later\"; its key is added when found"
+   "pinned_unsolved": "said to read it unsolved by Claude for the owner: 2026-12-13: the owner's rule for this batch, applied here: \"you can leave key-less puzzles unsolved; we can fill in the keys later\"; its key is added when found"
   }
  ],
  "counts": {
@@ -32,8 +32,8 @@
  "inputs": {
   "1925-03-21/count.json": "sha256:b98641dd10988bcb96d65ecc556c593c3b99f149c079fea9990b98de3164189c",
   "1925-03-28/count.json": "sha256:e278ca151eb4837c7337d819e194801114fada3076e77df415ba0a3cd3fb18db",
-  "1925-03-21/pages.json": "sha256:bf9c0f9392e3494cd24741e87739fe0b33bcc767d5a9d5e5b473aa695f3c6b6f",
-  "1925-03-28/pages.json": "sha256:3844f7c0f7c4c0cc4fca01d33ee9931981c282f9e1677021473784cb5571392d",
+  "1925-03-21/pages.json": "sha256:1bfd684e85d38adba75afb26fb7ad8b3c9c17e90aab0a8c2b1a78375040798ac",
+  "1925-03-28/pages.json": "sha256:11d888f3c86dd2ff9195abd43d1a5c0d761e6cb41fad881b0d2a778161ad8916",
   "rules/harvest.json": "sha256:191fa51186dde1c6d5ca998db47542371678e41ce6b83d93cac13a1dbb23efe9",
   "rules/pins.tsv": "sha256:7e144eba189c1a3d5f275afe75b5e4be1152d0ca583f68065854d95feccf5c6a"
  }
