@@ -146,10 +146,17 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: afro-american-1925-03-07 leaf 0"
+  },
+  {
+   "at": "2026-12-13T21:48:23Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: nonstandard numbering: across numbered 1-26, downs 27-44 or sharing an across number; standard numbering does not give the printed numbers; 37 (NEE, r5c9) has no number printed in the grid; reading 2: nonstandard numbering: across numbered 1-26 in odd order (9 at r3c5, 6 at r3c9; 19 at r8c1, 17 at r8c4, 18 at r9c5), downs not starting an across get 27-44; D37 slot (r5c9) has no number printed in the grid; A5 (r3c1-3, OAT) has a number but no printed clue",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -157,7 +164,6 @@
   ],
   "waits": [
    "check labels-match: 51 clues for 52 slots; no clue for A5, A27, A29, A31, A33, A35, A36, A38, A39, A40, A42, A43; no slot for A2, A3, A4, A6, A7, A8, A9, A11, A15, A19, A23, A26",
-   "check headers-present: no Title and no Author",
    "check answers-fit: reading 1: answer not the slot's: A10, A12, A13, A14, A16, A17, A18, A20, A21, A22, A24, A25; reading 2: answer not the slot's: A10, A12, A13, A14, A16, A17, A18, A20, A21, A22, A24, A25"
   ],
   "solved_not_read": [],
@@ -178,6 +184,7 @@
    }
   ],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -299,7 +306,21 @@
    "r11c1": 43,
    "r11c7": 44
   },
-  "transcription": "sha256:cbeac5d2d73041d6063a5b0a76bebf84f1975f57b3a79cd7e3746fc5850e77e7",
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+    "source": "afroamerican puzzles.tsv heading column (the same for all sixteen)"
+   },
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either",
+    "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
+   }
+  ],
+  "transcription": "sha256:bc5db1240bafdcb3094d0909aa78e65dba4a75709c5f127fbaa31d7584a43f57",
   "inputs": {
    "readings/1.xd": "sha256:6e144a83ec4ede8ad5de73be44ba963625b6ec524582b53bfdab8e9cb977e575",
    "readings/1.doubts.tsv": "sha256:cf14fac3a518bab9c9f1229d290db679d8021299d3e43205ebdba0c41e8041f8",
@@ -309,7 +330,7 @@
    "trace.json": "sha256:e2cd8a4a7ff70ab70cf4dfc348c61d3229b6db9ceefa0c43b7325efb2ffcf174",
    "checks.json": "sha256:898dc4af13e5f0f1a58a8e195ee1d62719d782c5c9680c51aab9f39c6e6f4fb4",
    "calls.jsonl": null,
-   "../../rules/run.json": null
+   "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
  }
 }
