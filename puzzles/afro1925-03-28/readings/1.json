@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:fd04c03c0d0f948e97cdecd4076b1426ed1aeeab952c30e418ff084a5bc8c6b2"
+ },
+ "tokens": 2040733,
+ "seconds": 187.4,
+ "made": "2026-12-13T19:48:15Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2e06f8e227fa06b66fcd627d3de42adb80a8cc818039197e5f150afa8a2042a9",
+ "doubts": "sha256:6fff25b901854b2da50f17ed17cd715878bb64da163e5149217c9fc3efb3572a",
+ "notes": "# Notes\n\nGRID: 19x19 (counted 19 squares across, 19 down; printed numbers 1..115 match the numbering of the black-square pattern; pattern is 180-degree symmetric).\n\nNo printed solution for this puzzle on the page (the \"Afro's Crossword Puzzle Answer\" box below the clues is a different, earlier puzzle's answer), so every letter square is `.` and clues have no answers.\n\nHeading above the grid: \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\", recorded as Feature; no title or author printed.\n\nClues: Horizontal (67) and Vertical (67), in two columns below the grid; Vertical 1-4 sit at the bottom of the left column, 5-111 in the right column. Clue numbers are printed in a worn bold face (3/8, 6/0 hard to tell apart); they were matched to the grid's numbering, which fits the printed order exactly.\n\nLine-end hyphens removed: Es-peranto, occur-ring, house-hold, rev-erence, ex-plain.\n\nDoubtful readings (z vs s in \"blaze\", \"Frenzy\"; \"astery\") listed in doubts.tsv.\n\nSELF-CHECK: grid 19x19 rows equal length; across clues 67 = slots 67, down clues 67 = slots 67; clue numbers match grid numbering: yes; no answers to length-check (no printed solution).\n",
+ "usage": {
+  "input": 46,
+  "output": 18306,
+  "cache_read": 1946585,
+  "cache_write": 75796
+ },
+ "dollars": 1.1346,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a3ed3ca32881f25a9.jsonl): every model call's usage, at list prices"
+}

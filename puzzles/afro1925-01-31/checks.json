@@ -1,0 +1,101 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T19:48:58Z",
+ "inputs": {
+  "readings/1.xd": "sha256:b1fdfd73d73c41e5049c911dbf8143b2225814a364a0b12b309c38a58c993076",
+  "readings/2.xd": "sha256:82f40b387dc024bf0f4be525bca4aa3f6207fa8b0422be33198cab5826720a75",
+  "compare.json": "sha256:5545ee7496b3b77efacb0a5a1a2afeb45e7b2b9f74159f927988bb3287b267da",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:832c40c345879a86ec9efd209ff839772a31f49492881dbc5657346f8dbdec84",
+  "trace.json": "sha256:f23ac9f5c8a68fc331b739bbb5862786352b3465ecdbe006af8c9ed81c462aaa"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "9x10"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "23 clues for 23 slots; no clue for A11, A14, D9; no slot for A9, A12, D14"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Title and no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A13, D10, D11, D12; reading 2: answer not the slot's: A13, D10, D11, D12"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "23 clues for 23 slots; no clue for A11, A14, D9; no slot for A9, A12, D14"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A13, D10, D11, D12"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title and no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "23 clues for 23 slots; no clue for A11, A14, D9; no slot for A9, A12, D14"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A13, D10, D11, D12"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title and no Author"
+   }
+  ]
+ }
+}

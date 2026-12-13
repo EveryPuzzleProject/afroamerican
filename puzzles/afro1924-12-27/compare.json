@@ -1,0 +1,48 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T19:48:26Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:f5f0b22ce45b90023dc1f3cce9115c3f808de0bc6dd25893ced2d8d90d71a8e9",
+  "readings/2.xd": "sha256:465cfa0c1b4604c29eecdd2464f2eb0551b002cb9e9a6493f32949c2a97aaf88"
+ },
+ "counts": {
+  "values": 151,
+  "agreed": 150,
+  "differ": 1,
+  "agreement": 0.9934,
+  "by_kind": {
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 121,
+    "agreed": 121
+   },
+   "clue": {
+    "values": 28,
+    "agreed": 28
+   },
+   "header": {
+    "values": 1,
+    "agreed": 0
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "2": "Afro's Crossword Puzzle"
+   },
+   "settled": null
+  }
+ ]
+}

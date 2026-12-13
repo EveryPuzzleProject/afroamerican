@@ -3,43 +3,64 @@
  "version": "count/2",
  "issue": "1925-02-07",
  "publication": "afro",
- "made": "2026-12-13T18:41:09Z",
+ "made": "2026-12-13T19:17:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:ac188a47c64001699566f4bdfa851f7f7aee37b51f5110a0aced239e43640f3d",
-  "map.json": "sha256:173d299d6e1a03e390533011d1336dcb2c47fe4c413f69825f91d1aac097be33"
+  "pages.json": "sha256:b166ed135d13afaebe29aac6a30679f3caeb91e7d8573b25a9c9472620becd71",
+  "map.json": "sha256:5cd280a71044f751990f96d79f56c7bb3ecbf3c2ba52c44be9436b4b4aaf9683",
+  "decisions.jsonl": "sha256:eb8be1d205bd4791b3775d5b08a5d075e3d0a9dd479e146392c6b150e569fd50"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
- "puzzles": [],
- "answer_grids": [],
- "not_puzzles": [],
- "doubts": [
+ "puzzles": [
   {
+   "pid": "afro1925-02-07",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "grid": "s0-L000-g1",
    "page": "s0-L000",
-   "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' grid (numbered 1-70, about 15 wide) is printed at the top of the page, columns 2-3, under heading block b17 and above the Horizontal/Vertical clue lists in b16 and b46 (b46 continues the clues in the next column); the finder drew no grid. Solution not said in this issue (answers usually appear two weeks later in Aunt Dilsey's Puzzle Corner)."
+   "twins": [],
+   "size": "15x15",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-02-07/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+    "clues-text: 57 of 303 OCR lines start with a clue number"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal list starts in b6; Vertical list runs from b6 into b10 (next column). Grid is blank, not filled. Answers usually print two weeks later in Aunt Dilsey's Puzzle Corner.",
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   }
  ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
  "counts": {
-  "printed": 0,
+  "printed": 1,
   "by_kind": {
-   "crossword": 0,
+   "crossword": 1,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 0,
-  "letter_grid": 0,
+  "in_scope": 1,
+  "letter_grid": 1,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 0,
+   "located": 1,
    "counted": 0,
    "held": 0,
    "out": 0
   },
   "answer_grids": 0,
   "not_puzzles": 0,
-  "doubts": 1
+  "doubts": 0
  }
 }

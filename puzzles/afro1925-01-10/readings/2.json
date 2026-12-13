@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:5f9ede1b9716284089b4e3d7f1d75dfa967773500885438221ccefb80b36ba14",
+  "s2-leaf0000": "sha256:a7944c4cc791ad9440224b2ff75f623703c1193bf277fe592d40d55d4083664e"
+ },
+ "tokens": 1093692,
+ "seconds": 89.8,
+ "made": "2026-12-13T19:48:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:21dc13ad6b7e59c78bf857578a48293c6c40deda37c3a16b5828b60a5f15e1a0",
+ "doubts": "sha256:37a1acca96e697c552c2d896394891aba679772186ec5e104eed8cfdc14c1910",
+ "notes": "GRID: 8x8 (across by down), 23 black squares, no circled or shaded squares.\n\nKey used: s2-leaf0000.jpg: the \"Afro's Crossword Puzzle Answer\" list in Aunt Dilsey's Puzzle Corner (Jan 24 issue). Its heading names no date, but every entry matches this puzzle's clues and slots (1 Orator, 6 Silex, ... 22 Ax; Vertical 1 Os ... 20 So), and the crossword printed on that page is a different puzzle (John E. Cole). Letters taken from the list by number; D2 printed \"R. I.\" written RI, D4 \"Tex.\" written TEX.\n\nNumbering as printed (used for the labels):\n- Horizontal 22 \"A tool for cutting wood.\" (key: Ax) has no number in the grid; its only slot is row 3, cols 4-5 (A from ALAS, X from TEX). Labelled A22.\n- Horizontal 11 \"Self\" is printed in the across list, but there is no across slot at square 11 (row 4, col 2 is only in RE); the key lists no Horizontal 11, only Vertical 11 Ego. Left out of out.xd.\n- Usual numbering would differ (r3c4 would be 9, etc.); see the shape doubt.\n\nClue text: D5 \"bouvine\" kept as printed (misprint?). A1 printed \"1-+An\" (a stray mark before An), written \"An\". A22 ends with a period as printed.\nHeaders: the grid is headed \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\" (written as Feature, no own title). Credit line \"Submitted by A. B. Koger, 4419 Craddock avenue.\" below the grid, after a damaged prize/answers notice.\n\nSELF-CHECK: work/check.py: grid 8x8 rectangular; 26 slots, 26 clues (12 across, 14 down); every answer matches its slot length and letters at the printed number's square; no unused slots.\n",
+ "usage": {
+  "input": 26,
+  "output": 8732,
+  "cache_read": 1026257,
+  "cache_write": 58677
+ },
+ "dollars": 0.6734,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af3eaf945b5580057.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:5f9ede1b9716284089b4e3d7f1d75dfa967773500885438221ccefb80b36ba14",
+  "s2-leaf0000": "sha256:a7944c4cc791ad9440224b2ff75f623703c1193bf277fe592d40d55d4083664e"
+ },
+ "tokens": 990452,
+ "seconds": 96.5,
+ "made": "2026-12-13T19:48:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:21dc13ad6b7e59c78bf857578a48293c6c40deda37c3a16b5828b60a5f15e1a0",
+ "doubts": "sha256:3249ef1388da21737d08e3c4295d22e6eee94e8dbb160e25b33ac12eba87eaee",
+ "notes": "GRID: 8x8 (across by down), 26 slots (12 across, 14 down).\n\nKey used: s2-leaf0000.jpg: \"Afro's Crossword Puzzle Answer\" in Aunt Dilsey's Puzzle Corner (issue of Saturday, January 24). Its heading names no date, but every word (Vertical 1-20, Horizontal 1-22) fits this grid and its printed numbers exactly, including the printed-only 22 Ax; it is the only crossword answer list on that page.\n\nLetters taken from the answer list by printed number; R. I. and Tex. written without periods. Key numbers \"13\" (blotted) and \"-9\" (=19) read from order.\n\nLayout: the slot r3c4-c5 (AX, Horizontal 22) has no number printed in the grid; numbering otherwise follows the printed numbers, which differ from standard numbering after that slot.\nThe clue list prints \"11--Self\" under HORIZONTAL as well as under VERTICAL; there is no across slot at 11 (r4c2 across is one square), so the horizontal 11 is left out of out.xd. The key has no Horizontal 11.\nSingle unchecked-direction squares (r1c7, r4c4, r6c8, r7c1, r3c1, etc.) have no clue of their own in that direction, as usual.\nNo circled or shaded squares. No ? and no [unreadable].\nHeading \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\" is recorded as Feature; no puzzle title printed.\n\nSELF-CHECK: script work/check.py: 26 slots, 26 clues; every answer matches a slot's letters and length; numbering matches the printed numbers except A22 (unnumbered in print, see shape doubt).\n",
+ "usage": {
+  "input": 24,
+  "output": 9552,
+  "cache_read": 922026,
+  "cache_write": 58850
+ },
+ "dollars": 0.6698,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-abc338455f080ac96.jsonl): every model call's usage, at list prices"
+}

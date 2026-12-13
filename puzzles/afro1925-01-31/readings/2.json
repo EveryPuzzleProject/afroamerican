@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:e0e6f4450e9c927554955d172dfb58c11878a5a44d0fb21a373d212cebe7f66f",
+  "s2-leaf0000": "sha256:b9aaa4828a619a45d64e5f1943342eb0be9ca7535ba56557ff74145dfe980858"
+ },
+ "tokens": 1281386,
+ "seconds": 110.9,
+ "made": "2026-12-13T19:48:09Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:82f40b387dc024bf0f4be525bca4aa3f6207fa8b0422be33198cab5826720a75",
+ "doubts": "sha256:fd2602821b1b831f83e4f3c75fe970090cb28a317bcf36ac8a58cdad82fb04b2",
+ "notes": "GRID: 9x10 (9 across by 10 down), 32 black squares, no circled or shaded squares.\n\nKey used: s2-leaf0000.jpg: \"Last Week's Cross Word Puzzle / ANSWER\" list in Aunt Dilsey's Puzzle Corner (top left). Although printed in the 1925-02-14 issue under \"Last Week's\", every one of its 23 answers (Lieu, Boat, Oar, Nog, ... Lieutenant, Tumultuous, Aortas, Asks) fits this grid's slots and clues, so it is this puzzle's list.\n\n- The key numbers Ell as \"10.\" in the Horizontal list; the puzzle's clue and grid number it 12. Used it for the 12 Across slot (r5c7-9).\n- 19 Across: the key prints \"Sap\" (3 letters) but the slot is 4 squares. Wrote S,A,P from the key and took r10c9 = S from 4 Down TUMULTUOUS; answer SAPS. The clue \"droops\" suggests SAGS; key's letter P written as printed (misprint?).\n- Printed grid numbering is irregular: row 5 reads 8, 10, 11, 12, 14 and row 6 reads 9, 13; numbers 5 (r3c4, \"To row\") and 6 (r3c5, \"Great arteries\") are not printed in the grid at all, though their clues are listed. Clue labels use the printed numbers. Squares r5c5 and r5c9 carry no number (correctly, not word starts).\n- Heading over the grid: \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\" (a standing feature heading), recorded as Feature; no title or byline printed.\n- No words without clues. Nothing unreadable.\n\nSELF-CHECK: work/check.py over out.xd: grid 9x10 rectangular; 12 across clues / 12 across slots, 11 down clues / 11 down slots; every answer matches its slot's letters and length using the printed numbers (5, 6 placed at r3c4, r3c5); OK.\n",
+ "usage": {
+  "input": 30,
+  "output": 10975,
+  "cache_read": 1207862,
+  "cache_write": 62519
+ },
+ "dollars": 0.7738,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aecde09003bd58655.jsonl): every model call's usage, at list prices"
+}

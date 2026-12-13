@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:36be87e9e844a16d40228b3c0700c9a2519d937d9eb408ab0974260779852b05",
+  "s2-leaf0000": "sha256:6f1384f7e91d4ec6dc58af43c778020422f3a252b489759bf40d5865e3dc3408"
+ },
+ "tokens": 1014251,
+ "seconds": 101.6,
+ "made": "2026-12-13T19:48:00Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f865ef250800fa0f48fdf84f4f8ee1f4803d9ac9ec8d53b79706cfe6a634893f",
+ "doubts": "sha256:ed32c1fdd6f5fec690b1d1bcf2729ea09faeecb3212c785164d2e3bce57ab84f",
+ "notes": "GRID: 7x7 (across by down). Corners r1c1, r1c7, r7c1, r7c7 black; 12 black squares in all; diagonal-symmetric pattern.\n\nKey used: s2-leaf0000.jpg: the \"ANSWER TO LAST WEEKS CROSS-WORD PUZZLE\" list in the left column under \"AFRO'S CROSS-WORD PUZZLE\" (page dated Saturday, December 27). Its words (color, of, yacht, pearl, sue, men, cut, tea, he, pet, new, No, we, voter) fit this grid and these clues exactly; it is the only list on the page. Note the heading says \"last week's\" while the grid page is dated December 13; the content matches regardless.\n\nNumbering: every white square of the grid carries a printed number, 1 to 36, in reading order (not the usual numbering). Clue numbers are those printed numbers; the self-check uses that numbering. One-letter squares (6, 10, 13, 24, 27, 31 across; 1, 5, 18, 32, 36 down by start) have no clue.\n\nKey quirks: the list also gives tails of down words at intermediate numbers (\"8 ay\" = rest of LAY from square 8, \"11 acht\" = rest of YACHT, \"20 en\" = rest of MEN, \"29 et\" = rest of PET), and \"3 la\" for LAY. No entry for 11 across (AS); its letters come from YACHT and SUE. Two conflicts: \"7 for\" vs \"3 la\"/\"8 ay\" at r2c4 (wrote A, FAR); \"25 Mr\" vs \"14 men\"/\"20 en\" at r5c6 (wrote N, NR). Both in doubts.\n\nClue list order as printed: Horizontal 1, 7, 14, 11, 19, 16, 22, 25, 28, 32 (written here in numeric order). Vertical 30 printed as plural of 'I' with curly quotes, written straight. No title, author or byline printed.\n\nSELF-CHECK: script work/check.py: all 20 answers match their slots under the printed (every-square) numbering; 10 across clues for 10 multi-letter across slots, 10 down clues for 10 multi-letter down slots; OK.\n",
+ "usage": {
+  "input": 24,
+  "output": 10090,
+  "cache_read": 945739,
+  "cache_write": 58398
+ },
+ "dollars": 0.683,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a405fb5293b9602f5.jsonl): every model call's usage, at list prices"
+}

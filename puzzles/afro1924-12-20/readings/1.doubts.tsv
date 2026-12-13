@@ -1,0 +1,8 @@
+where	wrote	confidence	how	alternative	why
+D2	D2 (label)	likely	context	D1	misprint? clue printed as "1." but its slot is numbered 2 in the grid and the key lists "2. As"
+shape	every letter square numbered	likely	sight		grid prints a number in every letter square (1-35), not only word starts; clue numbers follow those printed numbers
+A10	NE	likely	context	NORTHEAST	key prints the full word "Northeast"; the 2 letters taken from crossing key words INFIX and ELF
+A13	PA	likely	context	PENNSYLVANIA	key prints the full word "Pennsylvania"; the 2 letters taken from crossing key words PET and PARIS
+A25	Note of the musical scale.	likely	sight	mu_ical	broken type: the s of musical is damaged
+D11	A mischievous sprite supposed to haunt hills and wild places; a dwarf.	likely	sight	no final period	final period faint at column edge
+Feature	THIS WEEK'S AFRO'S CROSSWORD PUZZLE	likely	sight	no Feature line	heading over the grid; may be a standing heading rather than a feature name

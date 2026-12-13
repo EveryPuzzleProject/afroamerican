@@ -3,43 +3,64 @@
  "version": "count/2",
  "issue": "1924-12-13",
  "publication": "afro",
- "made": "2026-12-13T18:41:09Z",
+ "made": "2026-12-13T19:17:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:4e5c361575b557c0bc1d6b8edfec7aa8bbd408b7b8fedc45514f7ae22e66d0a8",
-  "map.json": "sha256:5ff1f570878742b8c0e508c30ec3182af7f69a9b7779af7d10cd97da11f12a0e"
+  "pages.json": "sha256:4120adca16e7e946e268f603ad865d03e96b005e4912ddcf903aa011f033801c",
+  "map.json": "sha256:2eadc1b544ae181444c40329a0e9cefe17c481eaf5ea8de7907bdfa4507ddff5",
+  "decisions.jsonl": "sha256:f22df77a1e3f3828e0f53534e628b5331da2342cc01f821d55dd697e43fe7c83"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
- "puzzles": [],
- "answer_grids": [],
- "not_puzzles": [],
- "doubts": [
+ "puzzles": [
   {
+   "pid": "afro1924-12-13",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "grid": "s0-L000-g1",
    "page": "s0-L000",
-   "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' (heading block b9) prints a numbered crossword grid below its heading, upper left-center of the page (about x 440-1170, y 500-1180), with no grid drawn by the finder. Its Horizontal and Vertical clue lists sit just below the grid, inside block b1 (the OCR merged them into the page-wide block)."
+   "twins": [],
+   "size": "7x7",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1924-12-13/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+    "numbers-fit: 7 of the grid's 18 clue numbers start OCR lines in the areas named (39%, at least 40%); 7 of the 10 numbers read are start squares of the grid (70%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "7x7 grid under heading b9; Horizontal and Vertical clue lists are printed just below the grid, but the OCR merged them into the page-wide block b1. No solution pointer printed; by the paper's practice the answers run in Aunt Dilsey's Puzzle Corner about two weeks later.",
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   }
  ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
  "counts": {
-  "printed": 0,
+  "printed": 1,
   "by_kind": {
-   "crossword": 0,
+   "crossword": 1,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 0,
-  "letter_grid": 0,
+  "in_scope": 1,
+  "letter_grid": 1,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 0,
+   "located": 1,
    "counted": 0,
    "held": 0,
    "out": 0
   },
   "answer_grids": 0,
   "not_puzzles": 0,
-  "doubts": 1
+  "doubts": 0
  }
 }

@@ -1,0 +1,5 @@
+where	wrote	confidence	how	alternative	why
+cell r2c4	A	likely	context	O	key conflict: key prints "7 for" but "3 la" and "8 ay" give A; clue "a great distance" fits FAR; misprint?
+cell r5c6	N	likely	context	M	key conflict: key prints "25 Mr" but "14 men" and "20 en" give N; misprint?
+shape	standard grid	likely	sight		every white square carries a printed number (1-36), so the usual numbering does not give the printed numbers; one-letter squares have no clue
+Feature	THIS WEEK'S AFRO'S CROSSWORD PUZZLE	likely	sight	AFRO'S CROSS-WORD PUZZLE	generic column heading, may not be a feature name

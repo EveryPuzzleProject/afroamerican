@@ -39,5 +39,56 @@
    "stage": "ocr",
    "version": "ocr/4"
   }
+ },
+ "scan:afro-american-1925-01-17/0000#fit-2b09281e674cf02f": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:366087557cd65cf57cbce74d603cfe22e5224921b520b872f419592875987f5f",
+    "image": "sha256:20ff390235f7540af7e85d876b905cfb14a5f1dc49aabbb966f9f86788167a85"
+   },
+   "made": "2026-12-13T19:15:21+00:00",
+   "output": "sha256:aa536450f61dd45659fe496d52d41ce9a5196b3ec9db9751bd167a03b7e0b80d",
+   "settings": {
+    "max_pitch": 80.0,
+    "min_pitch": 15.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:afro-american-1925-01-17/0000#fit-42c62ab54a0b74f8": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:b57a9ab5009b09d47504cc5ef266a214d57841d80506a0594e82f59d5029fad3",
+    "image": "sha256:20ff390235f7540af7e85d876b905cfb14a5f1dc49aabbb966f9f86788167a85"
+   },
+   "made": "2026-12-13T19:15:21+00:00",
+   "output": "sha256:e164f00a9825180ff2acf5cbaad2ff8883890f97119b221713ea66815498df6a",
+   "settings": {
+    "max_pitch": 80.0,
+    "min_pitch": 15.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:afro-american-1925-01-17/0000#fit-db4eb6fe17020463": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:de0f1d693aa12025a6cdf3b1b8866aafe857610699cc19f9bda7213da2dbcd00",
+    "image": "sha256:20ff390235f7540af7e85d876b905cfb14a5f1dc49aabbb966f9f86788167a85"
+   },
+   "made": "2026-12-13T19:15:21+00:00",
+   "output": "sha256:3076f35b49fbedcdb5063ea8d67db871abdbb89007c7ef49ff08931f5ad3e9b7",
+   "settings": {
+    "max_pitch": 80.0,
+    "min_pitch": 15.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
  }
 }

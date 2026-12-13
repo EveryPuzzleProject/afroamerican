@@ -2,25 +2,14 @@
  "format": "issue-map/1",
  "issue": "1925-01-03",
  "publication": "afro",
- "made": "2026-12-13T18:41:03Z",
+ "made": "2026-12-13T19:15:12Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": 293343,
- "seconds": 14.0,
- "usage": {
-  "input": 8,
-  "output": 960,
-  "cache_read": 250001,
-  "cache_write": 42374
- },
- "dollars": 0.2811,
- "models": [
-  "claude-opus-5-5"
- ],
- "dollars_from": "the subagent transcript (agent-a60d703cdaf342632.jsonl): every model call's usage, at list prices",
+ "tokens": null,
+ "seconds": null,
  "inputs": {
-  "pages.json": "sha256:ee5dc30cd0ad7001ef747a1c367e96f363da1cd871d9ae8763b1fd9d7d35bf88"
+  "pages.json": "sha256:13b14594bd7a0d7afff45cac6e3e6a36b9f94b52d7497f50e3b414ce39826845"
  },
  "shown": {
   "s0-L000": {
@@ -29,24 +18,58 @@
    "source": "sha256:5f1afbc27a38a439ae8a924cc389bba6bd926dc9f356bb4d5b5be36d6fea38a3"
   }
  },
- "grids": [],
- "gridless": [],
- "doubts": [
+ "grids": [
   {
-   "page": "s0-L000",
-   "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' is printed at the top of the second column (under the Magazine Page masthead, beside Aunt Dilsey's Puzzle Corner, roughly x 500-1300, y 560-1230 in page pixels): a numbered grid of about 38 squares with black squares; its Horizontal/Vertical clue lists are block b15 directly below it. The grid finder drew no grid there."
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b5"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Home-made grid with numbered squares (numbers run to about 38). Horizontal and Vertical clue lists are in b5, below the grid; b5 also runs on into the 'Marriage and Happiness' article. Prize offer under the grid (b4); answers presumably in a later issue's Aunt Dilsey's corner.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "15 of 169 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.333,
+     "share_valid": 0.417,
+     "says": "5 of the grid's 15 clue numbers start OCR lines in the areas named (33%, at least 40%); 5 of the 12 numbers read are start squares of the grid (42%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
   }
  ],
- "notes": "No grids were found by the finder on this page. The one crossword (grid missed, see doubts) has its clues in b15 (Horizontal and Vertical). Aunt Dilsey's Puzzle Corner (in b1) prints last week's prize winners and 'ANSWER TO LAST WEEK'S PUZZLE' as a word list by clue number (Horizontal/Vertical), not a grid.",
+ "gridless": [],
+ "doubts": [],
+ "notes": "Aunt Dilsey's Puzzle Corner (in b1) prints the answers to last week's puzzle as a word list, not a grid; the answer-heading pointers belong to that list, not to this week's grid.",
  "counts": {
-  "grids": 0,
+  "grids": 1,
   "gridless": 0,
-  "doubts": 1,
-  "links": 0,
-  "links_failed": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 2,
   "repeats": 0,
   "repeats_refused": 0,
-  "by_kind": {}
+  "by_kind": {
+   "crossword": 1
+  }
  }
 }

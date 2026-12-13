@@ -1,0 +1,362 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "afro1925-01-31",
+ "publication": "afro",
+ "issue": "1925-01-31",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 9,
+  "rows": 10
+ },
+ "title_printed": "This Week's Afro's Crossword Puzzle",
+ "pages": [
+  {
+   "source": "scan:afro-american-1925-01-31",
+   "scan": "afro-american-1925-01-31",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    617,
+    540,
+    1248,
+    1226
+   ],
+   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x9",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:afro-american-1925-01-31",
+   "scan": "afro-american-1925-01-31",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    518,
+    467,
+    2127,
+    4041
+   ],
+   "area_from": "OCR text blocks b5 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b5"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:afro-american-1925-02-14",
+   "scan": "afro-american-1925-02-14",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "form": "word list",
+   "area_from": "no area: a list of words, not a grid, named by the era rule",
+   "how": "the era rule (rules/harvest.json keys: answers printed as a list of words 2 issue(s) later, not a solved grid); no pattern can fit a list, so the readers check it is this puzzle's"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:435a13edcdfc70d4a9da5b03a8f215ab29c91264b0082c5aa50aa89864a90f58",
+  "map_json": "sha256:7e231501ef5d2dc80db529fd053cf97597525a3ef2c51a24729dceefc0bba476",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-01-31/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+   "clues-text: 14 of 620 OCR lines start with a clue number"
+  ],
+  "link_confirmed": {
+   "by": "Claude for the owner",
+   "at": "2026-12-13T19:17:27Z"
+  },
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1925-01-31/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:15:12Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 14 of 620 OCR lines start with a clue number); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:15:25Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-02-14 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:18:38Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-01-31/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page; clues-text: 14 of 620 OCR lines start with a clue number); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:20:29Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-02-14 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:48:09Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T19:48:09Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T19:48:53Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "114 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T19:48:58Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 17, loose 5, page only 1; squares grid loose, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:48:58Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:48:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: printed numbers are not in the usual order (10,11,12,14 on row 5, 9 and 13 on row 6) and squares for A5 and D6 (r3c4, r3c5) carry no printed number; usual numbering does not give the printed numbers; reading 2: printed grid numbers are out of order and 5 and 6 are not printed in the grid; usual numbering does not give the printed numbers",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: printed numbers are not in the usual order (10,11,12,14 on row 5, 9 and 13 on row 6) and squares for A5 and D6 (r3c4, r3c5) carry no printed number; usual numbering does not give the printed numbers; reading 2: printed grid numbers are out of order and 5 and 6 are not printed in the grid; usual numbering does not give the printed numbers"
+  ],
+  "waits": [
+   "clue:D12: the readings differ (not adjudicated)",
+   "check labels-match: 23 clues for 23 slots; no clue for A11, A14, D9; no slot for A9, A12, D14",
+   "check answers-fit: reading 1: answer not the slot's: A13, D10, D11, D12; reading 2: answer not the slot's: A13, D10, D11, D12",
+   "no box on the page for 1 clue(s): D15"
+  ],
+  "solved_not_read": [
+   "cell:r10c9",
+   "clue:A12",
+   "clue:A19"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D12"
+  ],
+  "doubts": [
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "SAPS",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "SAGS",
+    "why": "misprint? key prints 'Sap' (3 letters) for a 4-square slot; last letter S taken from D4 TUMULTUOUS in the key"
+   },
+   {
+    "value": "cell:r10c9",
+    "reading": 1,
+    "where": "cell r10c9",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "A19 key word 'Sap' too short; letter from D4 key only"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 1,
+    "where": "A12",
+    "wrote": "ELL",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key lists 'Ell' under number 10, not 12 (misprint?); matched to A12 by its clue and crossings"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "numbering",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed numbers are not in the usual order (10,11,12,14 on row 5, 9 and 13 on row 6) and squares for A5 and D6 (r3c4, r3c5) carry no printed number; usual numbering does not give the printed numbers"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Title",
+    "why": "heading over grid may be a standing feature head rather than a title"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 1,
+    "where": "D12",
+    "wrote": "One-half of an em (a printer's measure",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "no closing parenthesis printed"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "Military officer next to captain.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "without final period",
+    "why": "faint period"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 2,
+    "where": "A19",
+    "wrote": "SAPS",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "SAGS",
+    "why": "misprint? key prints \"Sap\" (3 letters) for a 4-square slot; clue \"droops\" suggests SAGS"
+   },
+   {
+    "value": "cell:r10c8",
+    "reading": 2,
+    "where": "cell r10c8",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "G",
+    "why": "misprint? key \"Sap\" clearly P; clue \"droops\" fits G"
+   },
+   {
+    "value": "cell:r10c9",
+    "reading": 2,
+    "where": "cell r10c9",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "not in across key \"Sap\"; taken from 4 Down TUMULTUOUS"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed grid numbers are out of order and 5 and 6 are not printed in the grid; usual numbering does not give the printed numbers"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "standing page heading over the grid; may be read as title instead"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D15",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c4": 2,
+   "r1c6": 3,
+   "r1c9": 4,
+   "r3c4": 5,
+   "r3c5": 6,
+   "r4c4": 7,
+   "r5c1": 8,
+   "r5c2": 9,
+   "r5c3": 10,
+   "r5c7": 11,
+   "r5c8": 12,
+   "r6c1": 13,
+   "r6c7": 14,
+   "r7c4": 15,
+   "r7c6": 16,
+   "r8c4": 17,
+   "r10c1": 18,
+   "r10c6": 19
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+    "source": "afroamerican puzzles.tsv heading column (the same for all sixteen)"
+   },
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either",
+    "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
+   }
+  ],
+  "transcription": "sha256:9b72475fa61d8a6c063819835a4f160a0344c95b1a834fa86eae6d8d570e6724",
+  "inputs": {
+   "readings/1.xd": "sha256:b1fdfd73d73c41e5049c911dbf8143b2225814a364a0b12b309c38a58c993076",
+   "readings/1.doubts.tsv": "sha256:30cfedfe9e07a91fb0d61df80c6c301bd40b5e6d37479b5e0e090409c9b786f7",
+   "readings/2.xd": "sha256:82f40b387dc024bf0f4be525bca4aa3f6207fa8b0422be33198cab5826720a75",
+   "readings/2.doubts.tsv": "sha256:fd2602821b1b831f83e4f3c75fe970090cb28a317bcf36ac8a58cdad82fb04b2",
+   "compare.json": "sha256:5545ee7496b3b77efacb0a5a1a2afeb45e7b2b9f74159f927988bb3287b267da",
+   "trace.json": "sha256:f23ac9f5c8a68fc331b739bbb5862786352b3465ecdbe006af8c9ed81c462aaa",
+   "checks.json": "sha256:26111b218eb5c63374a5b7dc125170a86dbbfc1a102df7213df60722a5075ed7",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
+  }
+ }
+}

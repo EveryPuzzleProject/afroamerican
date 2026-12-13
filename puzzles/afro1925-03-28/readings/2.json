@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:fd04c03c0d0f948e97cdecd4076b1426ed1aeeab952c30e418ff084a5bc8c6b2"
+ },
+ "tokens": 1804818,
+ "seconds": 154.9,
+ "made": "2026-12-13T19:48:16Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b42c68ce8651c014d6cc887698e0a7185405f927ff421e9ee9e84b599603da40",
+ "doubts": "sha256:3d1c382c3534c6bc209bc48e3989e552ddd249ba9c5e199067e2ca62cb163d7c",
+ "notes": "GRID: 19x19 (counted from the printed grid: 19 squares across row 1, 19 rows), 115 numbered squares, rotationally symmetric.\n\n- No printed solution for this puzzle: every letter square is `.`. The \"Afro's Crossword Puzzle Answer\" grid printed below the clues on this page is not used (task: no solution page found; it is presumably a previous week's answer).\n- Heading over the grid: \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\"; put as Feature. No title or author printed.\n- Clue lists headed \"Horizontal.\" and \"Vertical.\" Down 1-4 sit at the foot of the left column, the rest in the right column.\n- Several printed clue numbers are blurred (e.g. 103 reads like 102/108, 113 like 118); numbers were taken from the grid's numbering, which matches the list order exactly.\n- In this worn bold face z prints like s (horizontal, Frenzy, blaze).\n- No special squares; no unclued words.\n\nSELF-CHECK: grid numbering (script over out.xd) gives 67 across and 67 down slots, matching the 67 across and 67 down clue numbers in order; no answers to length-check (no solution printed).\n",
+ "usage": {
+  "input": 40,
+  "output": 16138,
+  "cache_read": 1713164,
+  "cache_write": 75476
+ },
+ "dollars": 1.0429,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7947235ad408b24b.jsonl): every model call's usage, at list prices"
+}

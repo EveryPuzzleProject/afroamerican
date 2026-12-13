@@ -3,48 +3,71 @@
  "version": "count/2",
  "issue": "1924-12-20",
  "publication": "afro",
- "made": "2026-12-13T18:41:09Z",
+ "made": "2026-12-13T19:17:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:7650f641b6576034e160da81be4638b6147c46bb746982af1bc111a06c8909a2",
-  "map.json": "sha256:d0d7143722d15bd4b78f2ffcebb1ca018fa4bafb1ea6150896e25b212158bf55"
+  "pages.json": "sha256:650afdc7dcc674d05b2b8c4de188ba605c9a337b5cb9ffb22a7555a768b8689e",
+  "map.json": "sha256:af76f06fc9c81e35595fda0f1a7adca84ab773f1eeb3f8a70b0461fbe79288e7",
+  "decisions.jsonl": "sha256:8114725cdd11a1a7617ec4911c679cb503d49571e2ac5c18a7b1987a800661d3"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
- "puzzles": [],
+ "puzzles": [
+  {
+   "pid": "afro1924-12-20",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "7x7",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1924-12-20/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+    "clues-text: 15 of 332 OCR lines start with a clue number",
+    "numbers-fit: 8 of the grid's 15 clue numbers start OCR lines in the areas named (53%, at least 40%); 8 of the 13 numbers read are start squares of the grid (62%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "The finder's box (7x7) covers the whole printed grid, which looks about 9 squares wide; the Horizontal/Vertical lists are printed under the grid and fall inside the large block b3 with the left column's text. The 'answers to the Puzzle' pointer is the line under the grid asking readers to send answers to the Puzzle Editor, not a solution pointer; by this paper's practice the answers run in Aunt Dilsey's Puzzle Corner about two weeks later.",
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
+  }
+ ],
  "answer_grids": [],
  "not_puzzles": [],
  "doubts": [
   {
    "page": "s0-L000",
    "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' grid (numbered squares, about 13 wide) is printed top centre under its heading (b10, above b20); its Horizontal/Vertical clue lists sit below the grid, inside block b3's clue lines (1-31). The finder drew no grid."
-  },
-  {
-   "page": "s0-L000",
-   "what": "grid missed",
-   "why": "A small solved answer grid is printed in Aunt Dilsey's Puzzle Corner (left column, below the honorable mentions, inside b3's area): the answers to the puzzle of two weeks before. The finder drew no grid."
+   "why": "A small solved answer grid (5 rows, letters in the squares) is printed in Aunt Dilsey's Puzzle Corner, left column below the honorable mentions (inside b3's area): the answers to an earlier puzzle. The finder drew no grid there."
   }
  ],
  "counts": {
-  "printed": 0,
+  "printed": 1,
   "by_kind": {
-   "crossword": 0,
+   "crossword": 1,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 0,
-  "letter_grid": 0,
+  "in_scope": 1,
+  "letter_grid": 1,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 0,
+   "located": 1,
    "counted": 0,
    "held": 0,
    "out": 0
   },
   "answer_grids": 0,
   "not_puzzles": 0,
-  "doubts": 2
+  "doubts": 1
  }
 }

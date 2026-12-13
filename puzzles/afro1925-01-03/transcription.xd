@@ -1,0 +1,33 @@
+Feature: THIS WEEK'S AFRO'S CROSSWORD PUZZLE
+
+
+END#RAM
+N#A#A#O
+HAMPTON
+AT###AS
+NEWPORT
+C#E#A#E
+EYE#TAR
+
+
+A1. Extreme limit or terminal point of anything. ~ END
+A4. Male sheep ~ RAM
+A11. A school in Virginia ~ HAMPTON
+A18. Preposition ~ AT
+A20. Like, or proportionate to ~ AS
+A22. A summer resort in Rhode Island ~ NEWPORT
+A33. Part of the body ~ EYE
+A36. A thick black oily substance distilled from pine or fir trees. ~ TAR
+
+D1. To make higher or greater in degree. ~ ENHANCE
+D3. A barrier used to stop the flof of water. ~ RAT
+D4. A rodent ~ MONSTER
+D6. --Extraordinary in number or size ~ ATE
+D12. Past tense of eat ~ OAT
+D16. Used t opropel a boat ~ OAR
+D24. Small ~ WEE
+D26. Grassy plant, the grain of which is used for food. ~ OAT
+
+
+Publication rule: no Title: the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own (rules/run.json headers_not_printed; afroamerican puzzles.tsv heading column (the same for all sixteen))
+Publication rule: no Author: the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either (rules/run.json headers_not_printed; afroamerican puzzles.tsv credit column (empty for 12 of 16))

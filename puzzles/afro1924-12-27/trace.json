@@ -1,0 +1,1406 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-13T19:48:32Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:f5f0b22ce45b90023dc1f3cce9115c3f808de0bc6dd25893ced2d8d90d71a8e9",
+  "readings/2.xd": "sha256:465cfa0c1b4604c29eecdd2464f2eb0551b002cb9e9a6493f32949c2a97aaf88",
+  "puzzle.json#pages": "sha256:2455c2a329cacee75bb7b47ef66040f20defc7709bf75a31d49b258cb06658db"
+ },
+ "pages": {
+  "afro-american-1924-12-27/0": "ocr record ocr/4 825e4659bda5"
+ },
+ "counts": {
+  "clues": {
+   "tight": 27,
+   "loose": 1,
+   "page": 0
+  },
+  "headers": {
+   "tight": 0,
+   "loose": 1,
+   "page": 0
+  },
+  "squares": {
+   "grid": "loose",
+   "solution": "page"
+  }
+ },
+ "seconds": 5.37,
+ "values": {
+  "clue:A1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      594,
+      1332,
+      833,
+      1355
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-The reverse of pets.",
+   "aligned_text": "1 The reverse of pets.",
+   "tightness": "tight"
+  },
+  "clue:A5": {
+   "status": "high",
+   "score": 0.981,
+   "margin": 0.581,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      589,
+      1345,
+      956,
+      1390
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "b-The preventable cause of a half | billion dollars' yearly waste.",
+   "aligned_text": "5 The preventable cause of a half billion dollars' yearly waste.",
+   "tightness": "tight"
+  },
+  "clue:A9": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.429,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      591,
+      1389,
+      722,
+      1411
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9-Prudence.",
+   "aligned_text": "9 Prudence.",
+   "tightness": "tight"
+  },
+  "clue:A10": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.356,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      583,
+      1407,
+      875,
+      1433
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-It \"makethf… man.\"",
+   "aligned_text": "10 It \"maketh a full man.\"",
+   "tightness": "tight"
+  },
+  "clue:A14": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      585,
+      1427,
+      770,
+      1446
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14-A conjunction.",
+   "aligned_text": "14 A conjunction.",
+   "tightness": "tight"
+  },
+  "clue:A15": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.73,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      583,
+      1450,
+      952,
+      1489
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15-An exclamation (usually of ap- | proval.)",
+   "aligned_text": "15 An exclamation (usually of approval.)",
+   "tightness": "tight"
+  },
+  "clue:A16": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.524,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      584,
+      1485,
+      797,
+      1507
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16-What fire leaves.",
+   "aligned_text": "16 What fire leaves.",
+   "tightness": "tight"
+  },
+  "clue:A17": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      583,
+      1500,
+      776,
+      1523
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "17-Unless (Latin.)",
+   "aligned_text": "17 Unless (Latin.)",
+   "tightness": "tight"
+  },
+  "clue:A18": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.475,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      584,
+      1517,
+      694,
+      1537
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-Behcld.",
+   "aligned_text": "18 Behold.",
+   "tightness": "tight"
+  },
+  "clue:A19": {
+   "status": "doubtful",
+   "score": 0.818,
+   "margin": 0.682,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      582,
+      1531,
+      814,
+      1559
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    },
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      801,
+      1530,
+      955,
+      1558
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19-Abbreviation | of | a.flower-like",
+   "aligned_text": "19 Abbreviation of a flower-like feminine name.",
+   "tightness": "loose"
+  },
+  "clue:A20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      585,
+      1567,
+      737,
+      1590
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-Strengthen.",
+   "aligned_text": "20 Strengthen.",
+   "tightness": "tight"
+  },
+  "clue:A23": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.684,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      585,
+      1586,
+      945,
+      1609
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "23-The opposite of thoughtlessness.",
+   "aligned_text": "23 The opposite of thoughtlessness.",
+   "tightness": "tight"
+  },
+  "clue:A24": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      585,
+      1604,
+      715,
+      1624
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24-Conserve.",
+   "aligned_text": "24 Conserve.",
+   "tightness": "tight"
+  },
+  "clue:A25": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.652,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      585,
+      1620,
+      814,
+      1639
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "25—Anmated existence.",
+   "aligned_text": "25 Anmated existence.",
+   "tightness": "tight"
+  },
+  "clue:D1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      987,
+      1319,
+      1075,
+      1342
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-Thus.",
+   "aligned_text": "1 Thus.",
+   "tightness": "tight"
+  },
+  "clue:D2": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      989,
+      1336,
+      1102,
+      1358
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-Stepped.",
+   "aligned_text": "2 Stepped.",
+   "tightness": "tight"
+  },
+  "clue:D3": {
+   "status": "high",
+   "score": 0.989,
+   "margin": 0.866,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      987,
+      1349,
+      1353,
+      1390
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "--A type style frequently used for | calling cards. (Abbr.)",
+   "aligned_text": "3 A type style frequently used for calling cards. (Abbr.)",
+   "tightness": "tight"
+  },
+  "clue:D4": {
+   "status": "high",
+   "score": 0.982,
+   "margin": 0.743,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      988,
+      1381,
+      1351,
+      1442
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4The first initials of the man who | said \"There's one boen every min- | ute.\"",
+   "aligned_text": "4 The first initials of the man who said \"There's one born every minute.\"",
+   "tightness": "tight"
+  },
+  "clue:D5": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.778,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      988,
+      1429,
+      1349,
+      1467
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-Comes after \"Fe, Fi\" in the nur- | sery rhyme.",
+   "aligned_text": "5 Comes after \"Fe, Fi\" in the nursery rhyme.",
+   "tightness": "tight"
+  },
+  "clue:D6": {
+   "status": "high",
+   "score": 0.981,
+   "margin": 0.735,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      990,
+      1462,
+      1350,
+      1497
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6--The first and last letters of an | informal note cf indebtedness.",
+   "aligned_text": "6 The first and last letters of an informal note of indebtedness.",
+   "tightness": "tight"
+  },
+  "clue:D7": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.44,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      989,
+      1493,
+      1349,
+      1512
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7-The present tense of R. G. Dun.",
+   "aligned_text": "7 The present tense of R. G. Dun.",
+   "tightness": "tight"
+  },
+  "clue:D8": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.467,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      985,
+      1505,
+      1247,
+      1529
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8—A, short interrogatory.",
+   "aligned_text": "8 A short interrogatory.",
+   "tightness": "tight"
+  },
+  "clue:D10": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.444,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      973,
+      1523,
+      1102,
+      1542
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-Mistake",
+   "aligned_text": "10 Mistake",
+   "tightness": "tight"
+  },
+  "clue:D11": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      977,
+      1535,
+      1101,
+      1560
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11-To link.",
+   "aligned_text": "11 To link.",
+   "tightness": "tight"
+  },
+  "clue:D12": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.548,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      979,
+      1551,
+      1291,
+      1574
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12-The comparative of. \"icy.\"",
+   "aligned_text": "12 The comparative of \"icy.\"",
+   "tightness": "tight"
+  },
+  "clue:D13": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.625,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      980,
+      1568,
+      1125,
+      1591
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "13-Ingenuous.",
+   "aligned_text": "13 Ingenuous.",
+   "tightness": "tight"
+  },
+  "clue:D21": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.724,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      981,
+      1584,
+      1331,
+      1607
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "21-A Biblical given name (male).",
+   "aligned_text": "21 A Biblical given name (male).",
+   "tightness": "tight"
+  },
+  "clue:D22": {
+   "status": "high",
+   "score": 0.97,
+   "margin": 0.913,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      979,
+      1599,
+      1351,
+      1639
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22-A character | music indicating | pitch.",
+   "aligned_text": "22 A character in music indicating pitch.",
+   "tightness": "tight"
+  },
+  "header:Feature": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-27/0",
+     "box": [
+      798,
+      445,
+      1470,
+      487
+     ],
+     "scan": "afro-american-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "aligned_text": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "tightness": "loose"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "loose",
+   "page": {
+    "scan": "afro-american-1924-12-27",
+    "leaf": 0
+   },
+   "black_mismatches": null,
+   "from": "the grid's area in puzzle.json, divided evenly; no puzzle grid of 11x11 in layout stage layout/10 9f64bed43b78",
+   "cells": {
+    "r1c1": [
+     743,
+     507,
+     818,
+     575
+    ],
+    "r1c2": [
+     818,
+     507,
+     893,
+     575
+    ],
+    "r1c3": [
+     893,
+     507,
+     967,
+     575
+    ],
+    "r1c4": [
+     967,
+     507,
+     1042,
+     575
+    ],
+    "r1c5": [
+     1042,
+     507,
+     1117,
+     575
+    ],
+    "r1c6": [
+     1117,
+     507,
+     1192,
+     575
+    ],
+    "r1c7": [
+     1192,
+     507,
+     1267,
+     575
+    ],
+    "r1c8": [
+     1267,
+     507,
+     1342,
+     575
+    ],
+    "r1c9": [
+     1342,
+     507,
+     1416,
+     575
+    ],
+    "r1c10": [
+     1416,
+     507,
+     1491,
+     575
+    ],
+    "r1c11": [
+     1491,
+     507,
+     1566,
+     575
+    ],
+    "r2c1": [
+     743,
+     575,
+     818,
+     644
+    ],
+    "r2c2": [
+     818,
+     575,
+     893,
+     644
+    ],
+    "r2c3": [
+     893,
+     575,
+     967,
+     644
+    ],
+    "r2c4": [
+     967,
+     575,
+     1042,
+     644
+    ],
+    "r2c5": [
+     1042,
+     575,
+     1117,
+     644
+    ],
+    "r2c6": [
+     1117,
+     575,
+     1192,
+     644
+    ],
+    "r2c7": [
+     1192,
+     575,
+     1267,
+     644
+    ],
+    "r2c8": [
+     1267,
+     575,
+     1342,
+     644
+    ],
+    "r2c9": [
+     1342,
+     575,
+     1416,
+     644
+    ],
+    "r2c10": [
+     1416,
+     575,
+     1491,
+     644
+    ],
+    "r2c11": [
+     1491,
+     575,
+     1566,
+     644
+    ],
+    "r3c1": [
+     743,
+     644,
+     818,
+     712
+    ],
+    "r3c2": [
+     818,
+     644,
+     893,
+     712
+    ],
+    "r3c3": [
+     893,
+     644,
+     967,
+     712
+    ],
+    "r3c4": [
+     967,
+     644,
+     1042,
+     712
+    ],
+    "r3c5": [
+     1042,
+     644,
+     1117,
+     712
+    ],
+    "r3c6": [
+     1117,
+     644,
+     1192,
+     712
+    ],
+    "r3c7": [
+     1192,
+     644,
+     1267,
+     712
+    ],
+    "r3c8": [
+     1267,
+     644,
+     1342,
+     712
+    ],
+    "r3c9": [
+     1342,
+     644,
+     1416,
+     712
+    ],
+    "r3c10": [
+     1416,
+     644,
+     1491,
+     712
+    ],
+    "r3c11": [
+     1491,
+     644,
+     1566,
+     712
+    ],
+    "r4c1": [
+     743,
+     712,
+     818,
+     780
+    ],
+    "r4c2": [
+     818,
+     712,
+     893,
+     780
+    ],
+    "r4c3": [
+     893,
+     712,
+     967,
+     780
+    ],
+    "r4c4": [
+     967,
+     712,
+     1042,
+     780
+    ],
+    "r4c5": [
+     1042,
+     712,
+     1117,
+     780
+    ],
+    "r4c6": [
+     1117,
+     712,
+     1192,
+     780
+    ],
+    "r4c7": [
+     1192,
+     712,
+     1267,
+     780
+    ],
+    "r4c8": [
+     1267,
+     712,
+     1342,
+     780
+    ],
+    "r4c9": [
+     1342,
+     712,
+     1416,
+     780
+    ],
+    "r4c10": [
+     1416,
+     712,
+     1491,
+     780
+    ],
+    "r4c11": [
+     1491,
+     712,
+     1566,
+     780
+    ],
+    "r5c1": [
+     743,
+     780,
+     818,
+     849
+    ],
+    "r5c2": [
+     818,
+     780,
+     893,
+     849
+    ],
+    "r5c3": [
+     893,
+     780,
+     967,
+     849
+    ],
+    "r5c4": [
+     967,
+     780,
+     1042,
+     849
+    ],
+    "r5c5": [
+     1042,
+     780,
+     1117,
+     849
+    ],
+    "r5c6": [
+     1117,
+     780,
+     1192,
+     849
+    ],
+    "r5c7": [
+     1192,
+     780,
+     1267,
+     849
+    ],
+    "r5c8": [
+     1267,
+     780,
+     1342,
+     849
+    ],
+    "r5c9": [
+     1342,
+     780,
+     1416,
+     849
+    ],
+    "r5c10": [
+     1416,
+     780,
+     1491,
+     849
+    ],
+    "r5c11": [
+     1491,
+     780,
+     1566,
+     849
+    ],
+    "r6c1": [
+     743,
+     849,
+     818,
+     917
+    ],
+    "r6c2": [
+     818,
+     849,
+     893,
+     917
+    ],
+    "r6c3": [
+     893,
+     849,
+     967,
+     917
+    ],
+    "r6c4": [
+     967,
+     849,
+     1042,
+     917
+    ],
+    "r6c5": [
+     1042,
+     849,
+     1117,
+     917
+    ],
+    "r6c6": [
+     1117,
+     849,
+     1192,
+     917
+    ],
+    "r6c7": [
+     1192,
+     849,
+     1267,
+     917
+    ],
+    "r6c8": [
+     1267,
+     849,
+     1342,
+     917
+    ],
+    "r6c9": [
+     1342,
+     849,
+     1416,
+     917
+    ],
+    "r6c10": [
+     1416,
+     849,
+     1491,
+     917
+    ],
+    "r6c11": [
+     1491,
+     849,
+     1566,
+     917
+    ],
+    "r7c1": [
+     743,
+     917,
+     818,
+     986
+    ],
+    "r7c2": [
+     818,
+     917,
+     893,
+     986
+    ],
+    "r7c3": [
+     893,
+     917,
+     967,
+     986
+    ],
+    "r7c4": [
+     967,
+     917,
+     1042,
+     986
+    ],
+    "r7c5": [
+     1042,
+     917,
+     1117,
+     986
+    ],
+    "r7c6": [
+     1117,
+     917,
+     1192,
+     986
+    ],
+    "r7c7": [
+     1192,
+     917,
+     1267,
+     986
+    ],
+    "r7c8": [
+     1267,
+     917,
+     1342,
+     986
+    ],
+    "r7c9": [
+     1342,
+     917,
+     1416,
+     986
+    ],
+    "r7c10": [
+     1416,
+     917,
+     1491,
+     986
+    ],
+    "r7c11": [
+     1491,
+     917,
+     1566,
+     986
+    ],
+    "r8c1": [
+     743,
+     986,
+     818,
+     1054
+    ],
+    "r8c2": [
+     818,
+     986,
+     893,
+     1054
+    ],
+    "r8c3": [
+     893,
+     986,
+     967,
+     1054
+    ],
+    "r8c4": [
+     967,
+     986,
+     1042,
+     1054
+    ],
+    "r8c5": [
+     1042,
+     986,
+     1117,
+     1054
+    ],
+    "r8c6": [
+     1117,
+     986,
+     1192,
+     1054
+    ],
+    "r8c7": [
+     1192,
+     986,
+     1267,
+     1054
+    ],
+    "r8c8": [
+     1267,
+     986,
+     1342,
+     1054
+    ],
+    "r8c9": [
+     1342,
+     986,
+     1416,
+     1054
+    ],
+    "r8c10": [
+     1416,
+     986,
+     1491,
+     1054
+    ],
+    "r8c11": [
+     1491,
+     986,
+     1566,
+     1054
+    ],
+    "r9c1": [
+     743,
+     1054,
+     818,
+     1122
+    ],
+    "r9c2": [
+     818,
+     1054,
+     893,
+     1122
+    ],
+    "r9c3": [
+     893,
+     1054,
+     967,
+     1122
+    ],
+    "r9c4": [
+     967,
+     1054,
+     1042,
+     1122
+    ],
+    "r9c5": [
+     1042,
+     1054,
+     1117,
+     1122
+    ],
+    "r9c6": [
+     1117,
+     1054,
+     1192,
+     1122
+    ],
+    "r9c7": [
+     1192,
+     1054,
+     1267,
+     1122
+    ],
+    "r9c8": [
+     1267,
+     1054,
+     1342,
+     1122
+    ],
+    "r9c9": [
+     1342,
+     1054,
+     1416,
+     1122
+    ],
+    "r9c10": [
+     1416,
+     1054,
+     1491,
+     1122
+    ],
+    "r9c11": [
+     1491,
+     1054,
+     1566,
+     1122
+    ],
+    "r10c1": [
+     743,
+     1122,
+     818,
+     1191
+    ],
+    "r10c2": [
+     818,
+     1122,
+     893,
+     1191
+    ],
+    "r10c3": [
+     893,
+     1122,
+     967,
+     1191
+    ],
+    "r10c4": [
+     967,
+     1122,
+     1042,
+     1191
+    ],
+    "r10c5": [
+     1042,
+     1122,
+     1117,
+     1191
+    ],
+    "r10c6": [
+     1117,
+     1122,
+     1192,
+     1191
+    ],
+    "r10c7": [
+     1192,
+     1122,
+     1267,
+     1191
+    ],
+    "r10c8": [
+     1267,
+     1122,
+     1342,
+     1191
+    ],
+    "r10c9": [
+     1342,
+     1122,
+     1416,
+     1191
+    ],
+    "r10c10": [
+     1416,
+     1122,
+     1491,
+     1191
+    ],
+    "r10c11": [
+     1491,
+     1122,
+     1566,
+     1191
+    ],
+    "r11c1": [
+     743,
+     1191,
+     818,
+     1259
+    ],
+    "r11c2": [
+     818,
+     1191,
+     893,
+     1259
+    ],
+    "r11c3": [
+     893,
+     1191,
+     967,
+     1259
+    ],
+    "r11c4": [
+     967,
+     1191,
+     1042,
+     1259
+    ],
+    "r11c5": [
+     1042,
+     1191,
+     1117,
+     1259
+    ],
+    "r11c6": [
+     1117,
+     1191,
+     1192,
+     1259
+    ],
+    "r11c7": [
+     1192,
+     1191,
+     1267,
+     1259
+    ],
+    "r11c8": [
+     1267,
+     1191,
+     1342,
+     1259
+    ],
+    "r11c9": [
+     1342,
+     1191,
+     1416,
+     1259
+    ],
+    "r11c10": [
+     1416,
+     1191,
+     1491,
+     1259
+    ],
+    "r11c11": [
+     1491,
+     1191,
+     1566,
+     1259
+    ]
+   }
+  },
+  "solution": {
+   "tightness": "page",
+   "page": {
+    "scan": "afro-american-1925-01-10",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (layout stage layout/10 9f64bed43b78)"
+  }
+ }
+}

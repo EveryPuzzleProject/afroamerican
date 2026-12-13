@@ -3,7 +3,7 @@
  "version": "issue-pages/5",
  "issue": "1925-02-07",
  "publication": "afro",
- "made": "2026-12-13T18:38:34Z",
+ "made": "2026-12-13T19:12:03Z",
  "tool": "blitz 0.1.0",
  "clue_number_dash": true,
  "scans": [
@@ -49,7 +49,57 @@
      "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c"
     }
    },
-   "grids": [],
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      543,
+      496,
+      1688,
+      1594
+     ],
+     "quad": [
+      [
+       542.8,
+       496.0
+      ],
+      [
+       1687.6,
+       496.0
+      ],
+      [
+       1687.6,
+       1593.9
+      ],
+      [
+       542.8,
+       1593.9
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": true,
+     "cells": [
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "...............",
+      "..............."
+     ],
+     "pitch": 74.8,
+     "from": "drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder))"
+    }
+   ],
    "lines": 1851,
    "blocks": [
     {
@@ -146,146 +196,6 @@
     {
      "id": "b6",
      "box": [
-      713,
-      500,
-      762,
-      609
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "2",
-     "n": 2
-    },
-    {
-     "id": "b7",
-     "box": [
-      645,
-      501,
-      672,
-      534
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "1",
-     "n": 1
-    },
-    {
-     "id": "b8",
-     "box": [
-      557,
-      572,
-      613,
-      976
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "12",
-     "n": 6
-    },
-    {
-     "id": "b9",
-     "box": [
-      639,
-      646,
-      688,
-      682
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "17",
-     "n": 1
-    },
-    {
-     "id": "b10",
-     "box": [
-      710,
-      864,
-      763,
-      904
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "31",
-     "n": 1
-    },
-    {
-     "id": "b11",
-     "box": [
-      555,
-      1085,
-      613,
-      1418
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "40",
-     "n": 5
-    },
-    {
-     "id": "b12",
-     "box": [
-      636,
-      1086,
-      685,
-      1123
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "41",
-     "n": 1
-    },
-    {
-     "id": "b13",
-     "box": [
-      712,
-      1086,
-      761,
-      1123
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "42",
-     "n": 1
-    },
-    {
-     "id": "b14",
-     "box": [
-      713,
-      1452,
-      761,
-      1488
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "64",
-     "n": 1
-    },
-    {
-     "id": "b15",
-     "box": [
-      629,
-      1533,
-      678,
-      1568
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "69",
-     "n": 1
-    },
-    {
-     "id": "b16",
-     "box": [
       507,
       1611,
       1331,
@@ -338,245 +248,21 @@
      "n": 280
     },
     {
-     "id": "b17",
+     "id": "b7",
      "box": [
       782,
       438,
-      1460,
-      679
+      1459,
+      474
      ],
      "clue_lines": 0,
      "heading": null,
      "numbers": [],
      "first": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
-     "n": 11
-    },
-    {
-     "id": "b18",
-     "box": [
-      947,
-      646,
-      998,
-      682
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "18",
      "n": 1
     },
     {
-     "id": "b19",
-     "box": [
-      1088,
-      718,
-      1139,
-      754
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "23",
-     "n": 1
-    },
-    {
-     "id": "b20",
-     "box": [
-      861,
-      719,
-      912,
-      756
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "22",
-     "n": 1
-    },
-    {
-     "id": "b21",
-     "box": [
-      942,
-      789,
-      995,
-      829
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "27",
-     "n": 1
-    },
-    {
-     "id": "b22",
-     "box": [
-      789,
-      792,
-      839,
-      828
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "26",
-     "n": 1
-    },
-    {
-     "id": "b23",
-     "box": [
-      865,
-      861,
-      919,
-      905
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "32",
-     "n": 1
-    },
-    {
-     "id": "b24",
-     "box": [
-      1017,
-      863,
-      1073,
-      901
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "33",
-     "n": 1
-    },
-    {
-     "id": "b25",
-     "box": [
-      934,
-      939,
-      984,
-      975
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "37",
-     "n": 1
-    },
-    {
-     "id": "b26",
-     "box": [
-      785,
-      1012,
-      836,
-      1048
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "39",
-     "n": 1
-    },
-    {
-     "id": "b27",
-     "box": [
-      1012,
-      1159,
-      1065,
-      1194
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "48",
-     "n": 1
-    },
-    {
-     "id": "b28",
-     "box": [
-      932,
-      1232,
-      981,
-      1268
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "52",
-     "n": 1
-    },
-    {
-     "id": "b29",
-     "box": [
-      863,
-      1304,
-      914,
-      1340
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "56",
-     "n": 1
-    },
-    {
-     "id": "b30",
-     "box": [
-      941,
-      1376,
-      993,
-      1413
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "60",
-     "n": 1
-    },
-    {
-     "id": "b31",
-     "box": [
-      788,
-      1378,
-      838,
-      1414
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "59",
-     "n": 1
-    },
-    {
-     "id": "b32",
-     "box": [
-      861,
-      1451,
-      912,
-      1487
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "65",
-     "n": 1
-    },
-    {
-     "id": "b33",
-     "box": [
-      1051,
-      3598,
-      1169,
-      3658
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "DOLL",
-     "n": 2
-    },
-    {
-     "id": "b34",
+     "id": "b8",
      "box": [
       910,
       3732,
@@ -590,7 +276,7 @@
      "n": 5
     },
     {
-     "id": "b35",
+     "id": "b9",
      "box": [
       1237,
       95,
@@ -604,147 +290,7 @@
      "n": 1
     },
     {
-     "id": "b36",
-     "box": [
-      1401,
-      791,
-      1452,
-      827
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "28",
-     "n": 1
-    },
-    {
-     "id": "b37",
-     "box": [
-      1326,
-      864,
-      1376,
-      900
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "34",
-     "n": 1
-    },
-    {
-     "id": "b38",
-     "box": [
-      1249,
-      939,
-      1299,
-      974
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "38",
-     "n": 1
-    },
-    {
-     "id": "b39",
-     "box": [
-      1245,
-      1085,
-      1295,
-      1121
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "43",
-     "n": 1
-    },
-    {
-     "id": "b40",
-     "box": [
-      1178,
-      1158,
-      1227,
-      1193
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "49",
-     "n": 1
-    },
-    {
-     "id": "b41",
-     "box": [
-      1326,
-      1158,
-      1378,
-      1193
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "50",
-     "n": 1
-    },
-    {
-     "id": "b42",
-     "box": [
-      1248,
-      1227,
-      1300,
-      1268
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "53",
-     "n": 1
-    },
-    {
-     "id": "b43",
-     "box": [
-      1162,
-      1375,
-      1219,
-      1559
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "61",
-     "n": 4
-    },
-    {
-     "id": "b44",
-     "box": [
-      1396,
-      1378,
-      1445,
-      1415
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "62",
-     "n": 1
-    },
-    {
-     "id": "b45",
-     "box": [
-      1320,
-      1450,
-      1372,
-      1486
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "67",
-     "n": 1
-    },
-    {
-     "id": "b46",
+     "id": "b10",
      "box": [
       1313,
       1609,
@@ -772,7 +318,7 @@
      "n": 23
     },
     {
-     "id": "b47",
+     "id": "b11",
      "box": [
       1313,
       2180,
@@ -786,7 +332,7 @@
      "n": 50
     },
     {
-     "id": "b48",
+     "id": "b12",
      "box": [
       1240,
       3206,
@@ -800,7 +346,7 @@
      "n": 1
     },
     {
-     "id": "b49",
+     "id": "b13",
      "box": [
       1312,
       3411,
@@ -814,7 +360,21 @@
      "n": 1
     },
     {
-     "id": "b50",
+     "id": "b14",
+     "box": [
+      1051,
+      3598,
+      1169,
+      3658
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "DOLL",
+     "n": 2
+    },
+    {
+     "id": "b15",
      "box": [
       1169,
       3667,
@@ -828,7 +388,7 @@
      "n": 1
     },
     {
-     "id": "b51",
+     "id": "b16",
      "box": [
       1304,
       3945,
@@ -842,7 +402,7 @@
      "n": 1
     },
     {
-     "id": "b52",
+     "id": "b17",
      "box": [
       1553,
       95,
@@ -856,189 +416,7 @@
      "n": 212
     },
     {
-     "id": "b53",
-     "box": [
-      1486,
-      497,
-      1534,
-      534
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "11",
-     "n": 1
-    },
-    {
-     "id": "b54",
-     "box": [
-      1632,
-      571,
-      1681,
-      609
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "15",
-     "n": 1
-    },
-    {
-     "id": "b55",
-     "box": [
-      1556,
-      644,
-      1611,
-      683
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "20",
-     "n": 1
-    },
-    {
-     "id": "b56",
-     "box": [
-      1480,
-      717,
-      1534,
-      757
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "24",
-     "n": 1
-    },
-    {
-     "id": "b57",
-     "box": [
-      1552,
-      789,
-      1605,
-      829
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "29",
-     "n": 1
-    },
-    {
-     "id": "b58",
-     "box": [
-      1476,
-      861,
-      1531,
-      905
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "35",
-     "n": 1
-    },
-    {
-     "id": "b59",
-     "box": [
-      1470,
-      1086,
-      1524,
-      1125
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "44",
-     "n": 1
-    },
-    {
-     "id": "b60",
-     "box": [
-      1624,
-      1087,
-      1678,
-      1128
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "46",
-     "n": 1
-    },
-    {
-     "id": "b61",
-     "box": [
-      1548,
-      1088,
-      1598,
-      1124
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "45",
-     "n": 1
-    },
-    {
-     "id": "b62",
-     "box": [
-      1553,
-      1234,
-      1604,
-      1270
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "54",
-     "n": 1
-    },
-    {
-     "id": "b63",
-     "box": [
-      1473,
-      1306,
-      1525,
-      1343
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "57",
-     "n": 1
-    },
-    {
-     "id": "b64",
-     "box": [
-      1553,
-      1380,
-      1598,
-      1416
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "63",
-     "n": 1
-    },
-    {
-     "id": "b65",
-     "box": [
-      1474,
-      1453,
-      1525,
-      1490
-     ],
-     "clue_lines": 0,
-     "heading": null,
-     "numbers": [],
-     "first": "68",
-     "n": 1
-    },
-    {
-     "id": "b66",
+     "id": "b18",
      "box": [
       1553,
       1629,
@@ -1052,7 +430,7 @@
      "n": 1
     },
     {
-     "id": "b67",
+     "id": "b19",
      "box": [
       1553,
       1708,
@@ -1066,7 +444,7 @@
      "n": 8
     },
     {
-     "id": "b68",
+     "id": "b20",
      "box": [
       1416,
       2122,
@@ -1080,7 +458,7 @@
      "n": 1
     },
     {
-     "id": "b69",
+     "id": "b21",
      "box": [
       1498,
       2956,
@@ -1094,7 +472,7 @@
      "n": 1
     },
     {
-     "id": "b70",
+     "id": "b22",
      "box": [
       1515,
       3655,
@@ -1110,7 +488,7 @@
      "n": 18
     },
     {
-     "id": "b71",
+     "id": "b23",
      "box": [
       1737,
       3169,
@@ -1124,7 +502,7 @@
      "n": 20
     },
     {
-     "id": "b72",
+     "id": "b24",
      "box": [
       1790,
       3629,
@@ -1138,7 +516,7 @@
      "n": 2
     },
     {
-     "id": "b73",
+     "id": "b25",
      "box": [
       1734,
       3700,
@@ -1152,7 +530,7 @@
      "n": 14
     },
     {
-     "id": "b74",
+     "id": "b26",
      "box": [
       2212,
       205,
@@ -1166,7 +544,7 @@
      "n": 6
     },
     {
-     "id": "b75",
+     "id": "b27",
      "box": [
       2108,
       440,
@@ -1180,7 +558,7 @@
      "n": 465
     },
     {
-     "id": "b76",
+     "id": "b28",
      "box": [
       2383,
       95,
@@ -1194,7 +572,7 @@
      "n": 1
     },
     {
-     "id": "b77",
+     "id": "b29",
      "box": [
       2532,
       3053,
@@ -1208,7 +586,7 @@
      "n": 71
     },
     {
-     "id": "b78",
+     "id": "b30",
      "box": [
       2942,
       88,
@@ -1222,7 +600,7 @@
      "n": 1
     },
     {
-     "id": "b79",
+     "id": "b31",
      "box": [
       2919,
       435,
@@ -1236,7 +614,7 @@
      "n": 121
     },
     {
-     "id": "b80",
+     "id": "b32",
      "box": [
       3304,
       123,
@@ -1250,7 +628,7 @@
      "n": 1
     },
     {
-     "id": "b81",
+     "id": "b33",
      "box": [
       3290,
       353,
@@ -1286,10 +664,13 @@
  "duplicates": [],
  "counts": {
   "pages": 1,
-  "grids": 0,
-  "filled": 0,
+  "grids": 1,
+  "filled": 1,
   "joined": 0,
   "pointers": 1,
   "duplicates": 0
- }
+ },
+ "drawn": [
+  "afro-american-1925-02-07/0/[[546, 496], [1686, 496], [1686, 1600], [546, 1600]]/15x15"
+ ]
 }

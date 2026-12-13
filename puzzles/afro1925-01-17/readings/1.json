@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:20ff390235f7540af7e85d876b905cfb14a5f1dc49aabbb966f9f86788167a85",
+  "s2-leaf0000": "sha256:e0e6f4450e9c927554955d172dfb58c11878a5a44d0fb21a373d212cebe7f66f"
+ },
+ "tokens": 1328938,
+ "seconds": 98.7,
+ "made": "2026-12-13T19:48:06Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f02198736d1e3a7ebf4c7c111be67dd43a19fc1a130a92def5e0dc08a225deec",
+ "doubts": "sha256:13b77e89300e8a501e793333884c723bdb49de664fc53cbc8dc954ebf0dc78ed",
+ "notes": "GRID: 7x7 (7 across by 7 down), 9 black squares, 40 letter squares.\n- Letter squares numbered 1-40 by the printer: every letter square carries its own number, read left to right, top to bottom. Clues are labelled by the list of square numbers (e.g. \"7, 8, 9, 10, 11--\"); in out.xd each clue uses the first number of its list. In the grid the \"17\" is printed upside down and the \"16\" is very faint.\n- Key used: s2-leaf0000.jpg: \"Afro's Crossword Puzzle Answer\" under Aunt Dilsey's Puzzle Corner (issue of Saturday, January 31); its entries (1,2,3 Urn; 4,5,6 Lop; 7-11 Noose; ... 32,38 Virginia (Va.)) match this puzzle's clue lists and square numbers one for one.\n- The key prints \"12, 3--Urn\" for 1, 2, 3 and some first digits of the vertical list are cut at the column edge; the entries are still identifiable.\n- Conflict in the key: across 35,36,37 printed \"Era\", down 30,37 printed \"Northeast (N. E.)\". Square 37 written E (ERE), from the down entry; see doubts.\n- Single-letter runs with no clue of their own (not words): 15 across (T), 26 across (D), 29 across (T), 5 down (O), 20 down (T), 21 down (T).\n- Clue 24, 25 printed \"On indefinite article\" (misprint? kept as printed). \"States\" in 38, 39, 40 is partly under a fold crease.\n- No circled or shaded squares. Heading \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\" put as Feature; no other title or byline printed.\nSELF-CHECK: script work/check.py over out.xd (numbering every letter square in reading order, as printed): 7x7 grid, 22 slots of length 2+, 22 clues (12 across, 10 down), every label matches a slot start and every answer matches its slot's letters and length: OK.\n",
+ "usage": {
+  "input": 32,
+  "output": 8708,
+  "cache_read": 1262645,
+  "cache_write": 57553
+ },
+ "dollars": 0.7146,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a85cc8a0cdc1e5de5.jsonl): every model call's usage, at list prices"
+}

@@ -3,43 +3,64 @@
  "version": "count/2",
  "issue": "1925-01-24",
  "publication": "afro",
- "made": "2026-12-13T18:41:09Z",
+ "made": "2026-12-13T19:17:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:e928af9f750ff54f865b4b8d86df91a57f3d10fda9e077da4bbab749516b9ed8",
-  "map.json": "sha256:55af8f0a19fb39dc49c9ef415f16b00216d90b7772cd0530d98cfa51fadf91ed"
+  "pages.json": "sha256:003be000f721b637dbf6a5d671a508d26c2aa6575902525de52e7551be8024d2",
+  "map.json": "sha256:2cc2ead5ba2fa31b3152d00039880f29f10bfe4c5f06bdfa87a694a7e3b6f514",
+  "decisions.jsonl": "sha256:705203cfc028840a751a3a15da1f05ea23ff45371f80ccf1b5b2949cf2c03b85"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
- "puzzles": [],
- "answer_grids": [],
- "not_puzzles": [],
- "doubts": [
+ "puzzles": [
   {
+   "pid": "afro1925-01-24",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "grid": "s0-L000-g1",
    "page": "s0-L000",
-   "what": "grid missed",
-   "why": "The crossword 'THIS WEEK'S AFRO'S CROSSWORD PUZZLE' (heading b5) prints its grid at the top of block b12 (left-centre of the page, roughly x 540-1340, y 480-1200 in block coordinates), with its Horizontal and Vertical clue lists below the grid inside b12; the grid finder drew no grid there."
+   "twins": [],
+   "size": "9x9",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-01-24/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+    "clues-text: 23 of 261 OCR lines start with a clue number"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists are printed below the grid in b6 (after 'Submitted by John E. Cole, Jr.'); b6 also runs on into the 'Marriage and Happiness' article. Answers presumably in Aunt Dilsey's Puzzle Corner of a later issue (not said on the page).",
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   }
  ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
  "counts": {
-  "printed": 0,
+  "printed": 1,
   "by_kind": {
-   "crossword": 0,
+   "crossword": 1,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 0,
-  "letter_grid": 0,
+  "in_scope": 1,
+  "letter_grid": 1,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 0,
+   "located": 1,
    "counted": 0,
    "held": 0,
    "out": 0
   },
   "answer_grids": 0,
   "not_puzzles": 0,
-  "doubts": 1
+  "doubts": 0
  }
 }

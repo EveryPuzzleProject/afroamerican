@@ -1,0 +1,722 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-13T19:48:37Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:80e4f4c1f75d86a095512b2e7c1a655118f2cedd566b5c9bb62ad58608d4b112",
+  "readings/2.xd": "sha256:4f6550c8ddce60f949287710f4097d6ab450b7ba2cb77ef5f1b497bcb6cbe74c",
+  "puzzle.json#pages": "sha256:25ee63d218670b9ea7889c77d6b1b633d71c528122bc90a4250f79ddd6b646cf"
+ },
+ "pages": {
+  "afro-american-1925-01-03/0": "ocr record ocr/4 3258b7aa8244"
+ },
+ "counts": {
+  "clues": {
+   "tight": 15,
+   "loose": 1,
+   "page": 0
+  },
+  "headers": {
+   "tight": 1,
+   "loose": 0,
+   "page": 0
+  },
+  "squares": {
+   "grid": "loose",
+   "solution": "page"
+  }
+ },
+ "seconds": 4.36,
+ "values": {
+  "clue:A1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.86,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      526,
+      1325,
+      893,
+      1367
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1. Extreme limit or terminal point of | anything.",
+   "aligned_text": "1 Extreme limit or terminal point of anything.",
+   "tightness": "tight"
+  },
+  "clue:A4": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.538,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      524,
+      1361,
+      661,
+      1380
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4. Male sheep",
+   "aligned_text": "4 Male sheep",
+   "tightness": "tight"
+  },
+  "clue:A11": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.81,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      514,
+      1375,
+      751,
+      1398
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11. A school in Virginia",
+   "aligned_text": "11 A school in Virginia",
+   "tightness": "tight"
+  },
+  "clue:A18": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      518,
+      1393,
+      663,
+      1412
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18、 Preposition",
+   "aligned_text": "18 Preposition",
+   "tightness": "tight"
+  },
+  "clue:A20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      514,
+      1404,
+      798,
+      1429
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20. Like, or proportionate to",
+   "aligned_text": "20 Like, or proportionate to",
+   "tightness": "tight"
+  },
+  "clue:A22": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.806,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      514,
+      1417,
+      871,
+      1445
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22. A summer resort in Rhode Island",
+   "aligned_text": "22 A summer resort in Rhode Island",
+   "tightness": "tight"
+  },
+  "clue:A33": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.091,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      515,
+      1449,
+      718,
+      1474
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "33. Part of the body",
+   "aligned_text": "33 Part of the body",
+   "tightness": "tight"
+  },
+  "clue:A36": {
+   "status": "doubtful",
+   "score": 0.837,
+   "margin": 0.733,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      514,
+      1463,
+      890,
+      1503
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    },
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      2835,
+      2426,
+      2949,
+      2446
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "36. A thick black oily substance dis- | til    es | Proprietors",
+   "aligned_text": "36 A thick black oily substance distilled from pine or fir trees.",
+   "tightness": "loose"
+  },
+  "clue:D1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.771,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      918,
+      1324,
+      1288,
+      1364
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1. To make higher or greater in de- | gree.",
+   "aligned_text": "1 To make higher or greater in degree.",
+   "tightness": "tight"
+  },
+  "clue:D3": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.889,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      918,
+      1355,
+      1290,
+      1395
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "3. A barrier used to stop the flof of | water.",
+   "aligned_text": "3 A barrier used to stop the flof of water.",
+   "tightness": "tight"
+  },
+  "clue:D4": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.429,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      919,
+      1387,
+      1037,
+      1412
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4. A rodent",
+   "aligned_text": "4 A rodent",
+   "tightness": "tight"
+  },
+  "clue:D6": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.931,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      914,
+      1402,
+      1284,
+      1425
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6.—Extraordinary in number or size",
+   "aligned_text": "6 --Extraordinary in number or size",
+   "tightness": "tight"
+  },
+  "clue:D12": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.545,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      908,
+      1420,
+      1118,
+      1439
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12. Past tense of eat",
+   "aligned_text": "12 Past tense of eat",
+   "tightness": "tight"
+  },
+  "clue:D16": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.467,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      907,
+      1433,
+      1170,
+      1456
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16. Used t opropel a boat",
+   "aligned_text": "16 Used t opropel a boat",
+   "tightness": "tight"
+  },
+  "clue:D24": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      908,
+      1447,
+      1005,
+      1472
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24. Small",
+   "aligned_text": "24 Small",
+   "tightness": "tight"
+  },
+  "clue:D26": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.907,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      909,
+      1463,
+      1288,
+      1500
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26. Grassy plant, the grain of which is | used for food.",
+   "aligned_text": "26 Grassy plant, the grain of which is used for food.",
+   "tightness": "tight"
+  },
+  "header:Feature": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.121,
+   "boxes": [
+    {
+     "page": "afro-american-1925-01-03/0",
+     "box": [
+      555,
+      456,
+      1241,
+      493
+     ],
+     "scan": "afro-american-1925-01-03",
+     "leaf": 0
+    }
+   ],
+   "ocr": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "aligned_text": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "tightness": "tight"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "loose",
+   "page": {
+    "scan": "afro-american-1925-01-03",
+    "leaf": 0
+   },
+   "black_mismatches": null,
+   "from": "the grid's area in puzzle.json, divided evenly; no puzzle grid of 7x7 in layout stage layout/10 9f64bed43b78",
+   "cells": {
+    "r1c1": [
+     493,
+     511,
+     608,
+     610
+    ],
+    "r1c2": [
+     608,
+     511,
+     722,
+     610
+    ],
+    "r1c3": [
+     722,
+     511,
+     837,
+     610
+    ],
+    "r1c4": [
+     837,
+     511,
+     951,
+     610
+    ],
+    "r1c5": [
+     951,
+     511,
+     1066,
+     610
+    ],
+    "r1c6": [
+     1066,
+     511,
+     1180,
+     610
+    ],
+    "r1c7": [
+     1180,
+     511,
+     1295,
+     610
+    ],
+    "r2c1": [
+     493,
+     610,
+     608,
+     710
+    ],
+    "r2c2": [
+     608,
+     610,
+     722,
+     710
+    ],
+    "r2c3": [
+     722,
+     610,
+     837,
+     710
+    ],
+    "r2c4": [
+     837,
+     610,
+     951,
+     710
+    ],
+    "r2c5": [
+     951,
+     610,
+     1066,
+     710
+    ],
+    "r2c6": [
+     1066,
+     610,
+     1180,
+     710
+    ],
+    "r2c7": [
+     1180,
+     610,
+     1295,
+     710
+    ],
+    "r3c1": [
+     493,
+     710,
+     608,
+     809
+    ],
+    "r3c2": [
+     608,
+     710,
+     722,
+     809
+    ],
+    "r3c3": [
+     722,
+     710,
+     837,
+     809
+    ],
+    "r3c4": [
+     837,
+     710,
+     951,
+     809
+    ],
+    "r3c5": [
+     951,
+     710,
+     1066,
+     809
+    ],
+    "r3c6": [
+     1066,
+     710,
+     1180,
+     809
+    ],
+    "r3c7": [
+     1180,
+     710,
+     1295,
+     809
+    ],
+    "r4c1": [
+     493,
+     809,
+     608,
+     908
+    ],
+    "r4c2": [
+     608,
+     809,
+     722,
+     908
+    ],
+    "r4c3": [
+     722,
+     809,
+     837,
+     908
+    ],
+    "r4c4": [
+     837,
+     809,
+     951,
+     908
+    ],
+    "r4c5": [
+     951,
+     809,
+     1066,
+     908
+    ],
+    "r4c6": [
+     1066,
+     809,
+     1180,
+     908
+    ],
+    "r4c7": [
+     1180,
+     809,
+     1295,
+     908
+    ],
+    "r5c1": [
+     493,
+     908,
+     608,
+     1007
+    ],
+    "r5c2": [
+     608,
+     908,
+     722,
+     1007
+    ],
+    "r5c3": [
+     722,
+     908,
+     837,
+     1007
+    ],
+    "r5c4": [
+     837,
+     908,
+     951,
+     1007
+    ],
+    "r5c5": [
+     951,
+     908,
+     1066,
+     1007
+    ],
+    "r5c6": [
+     1066,
+     908,
+     1180,
+     1007
+    ],
+    "r5c7": [
+     1180,
+     908,
+     1295,
+     1007
+    ],
+    "r6c1": [
+     493,
+     1007,
+     608,
+     1107
+    ],
+    "r6c2": [
+     608,
+     1007,
+     722,
+     1107
+    ],
+    "r6c3": [
+     722,
+     1007,
+     837,
+     1107
+    ],
+    "r6c4": [
+     837,
+     1007,
+     951,
+     1107
+    ],
+    "r6c5": [
+     951,
+     1007,
+     1066,
+     1107
+    ],
+    "r6c6": [
+     1066,
+     1007,
+     1180,
+     1107
+    ],
+    "r6c7": [
+     1180,
+     1007,
+     1295,
+     1107
+    ],
+    "r7c1": [
+     493,
+     1107,
+     608,
+     1206
+    ],
+    "r7c2": [
+     608,
+     1107,
+     722,
+     1206
+    ],
+    "r7c3": [
+     722,
+     1107,
+     837,
+     1206
+    ],
+    "r7c4": [
+     837,
+     1107,
+     951,
+     1206
+    ],
+    "r7c5": [
+     951,
+     1107,
+     1066,
+     1206
+    ],
+    "r7c6": [
+     1066,
+     1107,
+     1180,
+     1206
+    ],
+    "r7c7": [
+     1180,
+     1107,
+     1295,
+     1206
+    ]
+   }
+  },
+  "solution": {
+   "tightness": "page",
+   "page": {
+    "scan": "afro-american-1925-01-17",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (layout stage layout/10 9f64bed43b78)"
+  }
+ }
+}

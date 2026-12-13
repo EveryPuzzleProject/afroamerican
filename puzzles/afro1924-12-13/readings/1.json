@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:36be87e9e844a16d40228b3c0700c9a2519d937d9eb408ab0974260779852b05",
+  "s2-leaf0000": "sha256:6f1384f7e91d4ec6dc58af43c778020422f3a252b489759bf40d5865e3dc3408"
+ },
+ "tokens": 1181375,
+ "seconds": 106.2,
+ "made": "2026-12-13T19:48:00Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ac3e4001eae0da8c0c8e0e63431ca16c26f496f980a575e1e5a0f11dfce3c346",
+ "doubts": "sha256:4efbd8e2ccca89fe685df072a0d2f02cd0a08a0b666810f9c9d0d0e1832ddd7d",
+ "notes": "GRID: 7x7 (7 across by 7 down); 36 letter squares, 13 black squares (four corners plus a diagonal-symmetric pattern).\n\nKey used: s2-leaf0000.jpg: the list \"ANSWER TO LAST WEEKS CROSS-WORD PUZZLE\" under \"AFRO'S CROSS-WORD PUZZLE\" (top left of the Dec 27 Magazine Page). Its words (color, of, la, or, yacht, for, ay, pearl, acht, sue, men, cut, tea, en, he, pet, ?r, new, No, et, we, voter) match this puzzle's clues and cell numbers (1 dye or tinge = color, 6 yacht, 10 pearl, 32 voter ...).\n\nNumbering: every letter square is printed with a number, 1-36 in reading order; clue numbers are those cell numbers. The printed Horizontal list is out of order (14 before 11, 19 before 16); kept in printed order.\n\nKey oddities: \"7 for\" (clue: a great distance) conflicts with \"3 la\" and \"8 ay\" at r2c4; I wrote A. \"11 acht\" is garbled; AS from crossings. \"25 ?r\": first letter blotted, N from 14 men (NR = near). Key also lists uncued sub-words \"8 ay\", \"20 en\", \"29 et\" and \"1 tea\" (for 19 tea, digit dropped). Key \"28 new vertual No\" = 28 across NEW, 28 down NO.\n\nWords in the grid with no printed clue: none of 2+ letters beyond the clued 20 (single squares 13, 27, 31, 36 etc. are not words). 8 AY, 20 EN, 29 ET are parts of clued downs.\n\nTitle: heading over the grid, \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\"; no author printed.\n\nSELF-CHECK: script work/check.py: 36 cells, 20 slots (10 across, 10 down), 20 clues, all answer lengths and letters match their slots, clue numbers match the printed every-square numbering: OK.\n",
+ "usage": {
+  "input": 28,
+  "output": 10437,
+  "cache_read": 1112528,
+  "cache_write": 58382
+ },
+ "dollars": 0.7233,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad1fa1a8217b3a3f4.jsonl): every model call's usage, at list prices"
+}

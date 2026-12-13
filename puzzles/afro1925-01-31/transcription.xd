@@ -1,0 +1,44 @@
+Feature: THIS WEEK'S AFRO'S CROSSWORD PUZZLE
+
+
+LIEU#BOAT
+I##P#E##U
+E##OAR##M
+U##NOG##U
+TOO#R#ELL
+ERN#T#NOT
+N##BAA##U
+A##ESS##O
+N##A#K##U
+TEAR#SAPS
+
+
+A1. In place of ~ LIEU
+A3. Sea-going vessel ~ BOAT
+A5. To row ~ OAR
+A7. A strong ale ~ NOG
+A8. Like-wise ~ TOO
+A9. European sea eagle ~ ERN
+A12. Spelling of 12th alphabet letter ~ ELL
+A13. Word used to express negation ~ ERN
+A15. The bleat of sheep ~ BAA
+A17. A feminine suffix (used for nouns) actress ~ ESS
+A18. To divide by force ~ TEAR
+A19. droops ~ SAPS
+
+D1. Military officer next to captain. ~ LIEUTENANT
+D2. On ~ UPON
+D3. A large mass or hill (as of ice) ~ BERG
+D4. Turbulent ~ TUMULTUOUS
+D6. Great arteries which carry blood to all parts of the body except lungs. ~ AORTAS
+D10. A preposition ~ ON
+D11. Onward ~ EN
+D12. One-half of an em (a printer's measure ~ LO
+D14. An exclamation ~ LO
+D15. To stand or endure ~ BEAR
+D16. Requests ~ ASKS
+
+
+Solved, not read: r10c9, A12, A19
+Publication rule: no Title: the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own (rules/run.json headers_not_printed; afroamerican puzzles.tsv heading column (the same for all sixteen))
+Publication rule: no Author: the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either (rules/run.json headers_not_printed; afroamerican puzzles.tsv credit column (empty for 12 of 16))

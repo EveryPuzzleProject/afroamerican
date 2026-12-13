@@ -1,0 +1,66 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T19:49:13Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:f1b90ba72f2b05779128d2a46f39d21779fa432a016a07fa868fe6fb09ec77dc",
+  "readings/2.xd": "sha256:90c8629066842467fd8bdd8344939b7eb745f4d18446eb74b9ddf0dcc0b96cdf"
+ },
+ "counts": {
+  "values": 518,
+  "agreed": 515,
+  "differ": 3,
+  "agreement": 0.9942,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 420,
+    "agreed": 419
+   },
+   "clue": {
+    "values": 96,
+    "agreed": 94
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r5c11",
+   "kind": "cell",
+   "values": {
+    "1": ".",
+    "2": "_"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D48",
+   "kind": "clue",
+   "values": {
+    "1": "Orb",
+    "2": null
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D49",
+   "kind": "clue",
+   "values": {
+    "1": null,
+    "2": "Orb"
+   },
+   "settled": null
+  }
+ ]
+}

@@ -2,25 +2,14 @@
  "format": "issue-map/1",
  "issue": "1925-01-24",
  "publication": "afro",
- "made": "2026-12-13T18:41:04Z",
+ "made": "2026-12-13T19:15:12Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": 291510,
- "seconds": 14.1,
- "usage": {
-  "input": 8,
-  "output": 1082,
-  "cache_read": 248617,
-  "cache_write": 41803
- },
- "dollars": 0.2804,
- "models": [
-  "claude-opus-5-5"
- ],
- "dollars_from": "the subagent transcript (agent-a5edc03800cfd5bd9.jsonl): every model call's usage, at list prices",
+ "tokens": null,
+ "seconds": null,
  "inputs": {
-  "pages.json": "sha256:e928af9f750ff54f865b4b8d86df91a57f3d10fda9e077da4bbab749516b9ed8"
+  "pages.json": "sha256:003be000f721b637dbf6a5d671a508d26c2aa6575902525de52e7551be8024d2"
  },
  "shown": {
   "s0-L000": {
@@ -29,24 +18,58 @@
    "source": "sha256:a7944c4cc791ad9440224b2ff75f623703c1193bf277fe592d40d55d4083664e"
   }
  },
- "grids": [],
- "gridless": [],
- "doubts": [
+ "grids": [
   {
-   "page": "s0-L000",
-   "what": "grid missed",
-   "why": "The crossword 'THIS WEEK'S AFRO'S CROSSWORD PUZZLE' (heading b5) prints its grid at the top of block b12 (left-centre of the page, roughly x 540-1340, y 480-1200 in block coordinates), with its Horizontal and Vertical clue lists below the grid inside b12; the grid finder drew no grid there."
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b6"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists are printed below the grid in b6 (after 'Submitted by John E. Cole, Jr.'); b6 also runs on into the 'Marriage and Happiness' article. Answers presumably in Aunt Dilsey's Puzzle Corner of a later issue (not said on the page).",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "23 of 261 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.87,
+     "share_valid": 1.0,
+     "says": "20 of the grid's 23 clue numbers start OCR lines in the areas named (87%, at least 40%); 20 of the 20 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
   }
  ],
- "notes": "One crossword in the issue, its grid missed by the finder (see doubts): title 'This Week's Afro's Crossword Puzzle', clues Horizontal/Vertical in b12, 'Submitted by John E. Cole, Jr.'. Aunt Dilsey's Puzzle Corner beside it prints 'Afro's Crossword Puzzle Answer' as a word list by clue number (Horizontal/Vertical), not a grid, inside b3.",
+ "gridless": [],
+ "doubts": [],
+ "notes": "Aunt Dilsey's Puzzle Corner (inside b3) prints a word list of answers to an earlier puzzle, by clue number under Horizontal/Vertical, with no grid; those numbered lines are not this grid's clues.",
  "counts": {
-  "grids": 0,
+  "grids": 1,
   "gridless": 0,
-  "doubts": 1,
-  "links": 0,
-  "links_failed": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
   "repeats": 0,
   "repeats_refused": 0,
-  "by_kind": {}
+  "by_kind": {
+   "crossword": 1
+  }
  }
 }

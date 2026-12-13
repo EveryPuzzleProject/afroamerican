@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:93ea54d1bafa677df7f9cc85d83301b0b5df753d971b3394f714b38b50cda0e5"
+ },
+ "tokens": 1598133,
+ "seconds": 264.8,
+ "made": "2026-12-13T19:48:14Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d8132593d35d77a3d45b95cb2cda9dbc35293a658373951cfc5f11f76632f457",
+ "doubts": "sha256:5fe43c3c05a9119fc1d56eb04a120d59982ced7a15fcf54b5d95dcc1422b4df4",
+ "notes": "GRID: 19x19 (19 across by 19 down), counted from the ruled lines of the grid on leaf0000; black squares in rotational symmetry. \n\n- No printed solution for this puzzle in the folder, so every letter square is `.` and clues have no answers. (The \"Afro's Crossword Puzzle Answer\" box below the clues is a different, earlier puzzle's answer and was not used.)\n- Heading above the grid: \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\"; \"(Copyright, 1925.)\" printed under the grid. No title, author or byline printed.\n- Clues headed \"Horizontal.\" (across) and \"Vertical.\" (down). Printed clue numbers are blurred; the order of clues matched the grid's numbering exactly, which was used to confirm each number.\n- No circled or shaded squares. No words without clues.\n- Hard to read: D4 (\"Halg cooked\", probably a misprint of Half), D2 (Scared/Seared), D81 (winds/wings).\n\nSELF-CHECK: grid rows all 19 wide; 51 across clues = 51 across slots, 51 down clues = 51 down slots; clue numbers match the grid's numbering in both directions; answer-length check not applicable (no solution, no answers).\n",
+ "usage": {
+  "input": 38,
+  "output": 10563,
+  "cache_read": 1526148,
+  "cache_write": 61384
+ },
+ "dollars": 0.8236,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac2c4ddaf0730ffa7.jsonl): every model call's usage, at list prices"
+}

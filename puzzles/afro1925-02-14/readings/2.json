@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:b9aaa4828a619a45d64e5f1943342eb0be9ca7535ba56557ff74145dfe980858",
+  "s2-leaf0000": "sha256:6ec155ae8215df9a989a334e3093d53d4e26a4a52c3f01d02de09d47d5f2f6ea"
+ },
+ "tokens": 743955,
+ "seconds": 112.8,
+ "made": "2026-12-13T19:48:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d7ec5ac3fc83ad536b49f504a0cf93795dab1ba8a23456a6137a6a3bc7afe665",
+ "doubts": "sha256:a24c811e6d18c55f57908d1e7de2ad59da890222a40b3520c017954b986cd0e0",
+ "notes": "GRID: 10x10 (counted on leaf0000; 74 letter squares, 26 black).\n\nKey used: s2-leaf0000.jpg: Aunt Dilsey's Puzzle Corner, \"ANSWER TO LAST WEEK'S CROSS-WORD PUZZLE\" (Feb 28 page). Its words match this puzzle's clues one for one (1 snub/Rebuff, 4 aids/Helps, 7 supine/Inactive, 15 peat, 13 ordeal, 32 se, 33 so) and its numbers fit this 10x10 grid. It is a word list, not a grid; every letter came from it, and every square is confirmed by its across and down entry except where noted.\n\n- Key \"29, split\" is 5 letters for a 4-square slot (row 8, cols 4-7); I wrote SPIT, the letters given by the down entries sty, ape, sir, T.N.T.\n- Key \"8, pat\" for \"Parity\" written as printed.\n- Row 9 cols 3-8 (32 across, STERNS) has no clue with its number and no key entry; letters from down entries se, sty, ape, sir, T.N.T., so. The across list prints \"30--Repellings\" between 31 and 34, where 32 would go, and there is no 30 across slot; I wrote it as A32 (doubt).\n- 35 across (TOES) is in the key but no clue is printed for it: no line.\n- Printed clue numbers \"7--Rebuff\" (for 1) and \"1€--Severe test\" (for 13) corrected to grid numbers; printed order 31 before 30 kept.\n- Credit line is split by a column rule (\"McMec hen\").\n- No circled or shaded squares.\n\nSELF-CHECK: all 21 across and 22 down answers match their slot lengths; numbering matches the printed grid numbers 1-35; 21 across clue lines for 22 across slots (35 unclued), 22 down clues for 22 down slots.\n",
+ "usage": {
+  "input": 18,
+  "output": 11460,
+  "cache_read": 672370,
+  "cache_write": 60107
+ },
+ "dollars": 0.6643,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af06207a106836cda.jsonl): every model call's usage, at list prices"
+}

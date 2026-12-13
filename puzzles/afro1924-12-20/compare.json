@@ -1,0 +1,66 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T19:48:21Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:0b3e467d7b301d3ae587dd97f81cdd77afbd40ba4b2ece0f1a0fbcd188eec7ac",
+  "readings/2.xd": "sha256:903cb2005c161ac983e9eddedb60232a34c4288f822475e0f4beca73a3f7e40b"
+ },
+ "counts": {
+  "values": 68,
+  "agreed": 65,
+  "differ": 3,
+  "agreement": 0.9559,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 49,
+    "agreed": 49
+   },
+   "clue": {
+    "values": 17,
+    "agreed": 14
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D2",
+   "kind": "clue",
+   "values": {
+    "1": "Like; expressing comparison.",
+    "2": null
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D11",
+   "kind": "clue",
+   "values": {
+    "1": "A mischievous sprite supposed to haunt hills and wild places; a dwarf.",
+    "2": "A mischievous sprite supposed to haunt hills and wild places; a dwarf"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D1",
+   "kind": "clue",
+   "values": {
+    "1": null,
+    "2": "Like; expressing comparison."
+   },
+   "settled": null
+  }
+ ]
+}

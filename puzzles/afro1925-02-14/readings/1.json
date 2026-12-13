@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:b9aaa4828a619a45d64e5f1943342eb0be9ca7535ba56557ff74145dfe980858",
+  "s2-leaf0000": "sha256:6ec155ae8215df9a989a334e3093d53d4e26a4a52c3f01d02de09d47d5f2f6ea"
+ },
+ "tokens": 993772,
+ "seconds": 105.6,
+ "made": "2026-12-13T19:48:11Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5f12e1ae1dfe5f365f1dee35971ac608166dd47b724aa4f78c920337af72e6bd",
+ "doubts": "sha256:083f420e1f84386813168a8f2a66428be7261fce39a49a7e188ef0332f7a241d",
+ "notes": "GRID: 10x10 (counted from the puzzle grid on leaf0000; 22 across slots, 22 down slots).\n\nKey used: s2-leaf0000.jpg: \"ANSWER TO LAST WEEK'S CROSS-WORD PUZZLE\" in Aunt Dilsey's Puzzle Corner (left column); its word list (Horizontal 1 snub, 4 aids, 7 supine ... Vertical 1 sous ... 33 so) matches this grid's slots and clues one for one.\n\n- Key gives 29 across as \"split\" (5 letters) but the slot has 4 squares; downs STY, APE, SIR, TNT give SPIT, which I wrote.\n- Key has no entry for 32 across; its six letters (STERNS) come from the key's down answers 32, 29, 24, 25, 30, 33.\n- Across 35 (TOES in the key) has no printed clue in the Horizontal list; no clue line written.\n- Across list misnumbers: first clue printed \"7—Rebuff\" (written A1), and \"30—Repellings\" (written A32).\n- Down 32 clue prints \"(Satin)\", probably for Latin; kept as printed.\n- Byline is split across a column rule (\"McMec | hen\"); read as McMechen.\n- No circled or shaded squares.\n\nSELF-CHECK: all 43 answers match their slot lengths; clue numbers match grid numbering; 21 across clues for 22 across slots (A35 unclued, by design), 22 down clues for 22 down slots.\n",
+ "usage": {
+  "input": 24,
+  "output": 10311,
+  "cache_read": 921231,
+  "cache_write": 62206
+ },
+ "dollars": 0.7016,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae680dc4ed00c3f6f.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:4ee01e00b02eb37c09654ce6d73a00dab28d909ba753046fce0747cb0e04c72f",
+  "s2-leaf0000": "sha256:5f1afbc27a38a439ae8a924cc389bba6bd926dc9f356bb4d5b5be36d6fea38a3"
+ },
+ "tokens": 1374392,
+ "seconds": 106.9,
+ "made": "2026-12-13T19:48:01Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0b3e467d7b301d3ae587dd97f81cdd77afbd40ba4b2ece0f1a0fbcd188eec7ac",
+ "doubts": "sha256:5bab5aecf37fd523e1da49f919db16caee0b20b4dba999d2bf08a78f224ed426",
+ "notes": "GRID: 7x7 (7 across by 7 down), corners black, 12 black squares, 37 letter squares.\n\nKey used: s2-leaf0000.jpg: \"ANSWER TO LAST WEEK'S PUZZLE\" in Aunt Dilsey's Puzzle Corner (left column). Its words and numbers match this puzzle's clues exactly (1 Carol, 10 Northeast, 13 Pennsylvania, 15 Flapper, 22 If, 25 Ti, 31 Sorry; Vertical 2 As, 4 On, 6 Infix, 9 Paris, 11 Elf, 12 Ape, 13 Pet, 28 So, 29 Or), and it is the only answer list on that page.\n\n- Numbering: the grid prints a number in every letter square (1-35 in reading order), so 3, 5, 7, 8, 12 (across), 14, 16-21, 23, 24, 26, 27, 30, 32-35 start no clued word. Clue numbers follow the printed numbers; the self-check numbers every letter square the same way.\n- Single-letter runs (e.g. r1c2 down, r3c4 across, r4c3 down) have no clues; no word of 2+ letters lacks a clue.\n- The down clue \"Like; expressing comparison.\" is printed \"1.\" but its slot is 2 and the key gives \"2. As\"; written as D2 (doubt).\n- A10 and A13 are abbreviations; the key prints the full words Northeast and Pennsylvania. The grid letters NE and PA come from the crossing down answers in the key.\n- Clue \"9.\" prints faintly like \"S.\"; read as 9 (matches the key and the grid).\n- No title or byline printed; the heading over the grid is \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\". Below the grid: \"Send answers to the Puzzle Editor, The Afro-American. Prize given for correct answer.\"\n- No circled or shaded squares.\n\nSELF-CHECK: ok: all 16 answers match their slots' lengths and letters; clue numbers match the printed (every-square) numbering; 7 across and 9 down clues = 7 across and 9 down slots of 2+ letters.\n",
+ "usage": {
+  "input": 34,
+  "output": 9758,
+  "cache_read": 1310672,
+  "cache_write": 53928
+ },
+ "dollars": 0.7271,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a66fa5382d6873634.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,19 @@
+where	wrote	confidence	how	alternative	why
+Feature	THIS WEEK'S AFRO'S CROSSWORD PUZZLE	likely	sight	(no Feature; heading is the page's caption)	unsure whether the heading counts as a feature name
+cell r8c7	?	guess	sight		A39 not in the printed key; square has no down word, so no key letter
+cell r8c9	?	guess	sight		A39 not in the printed key; square has no down word, so no key letter
+cell r3c12	?	guess	sight		key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter
+cell r13c14	?	guess	sight		key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key
+A39	HEN?E?SON	likely	context		no key entry; letters taken from crossing down answers only
+A63	?E	likely	context		no key entry; E from D46 'Regret'
+A58	PS	likely	context		no key entry; letters from D40 'Scalpe' and D41 'Taxes'
+A34	SPRIT	likely	context	SPIRIT	key prints 'Spirit' (6 letters) for 5 squares; letters from D34 Spool, D28 Spinner, D35 Re, D20 Tonic, D15 Coyote
+A29	NO	likely	context	N	key prints only 'N'; O from D15 'Coyote'
+D5	ENACT	likely	context	EENACT	misprint? key prints 'Eenact' (6 letters) for 5 squares; letters from crossing across answers
+D46	REGRET	likely	context		key labels it '45, Regret' (second 45); misprint? placed by length and position
+D40	SCALPE	likely	sight	SCALPS	misprint? key prints 'Scalpe'; clue says plural; r14c1 E from key only
+D40	Part of the head on which hair grows. b .ip ETAOIN grows. (Plaural).	likely	sight		stray type 'b .ip ETAOIN grows.' printed inside the clue; transcribed as printed
+A63	Old fashioned pronoun.	likely	sight	Old fashioned pronoun. ...... --- ....	clue followed by a row of dots and dashes (leader/filler), left out
+A70	Narrow passage of water connecting two seas.	likely	sight	Nafrow	smudged r
+A51	AX	likely	context		key letter after A blurred ('A:;'); X from D41 'Taxes'
+D28	One who draks out and twists into threads.	likely	sight		first digit of the number smudged; 'draks' as printed

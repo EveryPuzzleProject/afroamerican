@@ -48,13 +48,15 @@ printed, where its answers were seen, and notes.
 
 ## Status (2026-12-13)
 
-All sixteen puzzle pages are saved, and on 2026-12-13 they went through the project's pipeline for the first
-time (batch afro-1924-25; [the run's report](batches/afro-1924-25.md)): 1 shipped (1925-03-14), 1 waiting for a
-person's call, 4 held, and the 10 home-made puzzles not yet counted, because the grid finder does not find their
-hand-ruled grids. Nothing is on the [review site](https://blitz.xwordapp.com/review/) yet. Clues and answers are
-not typed in here; puzzle content comes from that pipeline, so nothing typed by hand gets in silently.
+All sixteen puzzle pages are saved, and on 2026-12-13 they went through the project's pipeline (batch
+afro-1924-25; [the run's report](batches/afro-1924-25.md)): 3 shipped (1925-01-24, 1925-03-14, and 1925-03-28
+unsolved), 3 waiting for a person's call, and 10 held, 9 of them because their printed numbering is not the standard
+kind. The ten home-made grids are hand-ruled, so their boxes were drawn by hand (`rules/grids.tsv`); their black
+squares and every letter still come from the page and the printed answer lists. Nothing is on the
+[review site](https://blitz.xwordapp.com/review/) yet. Clues and answers are not typed in here; puzzle content comes
+from that pipeline, so nothing typed by hand gets in silently.
 
-How the pipeline reads this paper is in `rules/` (harvest.json, run.json); each puzzle's record is in
+How the pipeline reads this paper is in `rules/` (harvest.json, run.json, grids.tsv, pins.tsv); each puzzle's record is in
 `puzzles/<id>/`, each issue's in `issues/<date>/`.
 
 ## Images

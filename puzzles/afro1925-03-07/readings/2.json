@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:b7133365f80223887664502a633a194e2472bc8f62afec864e12173fb1396a97"
+ },
+ "tokens": 1916917,
+ "seconds": 365.4,
+ "made": "2026-12-13T19:48:13Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:90c8629066842467fd8bdd8344939b7eb745f4d18446eb74b9ddf0dcc0b96cdf",
+ "doubts": "sha256:af4f3bfa3b25681d611dc9b35a0c959dd9af0928baf0efe198f0bfd9fad73d34",
+ "notes": "GRID: 21x20 (across by down). Heart-shaped outline; positions outside the heart are `_`. The black squares\nspell \"FEB 14\" (Valentine's puzzle). Counted on a lattice overlaid on leaf0000_full.jpg; the computed\nnumbering matches every printed number 1-85 in the grid.\n\nNo printed solution for this puzzle on the page (the \"Afro's Crossword Puzzle Answer\" grid below the\nclues belongs to an earlier puzzle), so every letter square is `.`.\n\nHeading over the grid: \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\", put as Feature; no own title printed.\n\"(Copyright, 1925.)\" is printed below the grid.\n\nWords with no printed clue: 6 Down (rows 1-3, column 18) has no clue line; the down list goes 5, 7.\n\nClue-list oddities: the across list prints 41 twice (\"41—Hubbub\", \"41—Hubdub\"); written once as A41\n(first line), the second line noted here. The down clue \"Orb\" is printed with a number that reads 48;\nwritten as D49 (48 Down does not exist; 49 Down is otherwise unclued).\n\nMany single-square runs (e.g. row 5 cols 17-18 down) are unnumbered as usual.\n\nSELF-CHECK: grid 21x20, all rows equal length; numbering computed from grid equals printed numbers;\nacross 49 slots / 49 clues; down 47 slots / 46 clues (6 Down unclued); no clue without a slot.\nNo answers to length-check (no solution).\n",
+ "usage": {
+  "input": 42,
+  "output": 22510,
+  "cache_read": 1816895,
+  "cache_write": 77470
+ },
+ "dollars": 1.2011,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-abcfc54a7ca8d53f8.jsonl): every model call's usage, at list prices"
+}

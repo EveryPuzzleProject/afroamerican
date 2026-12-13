@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T19:48:58Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:566e74e7c84bffcc0b7e3e24773e52439ebb7ef3fca8bb0ffb2311dcd3c3c588",
+  "readings/2.xd": "sha256:5c133ed502ad6dad9b48fe42123bf3afb162f49ae8a9ac8715ceedd667f310f1"
+ },
+ "counts": {
+  "values": 304,
+  "agreed": 303,
+  "differ": 1,
+  "agreement": 0.9967,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 77,
+    "agreed": 76
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D40",
+   "kind": "clue",
+   "values": {
+    "1": "Part of the head on which hair grows. (Plaural).",
+    "2": "Part of the head on which hair grows. b .ip ETAOIN grows. (Plaural)."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

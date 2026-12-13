@@ -1,16 +1,146 @@
 {
  "format": "run-results/1",
  "publication": "afro",
- "made": "2026-12-13T18:51:57Z",
+ "made": "2026-12-13T19:50:22Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
   {
    "batch": "afro-1924-25",
-   "puzzles": 6,
+   "puzzles": 16,
    "missing": [],
    "began": "2026-12-13",
    "issues": [
+    {
+     "issue": "1924-12-13",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1924-12-20",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1924-12-27",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-01-03",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-01-10",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-01-17",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-01-24",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-01-31",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-02-07",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-02-14",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 0,
+     "map_seconds": 0.0,
+     "map_dollars": 0.0,
+     "map_measured": false,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
     {
      "issue": "1925-02-21",
      "printed": 1,
@@ -91,9 +221,9 @@
     }
    ],
    "printed": {
-    "issues": 6,
-    "printed": 6,
-    "in_scope": 6,
+    "issues": 16,
+    "printed": 16,
+    "in_scope": 16,
     "out": 0
    },
    "states": {
@@ -101,17 +231,17 @@
     "located": 0,
     "read": 0,
     "settled": 0,
-    "shipped": 1,
-    "waiting": 1,
-    "held": 4,
+    "shipped": 3,
+    "waiting": 3,
+    "held": 10,
     "out": 0
    },
    "shipped_by_grade": {
-    "clean": 1
+    "clean": 2,
+    "unsolved": 1
    },
    "held_by_reason": {
-    "shape": 1,
-    "pages (solution)": 3
+    "shape": 10
    },
    "reopened": [],
    "accuracy": {
@@ -122,13 +252,13 @@
    },
    "cost": {
     "model": {
-     "tokens": 11178414,
-     "seconds": 917.0,
-     "readings": 6,
-     "adjudicator_tokens": 850496,
-     "dollars": 6.42,
-     "measured": 8,
-     "hours": 0.25,
+     "tokens": 48069242,
+     "seconds": 4776.9,
+     "readings": 32,
+     "adjudicator_tokens": 2050156,
+     "dollars": 28.72,
+     "measured": 37,
+     "hours": 1.33,
      "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
     },
     "harvest_map": {
@@ -140,7 +270,7 @@
     },
     "operating": {
      "tokens": 36353818,
-     "hours": 0.87,
+     "hours": 0.9,
      "owner_messages": 0,
      "rows": [
       {
@@ -219,6 +349,28 @@
        "dollars": "9.79",
        "by": "Claude Code session (Opus 5.5)",
        "note": "measured from the session transcript at list prices (blitz drive measure), to the point of this row; mostly cache reads from subagent hand-backs"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "afro 1924-12-13 1924-12-20 1924-12-27 1925-01-03 1925-01-10 1925-01-17 1925-01-24 1925-01-31 1925-02-07 1925-02-14 1925-02-21 1925-02-28 1925-03-07 1925-03-14 1925-03-21 1925-03-28: blitz drive, stages harvest, map, pair, batch, read, settle, adjudicate, results",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 10 map the session ran as subagents ($0.00 from their transcripts, counted in their records, not here); wall clock 0.3 min; 10 exception(s); summary afro-1924-25-20261213T141526.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "afro 1924-12-13 1924-12-20 1924-12-27 1925-01-03 1925-01-10 1925-01-17 1925-01-24 1925-01-31 1925-02-07 1925-02-14 1925-02-21 1925-02-28 1925-03-07 1925-03-14 1925-03-21 1925-03-28: blitz drive, stages harvest, map, pair, batch, read, settle, adjudicate",
+       "tokens": "0",
+       "hours": "0.03",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 26 read the session ran as subagents ($21.47 from their transcripts, counted in their records, not here); wall clock 1.7 min; 0 exception(s); summary afro-1924-25-20261213T144937.json"
       }
      ],
      "dollars": 14.67,
@@ -232,49 +384,52 @@
      "rows": [],
      "from": "no development rows"
     },
-    "tokens": 49525652,
-    "hours": 1.15,
+    "tokens": 86416480,
+    "hours": 2.25,
     "owner_messages": 0,
-    "dollars": 22.86,
+    "dollars": 45.16,
     "measured": {
-     "tasks": 14,
-     "measured": 14,
+     "tasks": 53,
+     "measured": 43,
      "unmeasured_attempts": 0,
-     "floor": false,
-     "says": "dollars measured for all 14 model tasks (from each task's own usage)"
+     "floor": true,
+     "says": "dollars measured for 43 of 53 model tasks; for the other 10, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
     },
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 49525652.0,
-     "hours": 1.15,
+     "tokens": 28805493.0,
+     "hours": 0.75,
      "owner_messages": 0.0,
-     "dollars": 22.86
+     "dollars": 15.05
     }
    },
    "boxes": {
-    "puzzles": 3,
+    "puzzles": 16,
     "values": {
      "clues": {
-      "tight": 196,
-      "loose": 30,
-      "page": 0
+      "tight": 720,
+      "loose": 127,
+      "page": 9
      },
      "headers": {
-      "tight": 3,
-      "loose": 0,
-      "page": 0
+      "tight": 17,
+      "loose": 4,
+      "page": 3
      }
     },
-    "tight": 199,
-    "of": 229,
-    "share": 0.869,
+    "tight": 737,
+    "of": 880,
+    "share": 0.8375,
     "squares": {
      "grid": {
-      "tight": 3
+      "tight": 5,
+      "loose": 11
      },
      "solution": {
       "loose": 1,
-      "tight": 2
+      "tight": 2,
+      "none": 3,
+      "page": 10
      }
     },
     "difficulty": {
@@ -345,9 +500,9 @@
     },
     {
      "pid": "afro1925-03-07",
-     "title": "This Week's Afro's Crossword Puzzle",
+     "title": "",
      "value": "",
-     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares",
+     "why": "held: shape: reading 1: numbering does not follow the grid: printed 24 (Across, 'Consumed') sits at r5c12 inside the unbroken across run r5c4-r5c14 that starts at 21, so every printed number from 24 on is one higher than standard numbering; across slot boundaries in row 5 cannot be held",
      "link": "/review/puzzle/?p=afro1925-03-07",
      "thumb": {
       "scan": "afro-american-1925-03-07",
@@ -360,14 +515,13 @@
       ],
       "from": "grid page, the grid finder (answer-layout stage, record sha256:f93be26b1987): its quad's bounding box, grid s0-L000-g1 19x21"
      },
-     "ask": "held: open it to see why; the call for the value named says what would release it."
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
     },
     {
      "pid": "afro1925-03-21",
-     "title": "This Week's Afro's Crossword Puzzle",
-     "value": "",
-     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares",
-     "link": "/review/puzzle/?p=afro1925-03-21",
+     "title": "",
+     "value": "clue:D81",
+     "why": "reading 1 proposes 'winds' be corrected to 'wings' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
      "thumb": {
       "scan": "afro-american-1925-03-21",
       "leaf": 0,
@@ -379,26 +533,407 @@
       ],
       "from": "grid page, the grid finder (layout stage, record sha256:cd403448a03d): its quad's bounding box, grid s0-L000-g1 19x19"
      },
-     "ask": "held: open it to see why; the call for the value named says what would release it."
+     "link": "/review/puzzle/?p=afro1925-03-21&v=clue:D81",
+     "ask": "open it and choose the value that matches the scan."
     },
     {
-     "pid": "afro1925-03-28",
+     "pid": "afro1924-12-13",
      "title": "This Week's Afro's Crossword Puzzle",
      "value": "",
-     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares",
-     "link": "/review/puzzle/?p=afro1925-03-28",
+     "why": "held: shape: reading 1: every letter square carries a number (1-36), so the usual numbering does not give the printed numbers; clue order printed out of sequence (14 before 11, 19 before 16); reading 2: every white square carries a printed number (1-36), so the usual numbering does not give the printed numbers; one-letter squares have no clue",
+     "link": "/review/puzzle/?p=afro1924-12-13",
      "thumb": {
-      "scan": "afro-american-1925-03-28",
+      "scan": "afro-american-1924-12-13",
       "leaf": 0,
       "area": [
-       552,
-       483,
-       1273,
-       1173
+       463,
+       541,
+       1189,
+       1231
       ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:98959db1a41c): its quad's bounding box, grid s0-L000-g1 19x19"
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
      },
-     "ask": "held: open it to see why; the call for the value named says what would release it."
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "afro1924-12-20",
+     "title": "",
+     "value": "",
+     "why": "held: shape: reading 1: grid prints a number in every letter square (1-35), not only word starts; clue numbers follow those printed numbers; reading 2: every white square carries a number, so standard numbering does not give the printed clue numbers; several 1-letter words have no clue",
+     "link": "/review/puzzle/?p=afro1924-12-20",
+     "thumb": {
+      "scan": "afro-american-1924-12-20",
+      "leaf": 0,
+      "area": [
+       536,
+       448,
+       1307,
+       1138
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "afro1924-12-27",
+     "title": "",
+     "value": "",
+     "why": "held: shape: reading 1: grid prints no numbers; six 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no clue and get no printed number, so standard numbering gives 30/31 where the list prints 24/25; reading 2: grid prints no numbers; 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no number or clue, so standard numbering (30,31) does not give printed A24, A25",
+     "link": "/review/puzzle/?p=afro1924-12-27",
+     "thumb": {
+      "scan": "afro-american-1924-12-27",
+      "leaf": 0,
+      "area": [
+       743,
+       507,
+       1566,
+       1259
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 11x11"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "afro1925-01-03",
+     "title": "",
+     "value": "",
+     "why": "held: shape: reading 1: every letter square carries a printed number, so standard numbering does not give the printed numbers; clues are labeled by their first square; reading 2: every letter square carries its own number (1-38), so the usual numbering does not give the printed numbers",
+     "link": "/review/puzzle/?p=afro1925-01-03",
+     "thumb": {
+      "scan": "afro-american-1925-01-03",
+      "leaf": 0,
+      "area": [
+       493,
+       511,
+       1295,
+       1206
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "afro1925-01-10",
+     "title": "",
+     "value": "",
+     "why": "held: shape: reading 1: the grid prints no number in r3c4; slot placed for printed 22 Across (AX) from the key; printed numbering differs from standard numbering. Also a printed clue \"11--Self\" in the Horizontal list has no across slot and is left out; reading 2: printed numbering is irregular: 22 (AX, r3c4) has no number in the grid; printed Horizontal 11 \"Self\" has no across slot (key lists no horizontal 11); usual numbering would not give printed numbers",
+     "link": "/review/puzzle/?p=afro1925-01-10",
+     "thumb": {
+      "scan": "afro-american-1925-01-10",
+      "leaf": 0,
+      "area": [
+       631,
+       517,
+       1227,
+       1066
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 8x8"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "afro1925-01-17",
+     "title": "",
+     "value": "",
+     "why": "held: shape: reading 1: every letter square carries its own number (1-40) and clues are labelled by the list of squares; labels use the first number of each list, so printed numbering is not the standard xd numbering; reading 2: every letter square carries its own printed number (1-40) and clues list all squares (e.g. 1, 2, 3--); usual numbering does not give printed numbers; labels use the first printed number of each word",
+     "link": "/review/puzzle/?p=afro1925-01-17",
+     "thumb": {
+      "scan": "afro-american-1925-01-17",
+      "leaf": 0,
+      "area": [
+       549,
+       500,
+       1301,
+       1193
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "afro1925-01-31",
+     "title": "",
+     "value": "",
+     "why": "held: shape: reading 1: printed numbers are not in the usual order (10,11,12,14 on row 5, 9 and 13 on row 6) and squares for A5 and D6 (r3c4, r3c5) carry no printed number; usual numbering does not give the printed numbers; reading 2: printed grid numbers are out of order and 5 and 6 are not printed in the grid; usual numbering does not give the printed numbers",
+     "link": "/review/puzzle/?p=afro1925-01-31",
+     "thumb": {
+      "scan": "afro-american-1925-01-31",
+      "leaf": 0,
+      "area": [
+       617,
+       540,
+       1248,
+       1226
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x9"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "clue:D40",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=clue:D40",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "cell:r8c7",
+     "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=cell:r8c7",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "cell:r8c9",
+     "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=cell:r8c9",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "cell:r3c12",
+     "why": "reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=cell:r3c12",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "cell:r13c14",
+     "why": "reading 1 guessed “?” (key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed)",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=cell:r13c14",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "cell:r8c7",
+     "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=cell:r8c7",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "cell:r8c9",
+     "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=cell:r8c9",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "cell:r3c12",
+     "why": "reading 2 guessed “?” (key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter)",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=cell:r3c12",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "cell:r13c14",
+     "why": "reading 2 guessed “?” (key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key)",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=cell:r13c14",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "clue:A70",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=clue:A70",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "clue:D23",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=afro1925-02-07&v=clue:D23",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "",
+     "why": "check squares-known: 4 square(s) not read ('?')",
+     "link": "/review/puzzle/?p=afro1925-02-07",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
+    },
+    {
+     "pid": "afro1925-02-07",
+     "title": "",
+     "value": "",
+     "why": "check labels-match: 77 clues for 78 slots; no clue for A16",
+     "link": "/review/puzzle/?p=afro1925-02-07",
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
+    },
+    {
+     "pid": "afro1925-02-14",
+     "title": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+     "value": "",
+     "why": "held: shape: reading 2: 32 across (STERNS) has no printed clue unless \"30--Repellings\" is it; 35 across (TOES) has no printed clue; across list prints a 30 with no across slot",
+     "link": "/review/puzzle/?p=afro1925-02-14",
+     "thumb": {
+      "scan": "afro-american-1925-02-14",
+      "leaf": 0,
+      "area": [
+       496,
+       505,
+       1280,
+       1236
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x10"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
     }
    ],
    "rows": [
@@ -505,29 +1040,29 @@
     {
      "pid": "afro1925-03-07",
      "issue": "1925-03-07",
-     "title": "This Week's Afro's Crossword Puzzle",
+     "title": "",
      "state": "held",
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [
-      "pages (solution)"
+      "shape"
      ],
      "held_why": [
-      "pages (solution): no printed key in the window fits the puzzle's black squares"
+      "shape: reading 1: numbering does not follow the grid: printed 24 (Across, 'Consumed') sits at r5c12 inside the unbroken across run r5c4-r5c14 that starts at 21, so every printed number from 24 on is one higher than standard numbering; across slot boundaries in row 5 cannot be held"
      ],
      "out": null,
      "waits_on": [],
      "waits": [],
      "unconfirmed": [],
      "model": {
-      "readings": 0,
-      "tokens": 0,
-      "seconds": 0.0,
+      "readings": 2,
+      "tokens": 4039477,
+      "seconds": 719.7,
       "adjudicator_tokens": 0,
-      "dollars": 0.0,
-      "tasks": 0,
-      "measured": 0,
+      "dollars": 2.4148,
+      "tasks": 2,
+      "measured": 2,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -597,29 +1132,40 @@
     {
      "pid": "afro1925-03-21",
      "issue": "1925-03-21",
-     "title": "This Week's Afro's Crossword Puzzle",
-     "state": "held",
+     "title": "",
+     "state": "waiting",
      "grade": null,
      "xdid": "",
      "shipped_before": false,
-     "held": [
-      "pages (solution)"
-     ],
-     "held_why": [
-      "pages (solution): no printed key in the window fits the puzzle's black squares"
-     ],
+     "held": [],
+     "held_why": [],
      "out": null,
-     "waits_on": [],
-     "waits": [],
-     "unconfirmed": [],
+     "waits_on": [
+      {
+       "value": "clue:D81",
+       "why": "reading 1 proposes 'winds' be corrected to 'wings' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D81: reading 1 proposes 'winds' be corrected to 'wings' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [
+      {
+       "value": "clue:D4",
+       "printed": "Halg",
+       "meant": "Half",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
      "model": {
-      "readings": 0,
-      "tokens": 0,
-      "seconds": 0.0,
-      "adjudicator_tokens": 0,
-      "dollars": 0.0,
-      "tasks": 0,
-      "measured": 0,
+      "readings": 2,
+      "tokens": 3767273,
+      "seconds": 422.7,
+      "adjudicator_tokens": 498747,
+      "dollars": 1.9831,
+      "tasks": 3,
+      "measured": 3,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -641,29 +1187,33 @@
     {
      "pid": "afro1925-03-28",
      "issue": "1925-03-28",
-     "title": "This Week's Afro's Crossword Puzzle",
-     "state": "held",
-     "grade": null,
-     "xdid": "",
+     "title": "",
+     "state": "shipped",
+     "grade": "unsolved",
+     "xdid": "afro1925-03-28",
      "shipped_before": false,
-     "held": [
-      "pages (solution)"
-     ],
-     "held_why": [
-      "pages (solution): no printed key in the window fits the puzzle's black squares"
-     ],
+     "held": [],
+     "held_why": [],
      "out": null,
      "waits_on": [],
      "waits": [],
-     "unconfirmed": [],
+     "unconfirmed": [
+      {
+       "value": "clue:D83",
+       "printed": "astery",
+       "meant": "artery",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
      "model": {
-      "readings": 0,
-      "tokens": 0,
-      "seconds": 0.0,
-      "adjudicator_tokens": 0,
-      "dollars": 0.0,
-      "tasks": 0,
-      "measured": 0,
+      "readings": 2,
+      "tokens": 4268394,
+      "seconds": 357.8,
+      "adjudicator_tokens": 422843,
+      "dollars": 2.459,
+      "tasks": 3,
+      "measured": 3,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -681,9 +1231,523 @@
       ],
       "from": "grid page, the grid finder (answer-layout stage, record sha256:98959db1a41c): its quad's bounding box, grid s0-L000-g1 19x19"
      }
+    },
+    {
+     "pid": "afro1924-12-13",
+     "issue": "1924-12-13",
+     "title": "This Week's Afro's Crossword Puzzle",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: every letter square carries a number (1-36), so the usual numbering does not give the printed numbers; clue order printed out of sequence (14 before 11, 19 before 16); reading 2: every white square carries a printed number (1-36), so the usual numbering does not give the printed numbers; one-letter squares have no clue"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2195626,
+      "seconds": 207.8,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4063,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1924-12-13",
+      "leaf": 0,
+      "area": [
+       463,
+       541,
+       1189,
+       1231
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
+     }
+    },
+    {
+     "pid": "afro1924-12-20",
+     "issue": "1924-12-20",
+     "title": "",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: grid prints a number in every letter square (1-35), not only word starts; clue numbers follow those printed numbers; reading 2: every white square carries a number, so standard numbering does not give the printed clue numbers; several 1-letter words have no clue"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2626209,
+      "seconds": 198.4,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4145,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1924-12-20",
+      "leaf": 0,
+      "area": [
+       536,
+       448,
+       1307,
+       1138
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
+     }
+    },
+    {
+     "pid": "afro1924-12-27",
+     "issue": "1924-12-27",
+     "title": "",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: grid prints no numbers; six 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no clue and get no printed number, so standard numbering gives 30/31 where the list prints 24/25; reading 2: grid prints no numbers; 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no number or clue, so standard numbering (30,31) does not give printed A24, A25"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [
+      {
+       "value": "clue:A25",
+       "printed": "Anmated",
+       "meant": "Animated",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 2544710,
+      "seconds": 280.2,
+      "adjudicator_tokens": 0,
+      "dollars": 1.7039,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1924-12-27",
+      "leaf": 0,
+      "area": [
+       743,
+       507,
+       1566,
+       1259
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 11x11"
+     }
+    },
+    {
+     "pid": "afro1925-01-03",
+     "issue": "1925-01-03",
+     "title": "",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: every letter square carries a printed number, so standard numbering does not give the printed numbers; clues are labeled by their first square; reading 2: every letter square carries its own number (1-38), so the usual numbering does not give the printed numbers"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [
+      {
+       "value": "clue:D16",
+       "printed": "t opropel",
+       "meant": "to propel",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 1793634,
+      "seconds": 142.4,
+      "adjudicator_tokens": 0,
+      "dollars": 1.1491,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1925-01-03",
+      "leaf": 0,
+      "area": [
+       493,
+       511,
+       1295,
+       1206
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
+     }
+    },
+    {
+     "pid": "afro1925-01-10",
+     "issue": "1925-01-10",
+     "title": "",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: the grid prints no number in r3c4; slot placed for printed 22 Across (AX) from the key; printed numbering differs from standard numbering. Also a printed clue \"11--Self\" in the Horizontal list has no across slot and is left out; reading 2: printed numbering is irregular: 22 (AX, r3c4) has no number in the grid; printed Horizontal 11 \"Self\" has no across slot (key lists no horizontal 11); usual numbering would not give printed numbers"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [
+      {
+       "value": "clue:D5",
+       "printed": "bouvine",
+       "meant": "bovine",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 2084144,
+      "seconds": 186.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3432,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1925-01-10",
+      "leaf": 0,
+      "area": [
+       631,
+       517,
+       1227,
+       1066
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 8x8"
+     }
+    },
+    {
+     "pid": "afro1925-01-17",
+     "issue": "1925-01-17",
+     "title": "",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: every letter square carries its own number (1-40) and clues are labelled by the list of squares; labels use the first number of each list, so printed numbering is not the standard xd numbering; reading 2: every letter square carries its own printed number (1-40) and clues list all squares (e.g. 1, 2, 3--); usual numbering does not give printed numbers; labels use the first printed number of each word"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2396156,
+      "seconds": 196.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3879,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1925-01-17",
+      "leaf": 0,
+      "area": [
+       549,
+       500,
+       1301,
+       1193
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
+     }
+    },
+    {
+     "pid": "afro1925-01-24",
+     "issue": "1925-01-24",
+     "title": "",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "afro1925-01-24",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2176841,
+      "seconds": 189.5,
+      "adjudicator_tokens": 278070,
+      "dollars": 1.524,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1925-01-24",
+      "leaf": 0,
+      "area": [
+       571,
+       528,
+       1273,
+       1185
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 9x9"
+     }
+    },
+    {
+     "pid": "afro1925-01-31",
+     "issue": "1925-01-31",
+     "title": "",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: printed numbers are not in the usual order (10,11,12,14 on row 5, 9 and 13 on row 6) and squares for A5 and D6 (r3c4, r3c5) carry no printed number; usual numbering does not give the printed numbers; reading 2: printed grid numbers are out of order and 5 and 6 are not printed in the grid; usual numbering does not give the printed numbers"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2612953,
+      "seconds": 216.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.5523,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1925-01-31",
+      "leaf": 0,
+      "area": [
+       617,
+       540,
+       1248,
+       1226
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x9"
+     }
+    },
+    {
+     "pid": "afro1925-02-07",
+     "issue": "1925-02-07",
+     "title": "",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D40",
+       "why": "the readings differ (not adjudicated)"
+      },
+      {
+       "value": "cell:r8c7",
+       "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)"
+      },
+      {
+       "value": "cell:r8c9",
+       "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)"
+      },
+      {
+       "value": "cell:r3c12",
+       "why": "reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)"
+      },
+      {
+       "value": "cell:r13c14",
+       "why": "reading 1 guessed “?” (key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed)"
+      },
+      {
+       "value": "cell:r8c7",
+       "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)"
+      },
+      {
+       "value": "cell:r8c9",
+       "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)"
+      },
+      {
+       "value": "cell:r3c12",
+       "why": "reading 2 guessed “?” (key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter)"
+      },
+      {
+       "value": "cell:r13c14",
+       "why": "reading 2 guessed “?” (key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key)"
+      },
+      {
+       "value": "clue:A70",
+       "why": "no box on the page"
+      },
+      {
+       "value": "clue:D23",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "clue:D40: the readings differ (not adjudicated)",
+      "cell:r8c7: reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
+      "cell:r8c9: reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
+      "cell:r3c12: reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)",
+      "cell:r13c14: reading 1 guessed “?” (key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed)",
+      "cell:r8c7: reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
+      "cell:r8c9: reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
+      "cell:r3c12: reading 2 guessed “?” (key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter)",
+      "cell:r13c14: reading 2 guessed “?” (key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key)",
+      "check squares-known: 4 square(s) not read ('?')",
+      "check labels-match: 77 clues for 78 slots; no clue for A16",
+      "no box on the page for 2 clue(s): A70, D23"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 4647684,
+      "seconds": 524.3,
+      "adjudicator_tokens": 0,
+      "dollars": 2.5961,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1925-02-07",
+      "leaf": 0,
+      "area": [
+       543,
+       496,
+       1688,
+       1594
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "afro1925-02-14",
+     "issue": "1925-02-14",
+     "title": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 2: 32 across (STERNS) has no printed clue unless \"30--Repellings\" is it; 35 across (TOES) has no printed clue; across list prints a 30 with no across slot"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1737727,
+      "seconds": 218.4,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3659,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "afro-american-1925-02-14",
+      "leaf": 0,
+      "area": [
+       496,
+       505,
+       1280,
+       1236
+      ],
+      "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x10"
+     }
     }
    ],
-   "line": "6 puzzles: 1 shipped (1 clean), 1 waiting, 4 held, $22.86 and 49,525,652 tokens per shipped puzzle",
+   "line": "16 puzzles: 3 shipped (2 clean, 1 unsolved), 3 waiting, 10 held, $15.05 and 28,805,493 tokens per shipped puzzle",
    "repeats_out": [],
    "parts_out": [],
    "audit": null,
@@ -704,28 +1768,28 @@
     },
     {
      "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
-     "value": "2 of 5 = 40%",
+     "value": "5 of 6 = 83%",
      "threshold": "4 in 5 (80%)",
-     "met": true,
-     "on": "1 shipped + 1 waiting on at most 3 calls, of 6 counted less 1 held for shape"
+     "met": false,
+     "on": "3 shipped + 2 waiting on at most 3 calls, of 16 counted less 10 held for shape; waiting on more than 3: afro1925-02-07"
     },
     {
      "rule": "tight boxes under 90% of the clues",
-     "value": "86.9%",
+     "value": "83.8%",
      "threshold": "90%",
      "met": true,
-     "on": "199 tight of 229 clue lines and headers, as the traces recorded them"
+     "on": "737 tight of 880 clue lines and headers, as the traces recorded them"
     },
     {
      "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
-     "value": "$22.86",
+     "value": "$15.05",
      "threshold": "$15",
      "met": true,
      "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
     },
     {
      "rule": "more than one owner message per five shipped puzzles",
-     "value": "0 for 1 shipped: 0.00 per five",
+     "value": "0 for 3 shipped: 0.00 per five",
      "threshold": "1 per five",
      "met": false,
      "on": "the operating rows' owner_messages"
@@ -753,12 +1817,67 @@
      "by": "reading 1",
      "class": "letters",
      "link": "/review/puzzle/?p=afro1925-03-14&v=clue:D69"
+    },
+    {
+     "pid": "afro1925-03-21",
+     "title": "",
+     "state": "waiting",
+     "value": "clue:D4",
+     "printed": "Halg",
+     "meant": "Half",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=afro1925-03-21&v=clue:D4"
+    },
+    {
+     "pid": "afro1925-03-28",
+     "title": "",
+     "state": "shipped",
+     "value": "clue:D83",
+     "printed": "astery",
+     "meant": "artery",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=afro1925-03-28&v=clue:D83"
+    },
+    {
+     "pid": "afro1924-12-27",
+     "title": "",
+     "state": "held",
+     "value": "clue:A25",
+     "printed": "Anmated",
+     "meant": "Animated",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=afro1924-12-27&v=clue:A25"
+    },
+    {
+     "pid": "afro1925-01-03",
+     "title": "",
+     "state": "held",
+     "value": "clue:D16",
+     "printed": "t opropel",
+     "meant": "to propel",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=afro1925-01-03&v=clue:D16"
+    },
+    {
+     "pid": "afro1925-01-10",
+     "title": "",
+     "state": "held",
+     "value": "clue:D5",
+     "printed": "bouvine",
+     "meant": "bovine",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=afro1925-01-10&v=clue:D5"
     }
    ],
    "editions": {
     "published": null,
     "rows": {
-     "held": 1
+     "held": 3
     },
     "shipped_in": [
      "afro-1924-25"
@@ -773,36 +1892,36 @@
   {
    "batch": "afro-1924-25",
    "began": "2026-12-13",
-   "puzzles": 6,
-   "shipped": 1,
-   "waiting": 1,
-   "held": 4,
-   "tokens": 49525652,
-   "dollars": 22.86,
-   "dollars_per_shipped": 22.86,
-   "dollars_floor": false,
+   "puzzles": 16,
+   "shipped": 3,
+   "waiting": 3,
+   "held": 10,
+   "tokens": 86416480,
+   "dollars": 45.16,
+   "dollars_per_shipped": 15.05,
+   "dollars_floor": true,
    "owner_messages": 0,
    "accuracy": "no audit yet"
   }
  ],
  "whole": {
-  "puzzles": 6,
+  "puzzles": 16,
   "states": {
    "counted": 0,
    "located": 0,
    "read": 0,
    "settled": 0,
-   "shipped": 1,
-   "waiting": 1,
-   "held": 4,
+   "shipped": 3,
+   "waiting": 3,
+   "held": 10,
    "out": 0
   },
   "shipped_by_grade": {
-   "clean": 1
+   "clean": 2,
+   "unsolved": 1
   },
   "held_by_reason": {
-   "shape": 1,
-   "pages (solution)": 3
+   "shape": 10
   },
   "reopened": [],
   "accuracy": {
@@ -811,23 +1930,23 @@
    "puzzles": 0,
    "says": "no audit yet"
   },
-  "line": "6 puzzles: 1 shipped (1 clean), 1 waiting, 4 held, $8.19 and 13,171,834 tokens per shipped puzzle",
+  "line": "16 puzzles: 3 shipped (2 clean, 1 unsolved), 3 waiting, 10 held, $10.16 and 16,687,554 tokens per shipped puzzle",
   "cost": {
-   "tokens": 13171834,
-   "hours": 0.28,
-   "dollars": 8.19,
+   "tokens": 50062662,
+   "hours": 1.35,
+   "dollars": 30.49,
    "per_shipped": {
-    "tokens": 13171834.0,
-    "hours": 0.28,
+    "tokens": 16687554.0,
+    "hours": 0.45,
     "owner_messages": 0.0,
-    "dollars": 8.19
+    "dollars": 10.16
    },
    "measured": {
-    "tasks": 14,
-    "measured": 14,
+    "tasks": 53,
+    "measured": 43,
     "unmeasured_attempts": 0,
-    "floor": false,
-    "says": "dollars measured for all 14 model tasks (from each task's own usage)"
+    "floor": true,
+    "says": "dollars measured for 43 of 53 model tasks; for the other 10, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
    }
   }
  }

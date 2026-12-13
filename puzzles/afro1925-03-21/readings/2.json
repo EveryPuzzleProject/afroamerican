@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:93ea54d1bafa677df7f9cc85d83301b0b5df753d971b3394f714b38b50cda0e5"
+ },
+ "tokens": 1670393,
+ "seconds": 136.9,
+ "made": "2026-12-13T19:48:14Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:bff42bd7c295d7e5d165773dc015456dc64069ea742f348d37ec9777b3b14413",
+ "doubts": "sha256:8f41bcf240931daa031b1435668bdbaf0dbc62d3d345c81c7787d5a80521ebe1",
+ "notes": "GRID: 19x19 (across by down), counted from the ruled lines; symmetric; numbering runs 1-93 and matches every printed number checked.\n\nNo printed solution in the folder: all letter squares are `.`. (A small \"Afro's Crossword Puzzle Answer\" heading below the clues starts another item, outside this task's outline; not used.)\n\nHeading over the grid: \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\", with \"(Copyright, 1925.)\" below the grid. No byline. Recorded the heading as Feature.\n\nClues: \"Horizontal.\" 51 and \"Vertical.\" 51, in two columns under the grid. All readable.\n- D4 printed \"Halg cooked\" (g with descender), presumably for \"Half\"; kept as printed.\n- D81 \"Having winds\" as I read it.\n- Row 12 column 13 is a black square with a faint stray mark like \"7\" printed in it; it is black by the symmetric pattern and the darkness of the print.\n\nNo circled or shaded squares. No unclued words.\n\nSELF-CHECK: script over out.xd: 19 rows x 19 cols all equal length; 51 across clues = 51 across slots, 51 down clues = 51 down slots; clue numbers match the grid's numbering exactly (no answers to check: no solution).\n",
+ "usage": {
+  "input": 40,
+  "output": 10932,
+  "cache_read": 1598007,
+  "cache_write": 61414
+ },
+ "dollars": 0.8455,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6d4e03abacb8796f.jsonl): every model call's usage, at list prices"
+}

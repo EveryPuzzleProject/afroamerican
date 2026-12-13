@@ -1,10 +1,10 @@
 {
  "format": "issue-pairing/1",
- "version": "pair/1",
+ "version": "pair/2",
  "issue": "1925-03-21",
- "made": "2026-12-13T18:41:31Z",
+ "made": "2026-12-13T19:20:29Z",
  "tool": "blitz 0.1.0",
- "pins": "none",
+ "pins": "sha256:3cefcba5455d0ac6ee0650c3e7fbfd4481f8340111752e4cc700fa501d9503f3",
  "puzzles": [
   {
    "pid": "afro1925-03-21",
@@ -18,15 +18,16 @@
     "1925-03-21",
     "1925-03-28"
    ],
-   "candidates": [],
-   "decision": "none"
+   "decision": "unsolved",
+   "pinned_unsolved": "a person said to read it unsolved (owner): 2026-12-13: read it unsolved; its key is added when found"
   }
  ],
  "counts": {
   "paired": 0,
   "pinned": 0,
+  "unsolved": 1,
   "choose": 0,
-  "none": 1
+  "none": 0
  },
  "inputs": {
   "1925-03-21/count.json": "sha256:b98641dd10988bcb96d65ecc556c593c3b99f149c079fea9990b98de3164189c",
@@ -34,6 +35,6 @@
   "1925-03-21/pages.json": "sha256:bf9c0f9392e3494cd24741e87739fe0b33bcc767d5a9d5e5b473aa695f3c6b6f",
   "1925-03-28/pages.json": "sha256:3844f7c0f7c4c0cc4fca01d33ee9931981c282f9e1677021473784cb5571392d",
   "rules/harvest.json": "sha256:191fa51186dde1c6d5ca998db47542371678e41ce6b83d93cac13a1dbb23efe9",
-  "rules/pins.tsv": "none"
+  "rules/pins.tsv": "sha256:3cefcba5455d0ac6ee0650c3e7fbfd4481f8340111752e4cc700fa501d9503f3"
  }
 }
