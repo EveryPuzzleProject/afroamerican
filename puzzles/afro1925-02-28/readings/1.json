@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:6ec155ae8215df9a989a334e3093d53d4e26a4a52c3f01d02de09d47d5f2f6ea",
+  "s2-leaf0000": "sha256:3c957ca56fe327e952da776f8964048d34505929fdbe286b15cfe70817216483"
+ },
+ "tokens": 1232281,
+ "seconds": 129.1,
+ "made": "2026-12-13T18:48:52Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f4e237f745860b9fa29a6922c9e79bb51f352aace3cf09cc150594a1989fced7",
+ "doubts": "sha256:e267983d49ea1b13398c8ac085e51013ba22519715acc6d7a1f5b5b42adca2f7",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0000; matches the key's 15x15).\n\nKey: \"Afro's Crossword Puzzle Answer\" on s2-leaf0000 (the small grid outlined in red, left column below \"Week's Best Motto\"/beside \"Embarrassing Moment\"). It is this puzzle's: its black-square pattern matches the leaf0000 grid exactly, and its entries fit the clues (FINALE / The end, PLACID / Serene, POMADE / Ointment).\n\nHeaders: the grid is printed under \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\" with \"(Copyright, 1925.)\" below it; no title or constructor printed. Clue lists are headed \"Horizontal.\" and \"Vertical.\"\n\nNo circled or shaded squares.\n\nWord with no printed clue: A29 VIA (row 5, cols 13-15). The Horizontal list goes 28, 30 with no 29.\n\nClue numbers in the bold type are heavily blotted (e.g. 23 reads like 28, 68 like 08); labels follow the grid's numbering, which matches the printed grid numbers.\n\nA stray ink mark crosses the key around rows 12-13, col 7 (second L of LLAMA, E of TRUE); letters still visible.\n\nSELF-CHECK: answers taken from the grid slots, so all lengths match; clue labels match grid numbering (39 across clues for 40 across slots, the missing one A29 unclued; 40 down clues for 40 down slots); no clue without a slot.\n",
+ "usage": {
+  "input": 28,
+  "output": 12900,
+  "cache_read": 1151623,
+  "cache_write": 67730
+ },
+ "dollars": 0.8271,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a315f754dc1e99b72.jsonl): every model call's usage, at list prices"
+}

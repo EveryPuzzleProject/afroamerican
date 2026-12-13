@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:ad16a564940674edf9bce3baed7bd209eec95dd2e93d683d21b2a1460eccc71e",
+  "s2-leaf0000": "sha256:b7133365f80223887664502a633a194e2472bc8f62afec864e12173fb1396a97"
+ },
+ "tokens": 1346987,
+ "seconds": 116.6,
+ "made": "2026-12-13T18:48:52Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6e144a83ec4ede8ad5de73be44ba963625b6ec524582b53bfdab8e9cb977e575",
+ "doubts": "sha256:4497ac62254d9f7a20151ad57169030dd5224a09686b179196c5e658cbba655b",
+ "notes": "GRID: 11x11 (across by down), counted on the puzzle grid on leaf0000 (Afro-American Magazine Page, \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\", Copyright 1925).\n\nSolution: the \"Afro's Crossword Puzzle Answer\" grid on s2-leaf0000 (left column, the one outlined). It is this puzzle's: its black-square pattern matches the puzzle grid square for square, and its words fit every clue (APRIL, STATE, LEAS, BRAN, ...). All letters are clearly printed.\n\nNumbering is not the usual scheme: across words are numbered 1-26 (in a slightly odd order: 9 at r3c5 before 6 at r3c9; 19 at r8c1, 17 at r8c4, 18 at r9c5), and down words that do not start at an across-numbered square get 27-44. Clue labels use the printed numbers. The down slot at r5c9 (NEE) has no number printed in the grid but is clued as 37 in the Vertical list; I assigned it 37.\n\nWords with no printed clue: A5 (r3c1-3, OAT) is numbered 5 in the grid but the Horizontal list goes 4, 6. Single-letter runs (across: r2c6, r5c1, r5c11, r7c1, r7c11; down: r1c5, r1c7, r6c2, r6c10, r11c5, r11c7) have no clues, as usual.\n\nNo circled or shaded squares. D32 \"Caudel appendage\" written as printed (misprint for Caudal?).\n\nSELF-CHECK: script work/check.py: 26 across slots, 26 down slots; 25 across clues (only A5 unclued), 26 down clues; every answer matches its slot letters and length; every clue number matches a printed grid number.\n",
+ "usage": {
+  "input": 32,
+  "output": 11849,
+  "cache_read": 1275662,
+  "cache_write": 59444
+ },
+ "dollars": 0.7895,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a55adb7f280d4ae62.jsonl): every model call's usage, at list prices"
+}

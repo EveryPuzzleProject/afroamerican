@@ -1,0 +1,66 @@
+{
+ "format": "harvest-rules/1",
+ "publication": "afro",
+ "note": "The Afro-American (Baltimore), 'This Week's Afro's Crossword Puzzle', 1924-12-13 to 1925-03-28 (blitz formats/issue-folder.md, Rules). One page an issue, the Magazine Page, saved by hand into afroamerican-scans (pages.tsv, xword-ocr's folder format; issue keys afro-american-<date>).",
+ "scans": {
+  "from": "folder",
+  "key": "afro-american-{issue}",
+  "folder": "~/Projects/afroamerican-scans"
+ },
+ "issue_list": "rules/issues.tsv",
+ "pid": "{pub}{issue}",
+ "keys": [
+  {
+   "to": "1925-02-14",
+   "where": [
+    "later issue"
+   ],
+   "window": 2,
+   "form": "word list",
+   "at": 2,
+   "note": "the paper's own puzzles: the answers ran two weeks later in 'Aunt Dilsey's Puzzle Corner' as a list of words, not a solved grid (README; puzzles.tsv answers_seen)"
+  },
+  {
+   "from": "1925-02-21",
+   "where": [
+    "later issue",
+    "same issue"
+   ],
+   "window": 3,
+   "note": "the six '(Copyright, 1925.)' puzzles: a solved grid headed 'Afro's Crossword Puzzle Answer' runs on a later page (1925-03-14 has one); answers to 03-21 and 03-28 would be on April pages, not saved"
+  }
+ ],
+ "key_pitch": [
+  15,
+  80
+ ],
+ "clue_number_dash": true,
+ "clue_number_dash_note": "the bought-in puzzles of 1925 print '1—The end': a number and a dash, no full stop",
+ "pattern_fit": "window",
+ "pattern_fit_note": "one page an issue: every page of the window is fitted (a few seconds a puzzle)",
+ "map_clue_pages": true,
+ "map_clue_pages_note": "the home-made grids of 1924-25 are hand-ruled, with broken rules: the pinned grid finder found none of the ten, so each page with a clue list is shown to the map model, which can say 'grid missed'",
+ "scope": {
+  "crossword": {
+   "in": true,
+   "why": "the paper's weekly crossword"
+  },
+  "diagramless": {
+   "in": true,
+   "why": "counted, held for shape"
+  },
+  "cryptic": {
+   "in": true,
+   "why": "the weekly puzzle, whatever its style"
+  },
+  "variety": {
+   "in": false,
+   "why": "not a crossword"
+  }
+ },
+ "ocr": {
+  "tiles": 2,
+  "why": "the clue lists are small newspaper type on a whole page of about 3350x4170 pixels, as on the New York World's pages, where whole-page OCR missed most clue lines (newyorkworld rules/harvest.json)"
+ },
+ "map_note": "A weekly Black newspaper's Magazine Page, one page an issue: news features, columns, women's and children's items, advertisements. The crossword is 'This Week's Afro's Crossword Puzzle': one grid with its Horizontal/Vertical (or Across/Down) clue lists beside or below it, sometimes continued in the next column. Beside it is 'Aunt Dilsey's Puzzle Corner', which prints prize winners, a list of honorable mentions, and the answers to the puzzle of two weeks before. To mid-February 1925 those answers are a list of words (by clue number, or by runs of squares such as '1, 2, 3, 4'), not a grid; from late February a solved grid may appear, headed 'Afro's Crossword Puzzle Answer'. A small solved grid (1924-12-20) is an answer grid. Some home-made grids number every square (1924-12-27, 1925-01-17), and one (1925-03-07) is heart-shaped. Other grids on the page are rare: tables, puzzles that are not crosswords, advertisements."
+}

@@ -1,0 +1,922 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1924-12-13",
+ "publication": "afro",
+ "made": "2026-12-13T18:38:33Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "scans": [
+  {
+   "n": 0,
+   "scan": "afro-american-1924-12-13",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:8c196c6ce6d59e02f45aed9b943dce2a74d3806b17ce41ce614c0bf035865ad6",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "afro-american-1924-12-13",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3329,
+    4159
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:36be87e9e844a16d40228b3c0700c9a2519d937d9eb408ab0974260779852b05"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:8b0cc1b434d72dc11cfb2d9035a9b8fe7043ce3a66e00e77925ed91c7402ce05"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c"
+    }
+   },
+   "grids": [],
+   "lines": 1570,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      62,
+      127,
+      1632,
+      4063
+     ],
+     "clue_lines": 10,
+     "heading": "DOWN,",
+     "numbers": [
+      1,
+      3,
+      4,
+      6,
+      10,
+      12,
+      14,
+      19,
+      817,
+      918
+     ],
+     "first": "Saturday, December 13",
+     "n": 662
+    },
+    {
+     "id": "b2",
+     "box": [
+      0,
+      450,
+      54,
+      1426
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      2
+     ],
+     "first": "g. Ha",
+     "n": 41
+    },
+    {
+     "id": "b3",
+     "box": [
+      0,
+      1675,
+      36,
+      1698
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ET",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      0,
+      2220,
+      24,
+      2258
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "st",
+     "n": 2
+    },
+    {
+     "id": "b5",
+     "box": [
+      0,
+      2416,
+      20,
+      2465
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "9",
+     "n": 2
+    },
+    {
+     "id": "b6",
+     "box": [
+      67,
+      3031,
+      189,
+      3061
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ligent woman.",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      64,
+      3808,
+      429,
+      4049
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "guide to show you how.",
+     "n": 12
+    },
+    {
+     "id": "b8",
+     "box": [
+      601,
+      136,
+      919,
+      178
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Call VErnon 6016",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      496,
+      476,
+      1170,
+      551
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+     "n": 5
+    },
+    {
+     "id": "b10",
+     "box": [
+      499,
+      625,
+      518,
+      646
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "6",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      705,
+      629,
+      726,
+      651
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "7",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      491,
+      722,
+      520,
+      746
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "11",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      598,
+      723,
+      628,
+      747
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "12",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      598,
+      822,
+      630,
+      849
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "17",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      489,
+      823,
+      523,
+      845
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "16",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      703,
+      824,
+      733,
+      848
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "18",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      487,
+      921,
+      519,
+      945
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "22",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      595,
+      922,
+      627,
+      946
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "23",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      483,
+      1021,
+      521,
+      1048
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "27",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      702,
+      1021,
+      732,
+      1044
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "28",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      593,
+      1119,
+      629,
+      1146
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "32",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      708,
+      1120,
+      739,
+      1144
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "33",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      819,
+      629,
+      841,
+      650
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "8",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      920,
+      629,
+      941,
+      651
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "9",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      811,
+      725,
+      842,
+      749
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "13",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      1030,
+      728,
+      1055,
+      746
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "14",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      1024,
+      823,
+      1056,
+      846
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "20",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      922,
+      825,
+      950,
+      848
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "19",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      808,
+      923,
+      838,
+      945
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "24",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      1025,
+      923,
+      1055,
+      948
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "25",
+     "n": 1
+    },
+    {
+     "id": "b31",
+     "box": [
+      809,
+      1022,
+      839,
+      1044
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "29",
+     "n": 1
+    },
+    {
+     "id": "b32",
+     "box": [
+      815,
+      1119,
+      850,
+      1145
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "34",
+     "n": 1
+    },
+    {
+     "id": "b33",
+     "box": [
+      922,
+      1120,
+      954,
+      1144
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "35",
+     "n": 1
+    },
+    {
+     "id": "b34",
+     "box": [
+      1024,
+      1122,
+      1056,
+      1145
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "35",
+     "n": 1
+    },
+    {
+     "id": "b35",
+     "box": [
+      928,
+      3388,
+      1556,
+      4035
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ATLAS DOLL COMPANY",
+     "n": 15
+    },
+    {
+     "id": "b36",
+     "box": [
+      1153,
+      134,
+      2082,
+      3170
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      4,
+      904
+     ],
+     "first": "The Afro-American—South's Biggest",
+     "n": 197
+    },
+    {
+     "id": "b37",
+     "box": [
+      1228,
+      474,
+      1558,
+      534
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "LETTERS TO SANTA",
+     "n": 1
+    },
+    {
+     "id": "b38",
+     "box": [
+      1137,
+      626,
+      1166,
+      648
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "10",
+     "n": 1
+    },
+    {
+     "id": "b39",
+     "box": [
+      1134,
+      724,
+      1165,
+      747
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "15",
+     "n": 1
+    },
+    {
+     "id": "b40",
+     "box": [
+      1135,
+      823,
+      1166,
+      846
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "21",
+     "n": 1
+    },
+    {
+     "id": "b41",
+     "box": [
+      1132,
+      922,
+      1164,
+      946
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "25",
+     "n": 1
+    },
+    {
+     "id": "b42",
+     "box": [
+      1132,
+      1023,
+      1164,
+      1047
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "31",
+     "n": 1
+    },
+    {
+     "id": "b43",
+     "box": [
+      1230,
+      1574,
+      1267,
+      1600
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "St.",
+     "n": 1
+    },
+    {
+     "id": "b44",
+     "box": [
+      1198,
+      2611,
+      1420,
+      2745
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "DouN",
+     "n": 3
+    },
+    {
+     "id": "b45",
+     "box": [
+      1252,
+      2824,
+      1310,
+      2916
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "G",
+     "n": 1
+    },
+    {
+     "id": "b46",
+     "box": [
+      1566,
+      4002,
+      1599,
+      4031
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "tf",
+     "n": 1
+    },
+    {
+     "id": "b47",
+     "box": [
+      1816,
+      2013,
+      1837,
+      2031
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "-0",
+     "n": 1
+    },
+    {
+     "id": "b48",
+     "box": [
+      1835,
+      3006,
+      1895,
+      3027
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "more",
+     "n": 1
+    },
+    {
+     "id": "b49",
+     "box": [
+      1656,
+      3204,
+      2012,
+      4035
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "EVERY NEGRO",
+     "n": 32
+    },
+    {
+     "id": "b50",
+     "box": [
+      2115,
+      236,
+      3158,
+      424
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"By Sanction of Law\"",
+     "n": 6
+    },
+    {
+     "id": "b51",
+     "box": [
+      2029,
+      478,
+      2830,
+      2765
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "a loud noise. Those who had been",
+     "n": 342
+    },
+    {
+     "id": "b52",
+     "box": [
+      2091,
+      3675,
+      3121,
+      3987
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Pluko",
+     "n": 6
+    },
+    {
+     "id": "b53",
+     "box": [
+      2366,
+      127,
+      2685,
+      174
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Call VErnon 6017",
+     "n": 1
+    },
+    {
+     "id": "b54",
+     "box": [
+      2826,
+      478,
+      3230,
+      2757
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN ",
+     "numbers": [],
+     "first": "\"Where's Dr. Tansey,\"",
+     "n": 175
+    },
+    {
+     "id": "b55",
+     "box": [
+      2681,
+      2809,
+      3027,
+      3517
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Whois She",
+     "n": 24
+    },
+    {
+     "id": "b56",
+     "box": [
+      2984,
+      128,
+      3226,
+      177
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Page Thirteen",
+     "n": 1
+    },
+    {
+     "id": "b57",
+     "box": [
+      2859,
+      3586,
+      3056,
+      3710
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CENTS",
+     "n": 5
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "continued",
+     "quote": "Continued",
+     "line": "(Continued",
+     "box": [
+      2902,
+      2736,
+      3025,
+      2757
+     ],
+     "folios": [],
+     "leaves": []
+    },
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S",
+     "box": [
+      98,
+      639,
+      382,
+      683
+     ],
+     "folios": [],
+     "leaves": []
+    },
+    {
+     "kind": "answer-heading",
+     "quote": "answers to the Puzzle",
+     "line": "Send answers to the Puzzle Editor. The Afro-American. Prize given for",
+     "box": [
+      449,
+      1223,
+      1224,
+      1249
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 0,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 3,
+  "duplicates": 0
+ }
+}

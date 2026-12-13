@@ -1,0 +1,45 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-01-24",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:09Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:e928af9f750ff54f865b4b8d86df91a57f3d10fda9e077da4bbab749516b9ed8",
+  "map.json": "sha256:55af8f0a19fb39dc49c9ef415f16b00216d90b7772cd0530d98cfa51fadf91ed"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "The crossword 'THIS WEEK'S AFRO'S CROSSWORD PUZZLE' (heading b5) prints its grid at the top of block b12 (left-centre of the page, roughly x 540-1340, y 480-1200 in block coordinates), with its Horizontal and Vertical clue lists below the grid inside b12; the grid finder drew no grid there."
+  }
+ ],
+ "counts": {
+  "printed": 0,
+  "by_kind": {
+   "crossword": 0,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 0,
+  "letter_grid": 0,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

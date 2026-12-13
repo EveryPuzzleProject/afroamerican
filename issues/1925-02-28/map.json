@@ -1,0 +1,86 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-28",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:07Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 292307,
+ "seconds": 12.6,
+ "usage": {
+  "input": 8,
+  "output": 928,
+  "cache_read": 249293,
+  "cache_write": 42078
+ },
+ "dollars": 0.2788,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4e685572bcdedabb.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:08a5f78dcf18595142513e69e57ce1b00bff8ae81701919e026a04d29a57bb81"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.38379,
+   "source": "sha256:6ec155ae8215df9a989a334e3093d53d4e26a4a52c3f01d02de09d47d5f2f6ea"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b4"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists both sit in block b4 below the grid. The 'Answer to last week's cross-word puzzle' in Aunt Dilsey's Puzzle Corner (inside b1) is a word list answering an earlier puzzle, not this one.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "35 of 40 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.431,
+     "share_valid": 0.969,
+     "says": "31 of the grid's 72 clue numbers start OCR lines in the areas named (43%, at least 40%); 31 of the 32 numbers read are start squares of the grid (97%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword on the Magazine Page; the answer to the previous puzzle is printed as a word list, not a grid.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

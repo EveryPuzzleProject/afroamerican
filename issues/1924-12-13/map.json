@@ -1,0 +1,52 @@
+{
+ "format": "issue-map/1",
+ "issue": "1924-12-13",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:01Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 291643,
+ "seconds": 15.6,
+ "usage": {
+  "input": 8,
+  "output": 1123,
+  "cache_read": 248651,
+  "cache_write": 41861
+ },
+ "dollars": 0.2815,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7dfbb5ad2853bb80.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:4e5c361575b557c0bc1d6b8edfec7aa8bbd408b7b8fedc45514f7ae22e66d0a8"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.38471,
+   "source": "sha256:36be87e9e844a16d40228b3c0700c9a2519d937d9eb408ab0974260779852b05"
+  }
+ },
+ "grids": [],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "'This Week's Afro's Crossword Puzzle' (heading block b9) prints a numbered crossword grid below its heading, upper left-center of the page (about x 440-1170, y 500-1180), with no grid drawn by the finder. Its Horizontal and Vertical clue lists sit just below the grid, inside block b1 (the OCR merged them into the page-wide block)."
+  }
+ ],
+ "notes": "One crossword this issue: 'This Week's Afro's Crossword Puzzle', grid missed by the finder (see doubts); clues are in b1. Aunt Dilsey's Puzzle Corner (left column, in b1) prints the answers to an earlier puzzle as a word list, not a grid. No other puzzles on the page.",
+ "counts": {
+  "grids": 0,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 0,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {}
+ }
+}

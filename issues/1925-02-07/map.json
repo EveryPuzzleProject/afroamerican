@@ -1,0 +1,52 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-07",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:05Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 292074,
+ "seconds": 12.7,
+ "usage": {
+  "input": 8,
+  "output": 932,
+  "cache_read": 249137,
+  "cache_write": 41997
+ },
+ "dollars": 0.2785,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7518e3f2d3358b87.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:ac188a47c64001699566f4bdfa851f7f7aee37b51f5110a0aced239e43640f3d"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.38489,
+   "source": "sha256:b72e46a821d62f32b74276b1172f703d699406cfb7dc6f019a5d714948499f5f"
+  }
+ },
+ "grids": [],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "'This Week's Afro's Crossword Puzzle' grid (numbered 1-70, about 15 wide) is printed at the top of the page, columns 2-3, under heading block b17 and above the Horizontal/Vertical clue lists in b16 and b46 (b46 continues the clues in the next column); the finder drew no grid. Solution not said in this issue (answers usually appear two weeks later in Aunt Dilsey's Puzzle Corner)."
+  }
+ ],
+ "notes": "One page (Magazine Page). Aunt Dilsey's Puzzle Corner (b2) prints the answers to an earlier puzzle as a word list under 'Answer to Last Week's Crossword Puzzle', not a grid. No grids were found by the finder, so none are mapped.",
+ "counts": {
+  "grids": 0,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 0,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {}
+ }
+}

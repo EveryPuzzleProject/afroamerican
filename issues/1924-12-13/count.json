@@ -1,0 +1,45 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1924-12-13",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:09Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:4e5c361575b557c0bc1d6b8edfec7aa8bbd408b7b8fedc45514f7ae22e66d0a8",
+  "map.json": "sha256:5ff1f570878742b8c0e508c30ec3182af7f69a9b7779af7d10cd97da11f12a0e"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "'This Week's Afro's Crossword Puzzle' (heading block b9) prints a numbered crossword grid below its heading, upper left-center of the page (about x 440-1170, y 500-1180), with no grid drawn by the finder. Its Horizontal and Vertical clue lists sit just below the grid, inside block b1 (the OCR merged them into the page-wide block)."
+  }
+ ],
+ "counts": {
+  "printed": 0,
+  "by_kind": {
+   "crossword": 0,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 0,
+  "letter_grid": 0,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

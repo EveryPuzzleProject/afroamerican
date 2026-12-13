@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:ad16a564940674edf9bce3baed7bd209eec95dd2e93d683d21b2a1460eccc71e",
+  "s2-leaf0000": "sha256:b7133365f80223887664502a633a194e2472bc8f62afec864e12173fb1396a97"
+ },
+ "tokens": 1059258,
+ "seconds": 93.0,
+ "made": "2026-12-13T18:48:51Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6e144a83ec4ede8ad5de73be44ba963625b6ec524582b53bfdab8e9cb977e575",
+ "doubts": "sha256:cf14fac3a518bab9c9f1229d290db679d8021299d3e43205ebdba0c41e8041f8",
+ "notes": "GRID: 11x11 (across by down), counted on the puzzle grid on leaf0000 under \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\"; 26 across slots, 26 down slots.\n\nSolution: \"Afro's Crossword Puzzle Answer\" on s2-leaf0000 (the outlined key, lower left of the magazine page). Its black squares match this grid square for square and its words fit the clues, so it is this puzzle's key. The heart-shaped puzzle on s2-leaf0000 is a different puzzle.\n\nNumbering is not standard: across words are numbered 1-26 in order; down words take numbers 27-44, or share the across number where a down starts in a square that already starts an across word (D1, D9, D10, D11, D16, D20, D22, D24). The down list is printed in grid order, so it is not in numeric order. Number 37 (NEE, starting r5c9) is in the clue list but not printed in the grid. Clue labels use the printed numbers.\n\nWord with no printed clue: A5 OAT (r3c1-c3); the Horizontal list skips 5 (goes 4, 6).\n\nNo circled or shaded squares. No author or byline printed; \"(Copyright, 1925.)\" under the grid. \"The solution will appear in next issue.\" under the clues.\nD32 printed \"Caudel appendage\" (as printed). Type is worn throughout (a and e look like n); readings settled by sight.\n\nSELF-CHECK: 11x11 grid, every row 11; 26 across + 26 down slots; 25 across clues (A5 OAT unclued) + 26 down clues; every answer matches a slot of the same length in the grid; printed numbers checked by hand against the grid's printed numbers (standard numbering does not apply).\n",
+ "usage": {
+  "input": 26,
+  "output": 9390,
+  "cache_read": 994480,
+  "cache_write": 55362
+ },
+ "dollars": 0.6636,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0cbb44dd1b7dec88.jsonl): every model call's usage, at list prices"
+}

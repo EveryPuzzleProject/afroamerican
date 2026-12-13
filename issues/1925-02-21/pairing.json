@@ -1,0 +1,97 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1925-02-21",
+ "made": "2026-12-13T18:41:31Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "afro1925-02-21",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "size": "11x11",
+   "rule": [
+    "later issue",
+    "same issue"
+   ],
+   "window": [
+    "1925-02-21",
+    "1925-02-28",
+    "1925-03-07",
+    "1925-03-14"
+   ],
+   "candidates": [
+    {
+     "issue": "1925-03-07",
+     "page": "s0-L000",
+     "scan": "afro-american-1925-03-07",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      498,
+      2126,
+      832,
+      2460
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:02023144363d",
+     "mismatches": 0,
+     "lettered": 1.0,
+     "title": "",
+     "answers": {},
+     "relation": "later issue",
+     "era": 0,
+     "distance": 2,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      2,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1925-03-07",
+    "source": "scan",
+    "scan": "afro-american-1925-03-07",
+    "leaf": 0,
+    "page": "s0-L000",
+    "box": [
+     498,
+     2126,
+     832,
+     2460
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:02023144363d",
+    "mismatches": 0,
+    "relation": "later issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1925-02-21/count.json": "sha256:0485cc1d9a63da12fa7ecd986fb93f7f4ad770a5c5a9a41feb4bfaec4a407af5",
+  "1925-02-28/count.json": "sha256:38a5b219636cdd54c63eb8a21212bb2ea6441e268db1ee2f4cc40d2697d8963f",
+  "1925-03-07/count.json": "sha256:208a9b5dc4a19cef65503343e832826c1f89a39b9a482bf82bb45a851d1d40a2",
+  "1925-03-14/count.json": "sha256:fd2a85e3ae51f166d47009a28e399d76d439feb4141f7f67dca5a46b087f5f08",
+  "1925-02-21/pages.json": "sha256:2ec6fd2b928031b27afcef85377d94c3aadecae91a618a663c29ad27438688b9",
+  "1925-02-28/pages.json": "sha256:08a5f78dcf18595142513e69e57ce1b00bff8ae81701919e026a04d29a57bb81",
+  "1925-03-07/pages.json": "sha256:dd203896ada848bff063d20984afb1998695a45637cf7e3019a0a5f50ec1abec",
+  "1925-03-14/pages.json": "sha256:2dd825f98968d21a63dc8d86ae2e61b936a8e5cf66dccd42495b8b8eb69618d6",
+  "rules/harvest.json": "sha256:191fa51186dde1c6d5ca998db47542371678e41ce6b83d93cac13a1dbb23efe9",
+  "rules/pins.tsv": "none"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "_about": "The Afro-American's run rules (blitz run/decide.py). headers_not_printed: headers the paper did not print, so their absence is no reason to wait.",
+ "headers_not_printed": [
+  {
+   "header": "Title",
+   "why": "the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+   "source": "afroamerican puzzles.tsv heading column (the same for all sixteen)"
+  },
+  {
+   "header": "Author",
+   "why": "the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either",
+   "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
+  }
+ ]
+}

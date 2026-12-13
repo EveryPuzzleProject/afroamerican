@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:6ec155ae8215df9a989a334e3093d53d4e26a4a52c3f01d02de09d47d5f2f6ea",
+  "s2-leaf0000": "sha256:3c957ca56fe327e952da776f8964048d34505929fdbe286b15cfe70817216483"
+ },
+ "tokens": 1739360,
+ "seconds": 159.4,
+ "made": "2026-12-13T18:48:53Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:56d99253b5557cb6a5e2e33a62ee9f9047050cb7063bfb75c05f7e5bd534c406",
+ "doubts": "sha256:ca662eb5e01333b1e0fa1ec47a354b0a505584c38b93adf88a572daa9ade0496",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0000; symmetric; numbers 1-72 match standard numbering).\n\n- Solution: the \"Afro's Crossword Puzzle Answer\" grid on s2-leaf0000 (the one outlined). Its black-square pattern and its letters match this grid and these clues exactly (FINALE/PLACID ... SANDAL/ESTEEM), so it is this puzzle's key.\n- Heading over the grid: \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\", with \"(Copyright, 1925.)\" under the grid. Written as Feature (no own title printed); doubt listed.\n- Clues: \"Horizontal.\" (left column, inside the outlined box) and \"Vertical.\" (right column, beside it, outside the red outline).\n- Word with no printed clue: 29 Across (VIA, r5c13-15). The Horizontal list goes 27, 28, 30 with no 29.\n- D9 is broken over two lines (\"...inst\" / \"tion\"); written as \"institution\".\n- A59 \"South African animal\" for LLAMA: as printed, flagged misprint?.\n- No circled or shaded squares. Key has a stray stroke across r12c7-r13c7 (L, E still readable).\n- Clue numbers are heavily inked (3/8, 5/6 hard to tell) but every number fits the grid's numbering.\n\nSELF-CHECK: script over out.xd: 15x15, all rows equal; 80 slots (40 across, 40 down), 79 clues (39 across, 40 down); every clue number matches a slot and every answer matches its slot's letters and length; only slot without a clue is A29 (unclued in print).\n",
+ "usage": {
+  "input": 40,
+  "output": 16623,
+  "cache_read": 1653314,
+  "cache_write": 69383
+ },
+ "dollars": 1.0102,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4509a938b2d39844.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,45 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-02-07",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:09Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:ac188a47c64001699566f4bdfa851f7f7aee37b51f5110a0aced239e43640f3d",
+  "map.json": "sha256:173d299d6e1a03e390533011d1336dcb2c47fe4c413f69825f91d1aac097be33"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "'This Week's Afro's Crossword Puzzle' grid (numbered 1-70, about 15 wide) is printed at the top of the page, columns 2-3, under heading block b17 and above the Horizontal/Vertical clue lists in b16 and b46 (b46 continues the clues in the next column); the finder drew no grid. Solution not said in this issue (answers usually appear two weeks later in Aunt Dilsey's Puzzle Corner)."
+  }
+ ],
+ "counts": {
+  "printed": 0,
+  "by_kind": {
+   "crossword": 0,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 0,
+  "letter_grid": 0,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

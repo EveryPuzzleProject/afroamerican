@@ -1,0 +1,57 @@
+{
+ "_about": "blitz edition: what each puzzle's edition (edition/<xdid>.xd) was made from, so it is made again only when that changes. Format: blitz design/ship.md, \"The edition\".",
+ "version": "8d820ad0b83aec4b",
+ "puzzles": {
+  "afro1925-03-14": {
+   "status": "made",
+   "inputs_sha256": "b4d3c71743af90004c42f90670cd3e634c6b0a3e225b927d2cccd9ea85728200",
+   "inputs": {
+    "version": "8d820ad0b83aec4b",
+    "transcription_sha256": "da37dcdcb22479fdb72de8907c7ea8cc45bf4a7e7358b8cc6c1f852f7c72db5a",
+    "marks": [
+     [
+      "clue:D69",
+      "Renches",
+      "Wrenches"
+     ]
+    ],
+    "evidence": [],
+    "unrecorded": false,
+    "declines": [],
+    "notes_rule": [
+     "intro",
+     "instructions"
+    ],
+    "printed": [],
+    "key_corrections": []
+   },
+   "marks_from": "provenance.jsonl",
+   "notes_from": "no Notes rule recorded: the default (intro, instructions)",
+   "made_at": "2026-12-13",
+   "held": [],
+   "corrections": [
+    {
+     "key": "clue:D69",
+     "printed": "Renches",
+     "meant": "Wrenches",
+     "by": "reading 1's doubt: misprint? clue printed Renches for answer SPANS",
+     "done": "applied",
+     "note": "D69 is printed 'Renches'; corrected to 'Wrenches' (proposed by a reader; no person has confirmed it).",
+     "kind": "proposed by a reader, unconfirmed"
+    }
+   ],
+   "declined": [],
+   "notes": [],
+   "kinds": [
+    "title",
+    "misprint"
+   ],
+   "title": {
+    "text": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "from": "feature",
+    "feature": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE"
+   },
+   "edition_sha256": "bc91cf883662ccda44f8d7c981521757ce23afd2cc0d736f664fbdfbfc6263f3"
+  }
+ }
+}

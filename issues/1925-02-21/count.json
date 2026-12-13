@@ -1,0 +1,61 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-02-21",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:09Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:2ec6fd2b928031b27afcef85377d94c3aadecae91a618a663c29ad27438688b9",
+  "map.json": "sha256:5a93d3e1f8501e2c760e148bb5ad77d3c1a2a57f6a7f5b31740ea5e35da75e57"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "afro1925-02-21",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "11x11",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "The solution will appear in next issue.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "b10 holds the Horizontal list; b9 spans the whole clue area under the grid, including the Vertical list. Heading printed in capitals.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}
