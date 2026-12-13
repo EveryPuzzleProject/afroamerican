@@ -1,0 +1,726 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-13T20:29:24Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:0b3e467d7b301d3ae587dd97f81cdd77afbd40ba4b2ece0f1a0fbcd188eec7ac",
+  "readings/2.xd": "sha256:903cb2005c161ac983e9eddedb60232a34c4288f822475e0f4beca73a3f7e40b",
+  "puzzle.json#pages": "sha256:cbe3bbb7a543d061554e2f2e13d9a73ae57d4243b43a7502299196adca2cc874"
+ },
+ "pages": {
+  "afro-american-1924-12-20/0": "ocr record ocr/4 cedfd91c02fb"
+ },
+ "counts": {
+  "clues": {
+   "tight": 16,
+   "loose": 0,
+   "page": 1
+  },
+  "headers": {
+   "tight": 0,
+   "loose": 1,
+   "page": 0
+  },
+  "squares": {
+   "grid": "loose",
+   "solution": "page"
+  }
+ },
+ "seconds": 6.08,
+ "values": {
+  "clue:A1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.857,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      542,
+      1201,
+      913,
+      1245
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1. Song of joy or praise, especially | one in honor of the Nativity.",
+   "aligned_text": "1 Song of joy or praise, especially one in honor of the Nativity.",
+   "tightness": "tight"
+  },
+  "clue:A10": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.926,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      535,
+      1232,
+      909,
+      1278
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10. Any point lying between the north | and the east. (Abbreviation.)",
+   "aligned_text": "10 Any point lying between the north and the east. (Abbreviation.)",
+   "tightness": "tight"
+  },
+  "clue:A13": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.795,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      535,
+      1263,
+      906,
+      1307
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "13. One of the United States, (Abbre- | viation.)",
+   "aligned_text": "13 One of the United States, (Abbreviation.)",
+   "tightness": "tight"
+  },
+  "clue:A15": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.838,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      534,
+      1296,
+      907,
+      1341
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15. Slang name for the modern young | girl.",
+   "aligned_text": "15 Slang name for the modern young girl.",
+   "tightness": "tight"
+  },
+  "clue:A22": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.852,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      534,
+      1326,
+      875,
+      1356
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22. On condition (A conjunction.)",
+   "aligned_text": "22 On condition (A conjunction.)",
+   "tightness": "tight"
+  },
+  "clue:A25": {
+   "status": "high",
+   "score": 0.957,
+   "margin": 0.797,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      534,
+      1344,
+      839,
+      1371
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "25. Note of the mulical scale.",
+   "aligned_text": "25 Note of the musical scale.",
+   "tightness": "tight"
+  },
+  "clue:A31": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.8,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      534,
+      1357,
+      912,
+      1403
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "31. Feeling regret for the loss of some | good.",
+   "aligned_text": "31 Feeling regret for the loss of some good.",
+   "tightness": "tight"
+  },
+  "clue:D2": {
+   "status": "none",
+   "score": 0.375,
+   "margin": -0.585,
+   "boxes": [],
+   "ocr": "like her.",
+   "aligned_text": "2 Like; expressing comparison.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D4": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      940,
+      1224,
+      1026,
+      1248
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4. Upon.",
+   "aligned_text": "4 Upon.",
+   "tightness": "tight"
+  },
+  "clue:D6": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.684,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      938,
+      1242,
+      1157,
+      1272
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6. To fix or fasten in.",
+   "aligned_text": "6 To fix or fasten in.",
+   "tightness": "tight"
+  },
+  "clue:D9": {
+   "status": "high",
+   "score": 0.95,
+   "margin": 0.63,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      938,
+      1264,
+      1205,
+      1290
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "S. Largest city in France.",
+   "aligned_text": "9 Largest city in France.",
+   "tightness": "tight"
+  },
+  "clue:D11": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.934,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      932,
+      1281,
+      1307,
+      1323
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11. A mischievous sprite supposed to | haunt hills and wild places; a dwarf",
+   "aligned_text": "11 A mischievous sprite supposed to haunt hills and wild places; a dwarf.",
+   "tightness": "tight"
+  },
+  "clue:D12": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.872,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      930,
+      1313,
+      1305,
+      1353
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12. A tailléss monkey having the ap- | pearance of a man.",
+   "aligned_text": "12 A tailless monkey having the appearance of a man.",
+   "tightness": "tight"
+  },
+  "clue:D13": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.8,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      930,
+      1343,
+      1177,
+      1369
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "13. To fondle or caress.",
+   "aligned_text": "13 To fondle or caress.",
+   "tightness": "tight"
+  },
+  "clue:D28": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.84,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      930,
+      1359,
+      1238,
+      1384
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28. In a like manner or degree.",
+   "aligned_text": "28 In a like manner or degree.",
+   "tightness": "tight"
+  },
+  "clue:D29": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.444,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      930,
+      1374,
+      1036,
+      1400
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29. Either.",
+   "aligned_text": "29 Either.",
+   "tightness": "tight"
+  },
+  "clue:D1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.625,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      938,
+      1201,
+      1257,
+      1233
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1. Like; expressing comparison.",
+   "aligned_text": "1 Like; expressing comparison.",
+   "tightness": "tight"
+  },
+  "header:Feature": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "afro-american-1924-12-20/0",
+     "box": [
+      587,
+      398,
+      1258,
+      439
+     ],
+     "scan": "afro-american-1924-12-20",
+     "leaf": 0
+    }
+   ],
+   "ocr": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "aligned_text": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "tightness": "loose"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "loose",
+   "page": {
+    "scan": "afro-american-1924-12-20",
+    "leaf": 0
+   },
+   "black_mismatches": null,
+   "from": "the grid's area in puzzle.json, divided evenly; no puzzle grid of 7x7 in layout stage layout/10 9f64bed43b78",
+   "cells": {
+    "r1c1": [
+     536,
+     449,
+     642,
+     547
+    ],
+    "r1c2": [
+     642,
+     449,
+     748,
+     547
+    ],
+    "r1c3": [
+     748,
+     449,
+     854,
+     547
+    ],
+    "r1c4": [
+     854,
+     449,
+     960,
+     547
+    ],
+    "r1c5": [
+     960,
+     449,
+     1066,
+     547
+    ],
+    "r1c6": [
+     1066,
+     449,
+     1172,
+     547
+    ],
+    "r1c7": [
+     1172,
+     449,
+     1278,
+     547
+    ],
+    "r2c1": [
+     536,
+     547,
+     642,
+     646
+    ],
+    "r2c2": [
+     642,
+     547,
+     748,
+     646
+    ],
+    "r2c3": [
+     748,
+     547,
+     854,
+     646
+    ],
+    "r2c4": [
+     854,
+     547,
+     960,
+     646
+    ],
+    "r2c5": [
+     960,
+     547,
+     1066,
+     646
+    ],
+    "r2c6": [
+     1066,
+     547,
+     1172,
+     646
+    ],
+    "r2c7": [
+     1172,
+     547,
+     1278,
+     646
+    ],
+    "r3c1": [
+     536,
+     646,
+     642,
+     744
+    ],
+    "r3c2": [
+     642,
+     646,
+     748,
+     744
+    ],
+    "r3c3": [
+     748,
+     646,
+     854,
+     744
+    ],
+    "r3c4": [
+     854,
+     646,
+     960,
+     744
+    ],
+    "r3c5": [
+     960,
+     646,
+     1066,
+     744
+    ],
+    "r3c6": [
+     1066,
+     646,
+     1172,
+     744
+    ],
+    "r3c7": [
+     1172,
+     646,
+     1278,
+     744
+    ],
+    "r4c1": [
+     536,
+     744,
+     642,
+     843
+    ],
+    "r4c2": [
+     642,
+     744,
+     748,
+     843
+    ],
+    "r4c3": [
+     748,
+     744,
+     854,
+     843
+    ],
+    "r4c4": [
+     854,
+     744,
+     960,
+     843
+    ],
+    "r4c5": [
+     960,
+     744,
+     1066,
+     843
+    ],
+    "r4c6": [
+     1066,
+     744,
+     1172,
+     843
+    ],
+    "r4c7": [
+     1172,
+     744,
+     1278,
+     843
+    ],
+    "r5c1": [
+     536,
+     843,
+     642,
+     941
+    ],
+    "r5c2": [
+     642,
+     843,
+     748,
+     941
+    ],
+    "r5c3": [
+     748,
+     843,
+     854,
+     941
+    ],
+    "r5c4": [
+     854,
+     843,
+     960,
+     941
+    ],
+    "r5c5": [
+     960,
+     843,
+     1066,
+     941
+    ],
+    "r5c6": [
+     1066,
+     843,
+     1172,
+     941
+    ],
+    "r5c7": [
+     1172,
+     843,
+     1278,
+     941
+    ],
+    "r6c1": [
+     536,
+     941,
+     642,
+     1040
+    ],
+    "r6c2": [
+     642,
+     941,
+     748,
+     1040
+    ],
+    "r6c3": [
+     748,
+     941,
+     854,
+     1040
+    ],
+    "r6c4": [
+     854,
+     941,
+     960,
+     1040
+    ],
+    "r6c5": [
+     960,
+     941,
+     1066,
+     1040
+    ],
+    "r6c6": [
+     1066,
+     941,
+     1172,
+     1040
+    ],
+    "r6c7": [
+     1172,
+     941,
+     1278,
+     1040
+    ],
+    "r7c1": [
+     536,
+     1040,
+     642,
+     1138
+    ],
+    "r7c2": [
+     642,
+     1040,
+     748,
+     1138
+    ],
+    "r7c3": [
+     748,
+     1040,
+     854,
+     1138
+    ],
+    "r7c4": [
+     854,
+     1040,
+     960,
+     1138
+    ],
+    "r7c5": [
+     960,
+     1040,
+     1066,
+     1138
+    ],
+    "r7c6": [
+     1066,
+     1040,
+     1172,
+     1138
+    ],
+    "r7c7": [
+     1172,
+     1040,
+     1278,
+     1138
+    ]
+   }
+  },
+  "solution": {
+   "tightness": "page",
+   "page": {
+    "scan": "afro-american-1925-01-03",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (layout stage layout/10 9f64bed43b78)"
+  }
+ }
+}

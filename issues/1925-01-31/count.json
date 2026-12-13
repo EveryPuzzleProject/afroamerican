@@ -3,43 +3,64 @@
  "version": "count/2",
  "issue": "1925-01-31",
  "publication": "afro",
- "made": "2026-12-13T18:41:09Z",
+ "made": "2026-12-13T19:17:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:ce181d3dc41c92a40984e29a1de9700595a0949827b8a2361204fb421c1a8364",
-  "map.json": "sha256:427efe1b2be0be79825154a67c254dae751d75ec0e80626a0ef069fd69f71a4d"
+  "pages.json": "sha256:435a13edcdfc70d4a9da5b03a8f215ab29c91264b0082c5aa50aa89864a90f58",
+  "map.json": "sha256:7e231501ef5d2dc80db529fd053cf97597525a3ef2c51a24729dceefc0bba476",
+  "decisions.jsonl": "sha256:138486aaba14d55b98e49e37f9c228bb512d3b05d5adc50ec06793f9f0fa0204"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
- "puzzles": [],
- "answer_grids": [],
- "not_puzzles": [],
- "doubts": [
+ "puzzles": [
   {
+   "pid": "afro1925-01-31",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "grid": "s0-L000-g1",
    "page": "s0-L000",
-   "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' (heading b6) prints a numbered crossword grid at the top of the second column, about x 200-500, y 205-450 on the drawn page (scan px roughly 580-1270, 600-1250), with its Horizontal/Vertical clue lists below it inside block b5; the grid finder drew no grid. Aunt Dilsey's Puzzle Corner (b1) prints the answers to an earlier puzzle as a word list, not a grid."
+   "twins": [],
+   "size": "10x9",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-01-31/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+    "clues-text: 14 of 620 OCR lines start with a clue number"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists print below the grid inside b5, a large block that also holds 'What Baby Said', 'Marriage and Happiness' and other columns. Per the publication's pattern, answers appear in Aunt Dilsey's Puzzle Corner two weeks later, but no pointer is printed here.",
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   }
  ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
  "counts": {
-  "printed": 0,
+  "printed": 1,
   "by_kind": {
-   "crossword": 0,
+   "crossword": 1,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 0,
-  "letter_grid": 0,
+  "in_scope": 1,
+  "letter_grid": 1,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 0,
+   "located": 1,
    "counted": 0,
    "held": 0,
    "out": 0
   },
   "answer_grids": 0,
   "not_puzzles": 0,
-  "doubts": 1
+  "doubts": 0
  }
 }

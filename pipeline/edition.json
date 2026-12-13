@@ -1,7 +1,58 @@
 {
  "_about": "blitz edition: what each puzzle's edition (edition/<xdid>.xd) was made from, so it is made again only when that changes. Format: blitz design/ship.md, \"The edition\".",
- "version": "8d820ad0b83aec4b",
+ "version": "9327091f78c4763e",
  "puzzles": {
+  "afro1925-01-24": {
+   "status": "made",
+   "inputs_sha256": "70b9c56055a5076aa249cdb79252e4a35f39182301174e1e2413e86984667d6c",
+   "inputs": {
+    "version": "9327091f78c4763e",
+    "transcription_sha256": "585b7caffda8a81d9d45b5356e3013cd22a5fd9d127b3bcec5cf101be6367983",
+    "marks": [
+     [
+      "cell:r6c7",
+      "O",
+      "A"
+     ]
+    ],
+    "evidence": [],
+    "unrecorded": false,
+    "declines": [],
+    "notes_rule": [
+     "intro",
+     "instructions"
+    ],
+    "printed": [],
+    "key_corrections": []
+   },
+   "marks_from": "provenance.jsonl",
+   "notes_from": "no Notes rule recorded: the default (intro, instructions)",
+   "made_at": "2026-12-13",
+   "held": [],
+   "corrections": [
+    {
+     "key": "cell:r6c7",
+     "printed": "O",
+     "meant": "A",
+     "by": "reading 1's doubt: key conflict: across 18 prints cape (A), down 19 prints odds (O); misprint? in key 19 down, which repeats 22 across; Affix fits ADDS",
+     "done": "applied",
+     "note": "The answer key's letter at row 6, column 7 reads like 'O'; 'A' fits its words, so the grid has 'A' (read from sense by a reader; no person has confirmed it).",
+     "kind": "a key letter read from sense"
+    }
+   ],
+   "declined": [],
+   "notes": [],
+   "kinds": [
+    "title",
+    "misprint"
+   ],
+   "title": {
+    "text": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "from": "feature",
+    "feature": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE"
+   },
+   "edition_sha256": "2f5027b92f40dfed94ef90f9ce51276fd8526cf2747a43e3ccf03f562709d91e"
+  },
   "afro1925-03-14": {
    "status": "made",
    "inputs_sha256": "b4d3c71743af90004c42f90670cd3e634c6b0a3e225b927d2cccd9ea85728200",
@@ -52,6 +103,57 @@
     "feature": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE"
    },
    "edition_sha256": "bc91cf883662ccda44f8d7c981521757ce23afd2cc0d736f664fbdfbfc6263f3"
+  },
+  "afro1925-03-28": {
+   "status": "made",
+   "inputs_sha256": "2df1012528d1ba5c81c43252253725526abfb9bd65de3c7093f3407c70c6872f",
+   "inputs": {
+    "version": "9327091f78c4763e",
+    "transcription_sha256": "15aeb86823152a5ae774a764f33b6b5b027f0df4b788dfe91ed28c3546dbba21",
+    "marks": [
+     [
+      "clue:D83",
+      "astery",
+      "artery"
+     ]
+    ],
+    "evidence": [],
+    "unrecorded": false,
+    "declines": [],
+    "notes_rule": [
+     "intro",
+     "instructions"
+    ],
+    "printed": [],
+    "key_corrections": []
+   },
+   "marks_from": "provenance.jsonl",
+   "notes_from": "no Notes rule recorded: the default (intro, instructions)",
+   "made_at": "2026-12-13",
+   "held": [],
+   "corrections": [
+    {
+     "key": "clue:D83",
+     "printed": "astery",
+     "meant": "artery",
+     "by": "reading 1's doubt: misprint?",
+     "done": "applied",
+     "note": "D83 is printed 'astery'; corrected to 'artery' (proposed by a reader; no person has confirmed it).",
+     "kind": "proposed by a reader, unconfirmed"
+    }
+   ],
+   "declined": [],
+   "notes": [],
+   "kinds": [
+    "title",
+    "misprint"
+   ],
+   "title": {
+    "text": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "from": "feature",
+    "feature": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE"
+   },
+   "edition_sha256": "e36dcfa36e215eb9574d3bbb3c6bd1d73a4cbf4fba327aac6861cde49918c3f2"
   }
  }
 }

@@ -2,25 +2,14 @@
  "format": "issue-map/1",
  "issue": "1924-12-27",
  "publication": "afro",
- "made": "2026-12-13T18:41:02Z",
+ "made": "2026-12-13T19:15:12Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": 290646,
- "seconds": 12.7,
- "usage": {
-  "input": 8,
-  "output": 823,
-  "cache_read": 248303,
-  "cache_write": 41512
- },
- "dollars": 0.2737,
- "models": [
-  "claude-opus-5-5"
- ],
- "dollars_from": "the subagent transcript (agent-a2949ba686ae76041.jsonl): every model call's usage, at list prices",
+ "tokens": null,
+ "seconds": null,
  "inputs": {
-  "pages.json": "sha256:0cd9e594cc8d8b2b3a44ce0c2a9ae13ce940d0f20c094d26e5098680765453e0"
+  "pages.json": "sha256:aa05d1e4234f53dfce515ae23af1a832b32555b0fa1ef7ef783a86dfad350514"
  },
  "shown": {
   "s0-L000": {
@@ -29,24 +18,58 @@
    "source": "sha256:6f1384f7e91d4ec6dc58af43c778020422f3a252b489759bf40d5865e3dc3408"
   }
  },
- "grids": [],
- "gridless": [],
- "doubts": [
+ "grids": [
   {
-   "page": "s0-L000",
-   "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' grid is printed at the top centre of the page (about x 280-670, y 190-530 in the scaled image, above 'Send answers to the Puzzle Editor'); its Horizontal and Vertical clue lists are in block b5. Not in the grid list."
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b5"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists in two columns under the grid, both inside b5. Readers are asked to send answers to the Puzzle Editor; no solution pointer (answers usually run two weeks later in Aunt Dilsey's corner).",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "25 of 273 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.742,
+     "share_valid": 1.0,
+     "says": "23 of the grid's 31 clue numbers start OCR lines in the areas named (74%, at least 40%); 23 of the 23 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
   }
  ],
- "notes": "One crossword on the Magazine Page; the finder drew no grid. Its clues are in b5 (Horizontal and Vertical). Block b4 is Aunt Dilsey's corner: prize winner, 'Answer to last week's cross-word puzzle' as a word list (not a grid), honorable mentions.",
+ "gridless": [],
+ "doubts": [],
+ "notes": "b4 (Afro's Cross-Word Puzzle corner) prints the answers to last week's puzzle as a word list, not a grid, plus prize winner and honorable mentions.",
  "counts": {
-  "grids": 0,
+  "grids": 1,
   "gridless": 0,
-  "doubts": 1,
-  "links": 0,
-  "links_failed": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
   "repeats": 0,
   "repeats_refused": 0,
-  "by_kind": {}
+  "by_kind": {
+   "crossword": 1
+  }
  }
 }

@@ -1,0 +1,48 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T19:48:53Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:b1fdfd73d73c41e5049c911dbf8143b2225814a364a0b12b309c38a58c993076",
+  "readings/2.xd": "sha256:82f40b387dc024bf0f4be525bca4aa3f6207fa8b0422be33198cab5826720a75"
+ },
+ "counts": {
+  "values": 115,
+  "agreed": 114,
+  "differ": 1,
+  "agreement": 0.9913,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 90,
+    "agreed": 90
+   },
+   "clue": {
+    "values": 23,
+    "agreed": 22
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D12",
+   "kind": "clue",
+   "values": {
+    "1": "One-half of an em (a printer's measure",
+    "2": "One-half of an em (a printer's measure)"
+   },
+   "settled": null
+  }
+ ]
+}

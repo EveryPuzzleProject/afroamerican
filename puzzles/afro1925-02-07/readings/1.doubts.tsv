@@ -1,0 +1,13 @@
+where	wrote	confidence	how	alternative	why
+cell r8c7	?	guess	sight		no key letter: 39 Across not in the printed key list; no down word crosses this square
+cell r8c9	?	guess	sight		no key letter: 39 Across not in the printed key list; no down word crosses this square
+cell r3c12	?	guess	sight		key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed
+cell r13c14	?	guess	sight		key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed
+cell r14c1	E	likely	sight	S	key prints 40 Down 'Scalpe'; clue asks plural: misprint?
+D40	Part of the head on which hair grows. (Plaural).	likely	sight	Part of the head on which hair grows. b .ip ETAOIN grows. (Plaural).	a stray typesetting line 'grows. b .ip ETAOIN' printed inside the clue; left out
+A63	Old fashioned pronoun.	likely	sight		stray dotted/dashed rules printed after the clue; left out
+A34	SPRIT	likely	context	SPIRIT	key prints 'Spirit' (6 letters) for a 5-square slot; letters taken from the down words: misprint?
+D5	ENACT	likely	context	EENACT	key prints 'Eenact' (6 letters) for a 5-square slot; letters taken from the across words: misprint?
+A29	NO	likely	context	N	key prints only 'N'; O taken from 15 Down COYOTE
+A51	AX	likely	context		second letter of the key word blotted; X taken from 41 Down TAXES
+Feature	THIS WEEK'S AFRO'S CROSSWORD PUZZLE	likely	sight	Title	the heading over the grid; may be a title rather than a feature name

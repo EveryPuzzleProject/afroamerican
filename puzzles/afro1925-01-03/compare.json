@@ -1,0 +1,48 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T19:48:32Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:80e4f4c1f75d86a095512b2e7c1a655118f2cedd566b5c9bb62ad58608d4b112",
+  "readings/2.xd": "sha256:4f6550c8ddce60f949287710f4097d6ab450b7ba2cb77ef5f1b497bcb6cbe74c"
+ },
+ "counts": {
+  "values": 67,
+  "agreed": 66,
+  "differ": 1,
+  "agreement": 0.9851,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 49,
+    "agreed": 49
+   },
+   "clue": {
+    "values": 16,
+    "agreed": 15
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D6",
+   "kind": "clue",
+   "values": {
+    "1": "--Extraordinary in number or size",
+    "2": "Extraordinary in number or size"
+   },
+   "settled": null
+  }
+ ]
+}

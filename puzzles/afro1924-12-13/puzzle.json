@@ -1,0 +1,353 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "afro1924-12-13",
+ "publication": "afro",
+ "issue": "1924-12-13",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 7,
+  "rows": 7
+ },
+ "title_printed": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+ "pages": [
+  {
+   "source": "scan:afro-american-1924-12-13",
+   "scan": "afro-american-1924-12-13",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    463,
+    541,
+    1189,
+    1231
+   ],
+   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:afro-american-1924-12-13",
+   "scan": "afro-american-1924-12-13",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    62,
+    127,
+    1632,
+    4063
+   ],
+   "area_from": "OCR text blocks b1 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b1"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:afro-american-1924-12-27",
+   "scan": "afro-american-1924-12-27",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "form": "word list",
+   "area_from": "no area: a list of words, not a grid, named by the era rule",
+   "how": "the era rule (rules/harvest.json keys: answers printed as a list of words 2 issue(s) later, not a solved grid); no pattern can fit a list, so the readers check it is this puzzle's"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:4120adca16e7e946e268f603ad865d03e96b005e4912ddcf903aa011f033801c",
+  "map_json": "sha256:2eadc1b544ae181444c40329a0e9cefe17c481eaf5ea8de7907bdfa4507ddff5",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1924-12-13/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+   "numbers-fit: 7 of the grid's 18 clue numbers start OCR lines in the areas named (39%, at least 40%); 7 of the 10 numbers read are start squares of the grid (70%, at least 90%)"
+  ],
+  "link_confirmed": {
+   "by": "Claude for the owner",
+   "at": "2026-12-13T19:17:21Z"
+  },
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1924-12-13/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:15:12Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 7 of the grid's 18 clue numbers start OCR lines in the areas named (39%, at least 40%); 7 of the 10 numbers read are start squares of the grid (70%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:15:25Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1924-12-27 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:18:38Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1924-12-13/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page; numbers-fit: 7 of the grid's 18 clue numbers start OCR lines in the areas named (39%, at least 40%); 7 of the 10 numbers read are start squares of the grid (70%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:20:29Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1924-12-27 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:48:00Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T19:48:00Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T19:48:16Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "70 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T19:48:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 13, loose 7, page only 0; squares grid loose, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:48:21Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:48:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: every letter square carries a number (1-36), so the usual numbering does not give the printed numbers; clue order printed out of sequence (14 before 11, 19 before 16); reading 2: every white square carries a printed number (1-36), so the usual numbering does not give the printed numbers; one-letter squares have no clue",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: every letter square carries a number (1-36), so the usual numbering does not give the printed numbers; clue order printed out of sequence (14 before 11, 19 before 16); reading 2: every white square carries a printed number (1-36), so the usual numbering does not give the printed numbers; one-letter squares have no clue"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "header:Feature: the readings differ (not adjudicated)",
+   "check labels-match: 20 clues for 20 slots; no clue for A6, A8, A10, A12, A13, A15, A18, D5, D7, D9, D16, D17; no slot for A7, A14, A19, A22, A25, A28, A32, D6, D12, D24, D28, D30",
+   "check answers-fit: reading 1: answer not the slot's: A11, A16, D10, D14; reading 2: answer not the slot's: A11, A16, D10, D14"
+  ],
+  "solved_not_read": [
+   "cell:r2c4",
+   "cell:r5c6",
+   "clue:A11",
+   "clue:A25",
+   "clue:A7"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r2c4",
+    "printed": "O",
+    "meant": "A",
+    "by": "reading 1",
+    "why": "key prints \"7 for\" but also \"3 la\" and \"8 ay\"; A kept (clue: a great distance)"
+   },
+   {
+    "value": "cell:r5c6",
+    "printed": "M",
+    "meant": "N",
+    "by": "reading 2",
+    "why": "key conflict: key prints \"25 Mr\" but \"14 men\" and \"20 en\" give N; misprint?"
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "header:Feature"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r2c4",
+    "reading": 1,
+    "where": "cell r2c4",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "key prints \"7 for\" but also \"3 la\" and \"8 ay\"; A kept (clue: a great distance)"
+   },
+   {
+    "value": "clue:A7",
+    "reading": 1,
+    "where": "A7",
+    "wrote": "a great distance ~ FAR",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "FOR",
+    "why": "key list prints \"7 for\"; misprint? conflicts with 3 la"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "conjunction meaning like ~ AS",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "ACHT",
+    "why": "key list prints \"11 acht\" (garbled); letters A,S taken from 6 yacht and 12 sue"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 1,
+    "where": "A25",
+    "wrote": "close to (observation) ~ NR",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "MR",
+    "why": "key \"25 ?r\" first letter blotted at margin (looks M); N from 14 men"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "This Week's Afro's Crossword Puzzle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "heading over the grid may be a section caption rather than a title"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "every square numbered",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "every letter square carries a number (1-36), so the usual numbering does not give the printed numbers; clue order printed out of sequence (14 before 11, 19 before 16)"
+   },
+   {
+    "value": "cell:r2c4",
+    "reading": 2,
+    "where": "cell r2c4",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "key conflict: key prints \"7 for\" but \"3 la\" and \"8 ay\" give A; clue \"a great distance\" fits FAR; misprint?"
+   },
+   {
+    "value": "cell:r5c6",
+    "reading": 2,
+    "where": "cell r5c6",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "M",
+    "why": "key conflict: key prints \"25 Mr\" but \"14 men\" and \"20 en\" give N; misprint?"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "standard grid",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "every white square carries a printed number (1-36), so the usual numbering does not give the printed numbers; one-letter squares have no clue"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "AFRO'S CROSS-WORD PUZZLE",
+    "why": "generic column heading, may not be a feature name"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r2c1": 5,
+   "r2c3": 6,
+   "r2c7": 7,
+   "r3c1": 8,
+   "r3c2": 9,
+   "r3c6": 10,
+   "r4c1": 11,
+   "r4c5": 12,
+   "r5c1": 13,
+   "r5c4": 14,
+   "r5c6": 15,
+   "r6c3": 16,
+   "r6c5": 17,
+   "r7c2": 18
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either",
+    "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
+   }
+  ],
+  "transcription": "sha256:1bbbcd7481ba4799bc9ab3d761109a4964205a5cb441d84ebec7d61ed1fdb420",
+  "inputs": {
+   "readings/1.xd": "sha256:ac3e4001eae0da8c0c8e0e63431ca16c26f496f980a575e1e5a0f11dfce3c346",
+   "readings/1.doubts.tsv": "sha256:4efbd8e2ccca89fe685df072a0d2f02cd0a08a0b666810f9c9d0d0e1832ddd7d",
+   "readings/2.xd": "sha256:f865ef250800fa0f48fdf84f4f8ee1f4803d9ac9ec8d53b79706cfe6a634893f",
+   "readings/2.doubts.tsv": "sha256:ed32c1fdd6f5fec690b1d1bcf2729ea09faeecb3212c785164d2e3bce57ab84f",
+   "compare.json": "sha256:fdc1389f7475e8d4f7f5f6add9c8ea957d632e416ab6e7077d22eee437feaeee",
+   "trace.json": "sha256:5dde9c933666bab31d263a4d11d104f2f10540a6a014550b1c0cbb53caf04ed6",
+   "checks.json": "sha256:87c869bdaed32f94f7fdeab2d3dadffe0887a9c54c2ba2c3d7d04558fd270a35",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
+  }
+ }
+}

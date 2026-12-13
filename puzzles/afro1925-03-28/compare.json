@@ -1,0 +1,78 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T19:49:28Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:2e06f8e227fa06b66fcd627d3de42adb80a8cc818039197e5f150afa8a2042a9",
+  "readings/2.xd": "sha256:b42c68ce8651c014d6cc887698e0a7185405f927ff421e9ee9e84b599603da40"
+ },
+ "counts": {
+  "values": 497,
+  "agreed": 496,
+  "differ": 1,
+  "agreement": 0.998,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 361,
+    "agreed": 361
+   },
+   "clue": {
+    "values": 134,
+    "agreed": 133
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D83",
+   "kind": "clue",
+   "values": {
+    "1": "The great astery",
+    "2": "The great artery"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "The great astery",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:3014e086119b66ba0d7bf9f2326c849a0f5296c55f425dab72509bbe8d0cacf0"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 422843,
+  "seconds": 15.5,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 12,
+   "output": 918,
+   "cache_read": 384676,
+   "cache_write": 37237
+  },
+  "dollars": 0.2815,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a3fab277985cc10ed.jsonl): every model call's usage, at list prices"
+ }
+}

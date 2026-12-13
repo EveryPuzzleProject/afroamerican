@@ -3,43 +3,65 @@
  "version": "count/2",
  "issue": "1925-01-17",
  "publication": "afro",
- "made": "2026-12-13T18:41:09Z",
+ "made": "2026-12-13T19:17:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:954c4fc6ca29df83a1529a789d297664d193f7c914c52cf51ec84cd3890f4a3a",
-  "map.json": "sha256:81b3bf20246bae3613e400ec0e689ea2a22be7ae2f6e64eefb569ba74f100945"
+  "pages.json": "sha256:6542d4fe245ba48a80a89ce58b52a69e700483ca1bc66048f0de123b48c265c1",
+  "map.json": "sha256:a9933ef92ee6ef158708c490a05444b52b44b40cc0fb4a0b7c2955a4c9967a0f",
+  "decisions.jsonl": "sha256:7e681fc85f28009ae2ec247fa1db12d5f96e5ba2ad9619cf7dd56f7794beea0a"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
- "puzzles": [],
- "answer_grids": [],
- "not_puzzles": [],
- "doubts": [
+ "puzzles": [
   {
+   "pid": "afro1925-01-17",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "grid": "s0-L000-g1",
    "page": "s0-L000",
-   "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' (heading block b4) prints a home-made grid that numbers every square, top of the second column below b4 (roughly x 560-1250, y 440-1290 in page pixels); its Horizontal and Vertical clue lists are printed directly below it, inside block b3 (which also takes in the Home Tested Recipes column). The grid finder drew no grid for it."
+   "twins": [],
+   "size": "7x7",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-01-17/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+    "clues-text: 20 of 344 OCR lines start with a clue number",
+    "numbers-fit: 10 of the grid's 18 clue numbers start OCR lines in the areas named (56%, at least 40%); 10 of the 17 numbers read are start squares of the grid (59%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Home-made grid that numbers every square. Its Horizontal and Vertical clue lists are printed directly below the grid, inside block b3, which also takes in the Home Tested Recipes column. Answers usually appear in Aunt Dilsey's Puzzle Corner two weeks later, but this issue does not say so.",
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   }
  ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
  "counts": {
-  "printed": 0,
+  "printed": 1,
   "by_kind": {
-   "crossword": 0,
+   "crossword": 1,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 0,
-  "letter_grid": 0,
+  "in_scope": 1,
+  "letter_grid": 1,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 0,
+   "located": 1,
    "counted": 0,
    "held": 0,
    "out": 0
   },
   "answer_grids": 0,
   "not_puzzles": 0,
-  "doubts": 1
+  "doubts": 0
  }
 }

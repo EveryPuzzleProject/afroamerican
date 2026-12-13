@@ -3,7 +3,7 @@
  "version": "issue-pages/5",
  "issue": "1924-12-27",
  "publication": "afro",
- "made": "2026-12-13T18:38:33Z",
+ "made": "2026-12-13T19:12:09Z",
  "tool": "blitz 0.1.0",
  "clue_number_dash": true,
  "scans": [
@@ -49,7 +49,53 @@
      "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c"
     }
    },
-   "grids": [],
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      743,
+      507,
+      1566,
+      1259
+     ],
+     "quad": [
+      [
+       745.0,
+       509.3
+      ],
+      [
+       1566.4,
+       507.3
+      ],
+      [
+       1564.4,
+       1256.6
+      ],
+      [
+       743.0,
+       1258.6
+      ]
+     ],
+     "rows": 11,
+     "cols": 11,
+     "filled": false,
+     "cells": [
+      "#....#....#",
+      "...........",
+      "##.#####.##",
+      "#.........#",
+      "..#.###.#..",
+      "#....#....#",
+      "..#.###.#..",
+      "#.........#",
+      "##.#####.##",
+      "...........",
+      "#....#....#"
+     ],
+     "pitch": 71.7,
+     "from": "drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder))"
+    }
+   ],
    "lines": 1688,
    "blocks": [
     {
@@ -535,10 +581,13 @@
  "duplicates": [],
  "counts": {
   "pages": 1,
-  "grids": 0,
+  "grids": 1,
   "filled": 0,
   "joined": 0,
   "pointers": 2,
   "duplicates": 0
- }
+ },
+ "drawn": [
+  "afro-american-1924-12-27/0/[[745, 505], [1568, 503], [1566, 1258], [743, 1260]]/11x11"
+ ]
 }

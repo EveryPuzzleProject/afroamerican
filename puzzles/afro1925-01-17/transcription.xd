@@ -1,0 +1,40 @@
+Feature: THIS WEEK'S AFRO'S CROSSWORD PUZZLE
+
+
+URN#LOP
+NOOSE#I
+AB#T#PA
+BIT#TAN
+AN#D#NO
+T#NOVEL
+ERE#ALA
+
+
+A1. A round vessel of various materials bulging in the middle, usually with a foot or pedestal. ~ URN
+A4. To cut off (a part of anything), especially branches of a tree. ~ LOP
+A7. A running knot which binds the closer the more tightly it is drawn. ~ NOOSE
+A13. A college degree. ~ AB
+A16. An abbreviation of papa. ~ PA
+A18. The metal mouthpiece of a bridle. ~ ALA
+A21. The bark of the oak or other trees bruised and broken by a mill for tanning hides. ~ TAN
+A24. On indefinite article ~ AN
+A27. Opposite of yes. ~ NO
+A30. A fictitious tale or romance. ~ NOVEL
+A35. Before; sooner than. ~ ERE
+A38. One of the United States (abbreviated). ~ ALA
+
+D1. Not limited in quantity, value, force or intensity. ~ UNABATE
+D2. A bird. ~ ROBIN
+D3. Negative ~ NO
+D4. "the" (French, masculine) ~ LE
+D6. Musical instrument ~ PIANOLA
+D10. Public road in a city or town lined with houses on either side (abbreviated). ~ ST
+D16. A schedule containing the names of persons summoned to serve as jurors. ~ VA
+D26. To perform; to achieve. ~ DO
+D30. A direction (abbreviated). ~ NE
+D32. One of the United States (abbreviated) ~ VA
+
+
+Solved, not read: r7c3
+Publication rule: no Title: the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own (rules/run.json headers_not_printed; afroamerican puzzles.tsv heading column (the same for all sixteen))
+Publication rule: no Author: the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either (rules/run.json headers_not_printed; afroamerican puzzles.tsv credit column (empty for 12 of 16))

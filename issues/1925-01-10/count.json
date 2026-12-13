@@ -3,43 +3,65 @@
  "version": "count/2",
  "issue": "1925-01-10",
  "publication": "afro",
- "made": "2026-12-13T18:41:09Z",
+ "made": "2026-12-13T19:17:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:94c2874e625d8a17929d2c534fb7e3d5bd0d2514106c8a1975beef7759c368f2",
-  "map.json": "sha256:e1ec1ac5c8aa8fe0055bda6e1a992fc75699229283cff906cb7eb640b4f1dede"
+  "pages.json": "sha256:ff913d3637edb4694ffef418e80077a7e20a4696cdcc9f2faf1d35c81e2498f1",
+  "map.json": "sha256:03a45a8eafb747d7323fc630a354d2582aba53fdb76b6e674befb6583b4f99dc",
+  "decisions.jsonl": "sha256:59abb757795beb9e651f556cee275535c92bb78dc94e2f265c1b97f738e67df4"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
- "puzzles": [],
- "answer_grids": [],
- "not_puzzles": [],
- "doubts": [
+ "puzzles": [
   {
+   "pid": "afro1925-01-10",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "grid": "s0-L000-g1",
    "page": "s0-L000",
-   "what": "grid missed",
-   "why": "A numbered crossword grid is printed under the heading 'THIS WEEK'S AFRO'S CROSSWORD PUZZLE' (b9), top of the second column (inside block b17's area, about x 560-1260, y 540-1060 of the page). Its Horizontal and Vertical clue lists are below it in b17. The finder drew no grid there."
+   "twins": [],
+   "size": "8x8",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-01-10/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+    "clues-text: 22 of 329 OCR lines start with a clue number",
+    "numbers-fit: 11 of the grid's 14 clue numbers start OCR lines in the areas named (79%, at least 40%); 11 of the 17 numbers read are start squares of the grid (65%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists are below the grid in b10. The grid as printed looks wider than the 8x8 the finder reported (numbers run to 21); check the cell count. Readers are asked to send answers to the Puzzle Editor; no answer location is printed.",
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   }
  ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
  "counts": {
-  "printed": 0,
+  "printed": 1,
   "by_kind": {
-   "crossword": 0,
+   "crossword": 1,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 0,
-  "letter_grid": 0,
+  "in_scope": 1,
+  "letter_grid": 1,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 0,
+   "located": 1,
    "counted": 0,
    "held": 0,
    "out": 0
   },
   "answer_grids": 0,
   "not_puzzles": 0,
-  "doubts": 1
+  "doubts": 0
  }
 }

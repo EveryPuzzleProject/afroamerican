@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:e0e6f4450e9c927554955d172dfb58c11878a5a44d0fb21a373d212cebe7f66f",
+  "s2-leaf0000": "sha256:b9aaa4828a619a45d64e5f1943342eb0be9ca7535ba56557ff74145dfe980858"
+ },
+ "tokens": 1331567,
+ "seconds": 105.2,
+ "made": "2026-12-13T19:48:09Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b1fdfd73d73c41e5049c911dbf8143b2225814a364a0b12b309c38a58c993076",
+ "doubts": "sha256:30cfedfe9e07a91fb0d61df80c6c301bd40b5e6d37479b5e0e090409c9b786f7",
+ "notes": "GRID: 9x10 (9 across by 10 down); counted from the printed grid on leaf0000.\nKey used: s2-leaf0000.jpg: \"Last Week's Cross Word Puzzle ANSWER\" in Aunt Dilsey's Puzzle Corner on the following week's page (Saturday, February); its Horizontal/Vertical word lists match this puzzle's clue numbers and every crossing.\n- Grid numbering as printed: r3c4 (A5) and r3c5 (D6) have no number printed though the clue lists have 5 Horizontal and 6 Vertical; the printed numbers run out of usual order (row 5: 8,10,11,12,14; row 6: 9,13). Clues are written with the printed numbers.\n- Key oddities: Horizontal \"10. Ell\" is clue 12 (no Horizontal 10 exists); \"19. Sap\" is 3 letters for a 4-square slot (r10c6-c9); r10c9 = S from Vertical 4 Tumultuous, giving SAPS.\n- No author or byline printed. No circled or shaded squares. All words clued.\n- D12 clue has no closing parenthesis in print.\nSELF-CHECK: work/check.py over out.xd: all rows width 9; 23 slots, 23 clues (12 across, 11 down), every answer matches its slot at the printed number's position; no unclued slots.\n",
+ "usage": {
+  "input": 30,
+  "output": 9943,
+  "cache_read": 1255928,
+  "cache_write": 65666
+ },
+ "dollars": 0.7785,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae096c3d37a551d5d.jsonl): every model call's usage, at list prices"
+}

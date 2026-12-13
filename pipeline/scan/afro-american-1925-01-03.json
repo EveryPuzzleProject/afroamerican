@@ -39,5 +39,73 @@
    "stage": "ocr",
    "version": "ocr/4"
   }
+ },
+ "scan:afro-american-1925-01-03/0000#fit-42c62ab54a0b74f8": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:b57a9ab5009b09d47504cc5ef266a214d57841d80506a0594e82f59d5029fad3",
+    "image": "sha256:5f1afbc27a38a439ae8a924cc389bba6bd926dc9f356bb4d5b5be36d6fea38a3"
+   },
+   "made": "2026-12-13T19:15:21+00:00",
+   "output": "sha256:7bad6cf7c63014ba1d595893034ae53372a97a7e8c21d6a4329f64b1065146e2",
+   "settings": {
+    "max_pitch": 80.0,
+    "min_pitch": 15.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:afro-american-1925-01-03/0000#fit-630bc2b9afd8755f": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:ea814c24394ac852f254e2ea2f7e3988e0e759d2015b412509708c5cec32c7f3",
+    "image": "sha256:5f1afbc27a38a439ae8a924cc389bba6bd926dc9f356bb4d5b5be36d6fea38a3"
+   },
+   "made": "2026-12-13T19:15:21+00:00",
+   "output": "sha256:c7cfd0a719448353a9f2d7be1403f6702e759c109a82638e24cb3e53906d11d6",
+   "settings": {
+    "max_pitch": 80.0,
+    "min_pitch": 15.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:afro-american-1925-01-03/0000#fit-c11eeed374027472": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:06373beae3279e0512d1c5738557eda29917be9f024dffa796c8d309678df43a",
+    "image": "sha256:5f1afbc27a38a439ae8a924cc389bba6bd926dc9f356bb4d5b5be36d6fea38a3"
+   },
+   "made": "2026-12-13T19:15:21+00:00",
+   "output": "sha256:ac520bbd4422d47cc1d875d8dd8b2b463d3fa05c656ddf66afde850406cfa953",
+   "settings": {
+    "max_pitch": 80.0,
+    "min_pitch": 15.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:afro-american-1925-01-03/0000#fit-d1fc2f7b451a9815": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:25262e0a14202708e1c4d380318e536e8159a38180c3c2d0155bbb5858de8496",
+    "image": "sha256:5f1afbc27a38a439ae8a924cc389bba6bd926dc9f356bb4d5b5be36d6fea38a3"
+   },
+   "made": "2026-12-13T20:27:43+00:00",
+   "output": "sha256:1fa31fb7538f92201b115e70ac95322771e32724e87675c1a194b0f568708f88",
+   "settings": {
+    "max_pitch": 80.0,
+    "min_pitch": 15.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
  }
 }

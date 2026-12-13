@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:6f1384f7e91d4ec6dc58af43c778020422f3a252b489759bf40d5865e3dc3408",
+  "s2-leaf0000": "sha256:5f9ede1b9716284089b4e3d7f1d75dfa967773500885438221ccefb80b36ba14"
+ },
+ "tokens": 1298843,
+ "seconds": 134.6,
+ "made": "2026-12-13T19:48:03Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:465cfa0c1b4604c29eecdd2464f2eb0551b002cb9e9a6493f32949c2a97aaf88",
+ "doubts": "sha256:f24b803d35a46b6edc56f33edd678cca4065b012cf7889c525913685b4485048",
+ "notes": "GRID: 11x11 (11 across by 11 down), counted from the scan; the printed grid carries no clue numbers at all.\n\nKey used: s2-leaf0000.jpg: \"Afro's Crossword Puzzle / Answer to Last Week's Puzzle\" (Aunt Dilsey's Puzzle Corner, top left). Its numbered answers fit this puzzle's clues one for one (Prudence = Forethought, It \"maketh a full man\" = Education, 1D Thus = So, 21D Ezra, 22D Clef) and the grid's slot lengths.\n\nKey quirks:\n- A1 printed as \"1, 2, 3, 4--Stop\" and A5 as \"5, 6, 7, 8--Fire\".\n- AH is printed under a second \"14\" (should be 15); placed by position.\n- 4 Down has no answer in the key; its squares (P, T) come from STOP and FORETHOUGHT.\n- 12 Down printed \"Icila\" (clue: comparative of \"icy\"). Its last square crosses 20 Across \"Reenforce\", which gives R; I wrote R there (D12 reads ICILR) and kept L at r7c8 as the key prints it. Both listed as doubts.\n- 7 Down printed \"R.GDO\"; written RGDO.\n\nWords with no printed clue or number: the six 2-letter down runs in rows 10-11 at columns 2, 4, 5, 7, 8, 10 (AS, EV, FE, LL, NI, SE). Because of these, standard numbering would give the row-11 acrosses 30 and 31; the paper prints them as 24 and 25 (shape doubt).\n\nClue text: A10 \"a full\" and D22 \"in\" are smudged (filled from traces/context); D3's number is not legible; A25 \"Anmated\" as printed; D10 \"Mistake\" shows no clear period.\n\nNo circled or shaded squares. No title, author or byline printed with this puzzle; heading over the grid reads \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\".\n\nSELF-CHECK: all 26 clue answers match their slot letters and lengths, except A24/A25 whose printed numbers differ from standard numbering (standard 30/31; letters SAVE/LIFE match those slots). 14 across clues for 14 across slots; 14 down clues for 20 down slots (6 unclued 2-letter downs in rows 10-11).\n",
+ "usage": {
+  "input": 30,
+  "output": 13152,
+  "cache_read": 1220760,
+  "cache_write": 64901
+ },
+ "dollars": 0.8318,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a718aec3d985ffb2f.jsonl): every model call's usage, at list prices"
+}

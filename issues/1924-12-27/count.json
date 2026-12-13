@@ -3,43 +3,64 @@
  "version": "count/2",
  "issue": "1924-12-27",
  "publication": "afro",
- "made": "2026-12-13T18:41:09Z",
+ "made": "2026-12-13T19:17:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:0cd9e594cc8d8b2b3a44ce0c2a9ae13ce940d0f20c094d26e5098680765453e0",
-  "map.json": "sha256:4f3955dd0cdf213ea8a60e2fc54a3b7af9c5170b1044b23d834774ba4f3935e4"
+  "pages.json": "sha256:aa05d1e4234f53dfce515ae23af1a832b32555b0fa1ef7ef783a86dfad350514",
+  "map.json": "sha256:debc9a14383c4a694682f33c50838fc336847d2cc062e63bd3397202d8efdcbd",
+  "decisions.jsonl": "sha256:70ff5a047ea7db1474d0cdd3c30dcb6acaddc62a16a3030c5083dd1fea0aa695"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
- "puzzles": [],
- "answer_grids": [],
- "not_puzzles": [],
- "doubts": [
+ "puzzles": [
   {
+   "pid": "afro1924-12-27",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+   "grid": "s0-L000-g1",
    "page": "s0-L000",
-   "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' grid is printed at the top centre of the page (about x 280-670, y 190-530 in the scaled image, above 'Send answers to the Puzzle Editor'); its Horizontal and Vertical clue lists are in block b5. Not in the grid list."
+   "twins": [],
+   "size": "11x11",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1924-12-27/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+    "clues-text: 25 of 273 OCR lines start with a clue number"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists in two columns under the grid, both inside b5. Readers are asked to send answers to the Puzzle Editor; no solution pointer (answers usually run two weeks later in Aunt Dilsey's corner).",
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   }
  ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
  "counts": {
-  "printed": 0,
+  "printed": 1,
   "by_kind": {
-   "crossword": 0,
+   "crossword": 1,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 0,
-  "letter_grid": 0,
+  "in_scope": 1,
+  "letter_grid": 1,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 0,
+   "located": 1,
    "counted": 0,
    "held": 0,
    "out": 0
   },
   "answer_grids": 0,
   "not_puzzles": 0,
-  "doubts": 1
+  "doubts": 0
  }
 }

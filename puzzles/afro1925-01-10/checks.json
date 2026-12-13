@@ -1,0 +1,101 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T19:48:42Z",
+ "inputs": {
+  "readings/1.xd": "sha256:21dc13ad6b7e59c78bf857578a48293c6c40deda37c3a16b5828b60a5f15e1a0",
+  "readings/2.xd": "sha256:21dc13ad6b7e59c78bf857578a48293c6c40deda37c3a16b5828b60a5f15e1a0",
+  "compare.json": "sha256:e337fbdbff055a432af4727c0f20ea36ca276460596a9101978104239d43e367",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:20e9d46d503ccc777b8d461a0c2877658a4d7c98078e33db7944c1893edb450a",
+  "trace.json": "sha256:e46274b22fbaf076d55fe2d8782fb38c40ad604c6c6d5697ed4afbf8d5995574"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 5,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "8x8"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "26 clues for 26 slots; no clue for A11, A14, A19, D10, D12, D15, D21; no slot for A12, A15, A21, D9, D11, D14, D17"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Title"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A9, A10, A13, A16, A17, A18, A22, D18, D19, D20; reading 2: answer not the slot's: A9, A10, A13, A16, A17, A18, A22, D18, D19, D20"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "26 clues for 26 slots; no clue for A11, A14, A19, D10, D12, D15, D21; no slot for A12, A15, A21, D9, D11, D14, D17"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A9, A10, A13, A16, A17, A18, A22, D18, D19, D20"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "26 clues for 26 slots; no clue for A11, A14, A19, D10, D12, D15, D21; no slot for A12, A15, A21, D9, D11, D14, D17"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A9, A10, A13, A16, A17, A18, A22, D18, D19, D20"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ]
+ }
+}

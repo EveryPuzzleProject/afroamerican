@@ -3,43 +3,65 @@
  "version": "count/2",
  "issue": "1925-01-03",
  "publication": "afro",
- "made": "2026-12-13T18:41:09Z",
+ "made": "2026-12-13T19:17:34Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:ee5dc30cd0ad7001ef747a1c367e96f363da1cd871d9ae8763b1fd9d7d35bf88",
-  "map.json": "sha256:067e535e033f963a01ebafde2062ac40afb68563bd494c6ac37478f28aecbcb2"
+  "pages.json": "sha256:13b14594bd7a0d7afff45cac6e3e6a36b9f94b52d7497f50e3b414ce39826845",
+  "map.json": "sha256:404fccf462596678161cf12c3794b84fb4aa5762217ba800594d0e63cd44a389",
+  "decisions.jsonl": "sha256:b4d8134038d50f959e964ebc7fb6acbf0aee54faf2fdc8487aed1ecd241edd95"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
- "puzzles": [],
- "answer_grids": [],
- "not_puzzles": [],
- "doubts": [
+ "puzzles": [
   {
+   "pid": "afro1925-01-03",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "grid": "s0-L000-g1",
    "page": "s0-L000",
-   "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' is printed at the top of the second column (under the Magazine Page masthead, beside Aunt Dilsey's Puzzle Corner, roughly x 500-1300, y 560-1230 in page pixels): a numbered grid of about 38 squares with black squares; its Horizontal/Vertical clue lists are block b15 directly below it. The grid finder drew no grid there."
+   "twins": [],
+   "size": "7x7",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-01-03/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+    "clues-text: 15 of 169 OCR lines start with a clue number",
+    "numbers-fit: 5 of the grid's 15 clue numbers start OCR lines in the areas named (33%, at least 40%); 5 of the 12 numbers read are start squares of the grid (42%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Home-made grid with numbered squares (numbers run to about 38). Horizontal and Vertical clue lists are in b5, below the grid; b5 also runs on into the 'Marriage and Happiness' article. Prize offer under the grid (b4); answers presumably in a later issue's Aunt Dilsey's corner.",
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   }
  ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [],
  "counts": {
-  "printed": 0,
+  "printed": 1,
   "by_kind": {
-   "crossword": 0,
+   "crossword": 1,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 0,
-  "letter_grid": 0,
+  "in_scope": 1,
+  "letter_grid": 1,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 0,
+   "located": 1,
    "counted": 0,
    "held": 0,
    "out": 0
   },
   "answer_grids": 0,
   "not_puzzles": 0,
-  "doubts": 1
+  "doubts": 0
  }
 }

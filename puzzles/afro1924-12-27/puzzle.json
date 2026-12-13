@@ -1,0 +1,540 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "afro1924-12-27",
+ "publication": "afro",
+ "issue": "1924-12-27",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 11,
+  "rows": 11
+ },
+ "title_printed": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+ "pages": [
+  {
+   "source": "scan:afro-american-1924-12-27",
+   "scan": "afro-american-1924-12-27",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    743,
+    507,
+    1566,
+    1259
+   ],
+   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 11x11",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:afro-american-1924-12-27",
+   "scan": "afro-american-1924-12-27",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    563,
+    1270,
+    1398,
+    3984
+   ],
+   "area_from": "OCR text blocks b5 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b5"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:afro-american-1925-01-10",
+   "scan": "afro-american-1925-01-10",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "form": "word list",
+   "area_from": "no area: a list of words, not a grid, named by the era rule",
+   "how": "the era rule (rules/harvest.json keys: answers printed as a list of words 2 issue(s) later, not a solved grid); no pattern can fit a list, so the readers check it is this puzzle's"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:aa05d1e4234f53dfce515ae23af1a832b32555b0fa1ef7ef783a86dfad350514",
+  "map_json": "sha256:debc9a14383c4a694682f33c50838fc336847d2cc062e63bd3397202d8efdcbd",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1924-12-27/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+   "clues-text: 25 of 273 OCR lines start with a clue number"
+  ],
+  "link_confirmed": {
+   "by": "Claude for the owner",
+   "at": "2026-12-13T19:17:23Z"
+  },
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1924-12-27/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:15:12Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 25 of 273 OCR lines start with a clue number); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:15:25Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-01-10 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:18:38Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1924-12-27/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page; clues-text: 25 of 273 OCR lines start with a clue number); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:20:29Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-01-10 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:48:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T19:48:03Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T19:48:26Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "150 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T19:48:32Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 27, loose 1, page only 0; squares grid loose, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:48:32Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:48:32Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: grid prints no numbers; six 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no clue and get no printed number, so standard numbering gives 30/31 where the list prints 24/25; reading 2: grid prints no numbers; 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no number or clue, so standard numbering (30,31) does not give printed A24, A25",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: grid prints no numbers; six 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no clue and get no printed number, so standard numbering gives 30/31 where the list prints 24/25; reading 2: grid prints no numbers; 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no number or clue, so standard numbering (30,31) does not give printed A24, A25"
+  ],
+  "waits": [
+   "header:Feature: the readings differ (not adjudicated)",
+   "cell:r7c8: reading 1 guessed “L” (key prints D12 \"Icila\" (5 letters, ends in A where 20-Across REENFORCE gives R); key misprint? clue wants ICIER)",
+   "cell:r7c8: reading 2 guessed “L” (key prints 12 as \"Icila\" (comparative of icy = icier?); misprint?)",
+   "clue:D12: reading 2 guessed “ICILR” (key \"Icila\" disagrees with clue and with 20 across; misprint?)",
+   "check labels-match: 28 clues for 34 slots; no clue for A30, A31, D24, D25, D26, D27, D28, D29; no slot for A24, A25",
+   "clue:A1: reading 1 proposes 'pets.' be corrected to 'pots.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r8c8",
+   "clue:A10",
+   "clue:A15",
+   "clue:D22",
+   "clue:D3"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A25",
+    "printed": "Anmated",
+    "meant": "Animated",
+    "by": "reading 1",
+    "why": "misprint? letter i missing as printed; speck in \"existence\"",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A1",
+    "printed": "pets.",
+    "meant": "pots.",
+    "by": "reading 1",
+    "why": "misprint? key answer is STOP (reverse of pots); \"pets\" clearly printed",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r8c8",
+    "printed": "A",
+    "meant": "R",
+    "by": "reading 1",
+    "why": "key's D12 \"Icila\" gives A here, 20-Across \"Reenforce\" gives R; kept the across"
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Feature"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r7c8",
+    "reading": 1,
+    "where": "cell r7c8",
+    "wrote": "L",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "E",
+    "why": "key prints D12 \"Icila\" (5 letters, ends in A where 20-Across REENFORCE gives R); key misprint? clue wants ICIER"
+   },
+   {
+    "value": "cell:r8c8",
+    "reading": 1,
+    "where": "cell r8c8",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A",
+    "why": "key's D12 \"Icila\" gives A here, 20-Across \"Reenforce\" gives R; kept the across"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 1,
+    "where": "D12",
+    "wrote": "The comparative of \"icy.\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "answer as built from key (ICILR) does not match the printed \"Icila\"; misprint? in key"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 1,
+    "where": "A1",
+    "wrote": "The reverse of pets.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The reverse of pots.",
+    "why": "misprint? key answer is STOP (reverse of pots); \"pets\" clearly printed"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 1,
+    "where": "A25",
+    "wrote": "Anmated existence.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Animated existence.",
+    "why": "misprint? letter i missing as printed; speck in \"existence\""
+   },
+   {
+    "value": "clue:A10",
+    "reading": 1,
+    "where": "A10",
+    "wrote": "It \"maketh a full man.\"",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "It \"maketh a f... man.\"",
+    "why": "\"a full\" damaged in print, only traces of a and f visible"
+   },
+   {
+    "value": "clue:D3",
+    "reading": 1,
+    "where": "D3",
+    "wrote": "A type style frequently used for calling cards. (Abbr.)",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "clue number not printed/smudged (\"--\"), number 3 from position in list and grid"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "The first initials of the man who said \"There's one born every minute.\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "PT",
+    "why": "answer not in printed key; letters P and T come from 1-Across STOP and 9-Across FORETHOUGHT; \"born\" damaged"
+   },
+   {
+    "value": "clue:D22",
+    "reading": 1,
+    "where": "D22",
+    "wrote": "A character in music indicating pitch.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "word \"in\" almost entirely missing (one trace)"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 1,
+    "where": "D7",
+    "wrote": "The present tense of R. G. Dun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key prints \"R.GDO\" with a period; slot is 4 squares, wrote RGDO"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 1,
+    "where": "A15",
+    "wrote": "An exclamation (usually of approval.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key lists AH under number 14 (second 14); taken as 15 by order and clue"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Afro's Crossword Puzzle",
+    "why": "page heading above grid; may be a section heading rather than a feature name"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "grid prints no numbers; six 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no clue and get no printed number, so standard numbering gives 30/31 where the list prints 24/25"
+   },
+   {
+    "value": "cell:r8c8",
+    "reading": 2,
+    "where": "cell r8c8",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A",
+    "why": "key conflict: 20 Reenforce gives R, 12 \"Icila\" gives A; took the across"
+   },
+   {
+    "value": "cell:r7c8",
+    "reading": 2,
+    "where": "cell r7c8",
+    "wrote": "L",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "E",
+    "why": "key prints 12 as \"Icila\" (comparative of icy = icier?); misprint?"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 2,
+    "where": "D12",
+    "wrote": "ICILR",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "ICIER",
+    "why": "key \"Icila\" disagrees with clue and with 20 across; misprint?"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 2,
+    "where": "A10",
+    "wrote": "It \"maketh a full man.\"",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "It \"maketh a f... man.\"",
+    "why": "\"a full\" smudged, only traces"
+   },
+   {
+    "value": "clue:D22",
+    "reading": 2,
+    "where": "D22",
+    "wrote": "A character in music indicating pitch.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"in\" almost gone, only a tick visible"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 2,
+    "where": "A25",
+    "wrote": "Anmated existence.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Animated existence.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D10",
+    "reading": 2,
+    "where": "D10",
+    "wrote": "Mistake",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Mistake.",
+    "why": "faint mark after word, no clear period"
+   },
+   {
+    "value": "clue:D3",
+    "reading": 2,
+    "where": "D3",
+    "wrote": "A type style frequently used for calling cards. (Abbr.)",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "clue number not printed/smudged (\"--A\"); position between 2 and 4"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 2,
+    "where": "A15",
+    "wrote": "AH",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key prints this answer as \"14—Ah\" (second 14); placed by position; misprint?"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "Afro's Crossword Puzzle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "why": "heading over grid is \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\"; key heads it \"Afro's Crossword Puzzle\""
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "(unnumbered runs)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "grid prints no numbers; 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no number or clue, so standard numbering (30,31) does not give printed A24, A25"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c8",
+    "why": "reading 1 guessed “L” (key prints D12 \"Icila\" (5 letters, ends in A where 20-Across REENFORCE gives R); key misprint? clue wants ICIER)"
+   },
+   {
+    "value": "cell:r7c8",
+    "why": "reading 2 guessed “L” (key prints 12 as \"Icila\" (comparative of icy = icier?); misprint?)"
+   },
+   {
+    "value": "clue:D12",
+    "why": "reading 2 guessed “ICILR” (key \"Icila\" disagrees with clue and with 20 across; misprint?)"
+   },
+   {
+    "value": "clue:A1",
+    "why": "reading 1 proposes 'pets.' be corrected to 'pots.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r2c1": 9,
+   "r4c2": 10,
+   "r4c4": 11,
+   "r4c8": 12,
+   "r4c10": 13,
+   "r5c1": 14,
+   "r5c10": 15,
+   "r6c2": 16,
+   "r6c7": 17,
+   "r7c1": 18,
+   "r7c10": 19,
+   "r8c2": 20,
+   "r8c3": 21,
+   "r8c9": 22,
+   "r10c1": 23,
+   "r10c2": 24,
+   "r10c4": 25,
+   "r10c5": 26,
+   "r10c7": 27,
+   "r10c8": 28,
+   "r10c10": 29,
+   "r11c2": 30,
+   "r11c7": 31
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+    "source": "afroamerican puzzles.tsv heading column (the same for all sixteen)"
+   },
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either",
+    "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
+   }
+  ],
+  "transcription": "sha256:9e3a6bf9b563d9aa482b778764ce0a2d02ea459233d5f06ecc3b1a9582b2c510",
+  "inputs": {
+   "readings/1.xd": "sha256:f5f0b22ce45b90023dc1f3cce9115c3f808de0bc6dd25893ced2d8d90d71a8e9",
+   "readings/1.doubts.tsv": "sha256:c8a9e0a6243cf8c8fc1bb2ab57e7d007e244a78ab873fea804c43fe1877412b1",
+   "readings/2.xd": "sha256:465cfa0c1b4604c29eecdd2464f2eb0551b002cb9e9a6493f32949c2a97aaf88",
+   "readings/2.doubts.tsv": "sha256:f24b803d35a46b6edc56f33edd678cca4065b012cf7889c525913685b4485048",
+   "compare.json": "sha256:3d603171b533a75e7d982280f75beb5c819a955c993690872e9195cd26b49769",
+   "trace.json": "sha256:6bca2c26db033a19f329b9635ad3f9378f71ceeb64dd37c2138539355bf04e59",
+   "checks.json": "sha256:e04fcd7d2c95ecea7e73152a3859bfa8b171ca63fbe34d9ff21ccac391f32c48",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
+  }
+ }
+}

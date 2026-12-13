@@ -2,25 +2,25 @@
  "format": "issue-map/1",
  "issue": "1924-12-20",
  "publication": "afro",
- "made": "2026-12-13T18:41:02Z",
+ "made": "2026-12-13T20:29:10Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": 292568,
- "seconds": 13.6,
+ "tokens": 614786,
+ "seconds": 37.5,
  "usage": {
-  "input": 8,
-  "output": 1134,
-  "cache_read": 249207,
-  "cache_write": 42219
+  "input": 16,
+  "output": 3183,
+  "cache_read": 565798,
+  "cache_write": 45789
  },
- "dollars": 0.2836,
+ "dollars": 0.4058,
  "models": [
   "claude-opus-5-5"
  ],
- "dollars_from": "the subagent transcript (agent-a2402921f82c15be9.jsonl): every model call's usage, at list prices",
+ "dollars_from": "the subagent transcript (agent-a304d5fee2a1de853.jsonl): every model call's usage, at list prices",
  "inputs": {
-  "pages.json": "sha256:7650f641b6576034e160da81be4638b6147c46bb746982af1bc111a06c8909a2"
+  "pages.json": "sha256:55d0a9a27a36200a1c22f670fa53d41119849c6a9926012347a99fde5bb716e0"
  },
  "shown": {
   "s0-L000": {
@@ -29,29 +29,64 @@
    "source": "sha256:4ee01e00b02eb37c09654ce6d73a00dab28d909ba753046fce0747cb0e04c72f"
   }
  },
- "grids": [],
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b3"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists printed below the grid; OCR block b3 also takes in Aunt Dilsey's Puzzle Corner column to the left.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "15 of 332 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.533,
+     "share_valid": 0.615,
+     "says": "8 of the grid's 15 clue numbers start OCR lines in the areas named (53%, at least 40%); 8 of the 13 numbers read are start squares of the grid (62%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
  "gridless": [],
  "doubts": [
   {
    "page": "s0-L000",
    "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' grid (numbered squares, about 13 wide) is printed top centre under its heading (b10, above b20); its Horizontal/Vertical clue lists sit below the grid, inside block b3's clue lines (1-31). The finder drew no grid."
-  },
-  {
-   "page": "s0-L000",
-   "what": "grid missed",
-   "why": "A small solved answer grid is printed in Aunt Dilsey's Puzzle Corner (left column, below the honorable mentions, inside b3's area): the answers to the puzzle of two weeks before. The finder drew no grid."
+   "why": "Small solved 5x5 letter grid (answer grid) in Aunt Dilsey's Puzzle Corner, left column under the honorable mention list, inside block b2/b3; likely the answer to an earlier issue's puzzle."
   }
  ],
- "notes": "No grids were found by the finder on this page. Two are printed: the week's crossword (top centre) and a small answer grid in Aunt Dilsey's Puzzle Corner (left column). Block b3 is very large and spans the clue lists as well as other column text.",
+ "notes": "One crossword on the Magazine Page plus a small answer grid in Aunt Dilsey's Puzzle Corner that the finder missed.",
  "counts": {
-  "grids": 0,
+  "grids": 1,
   "gridless": 0,
-  "doubts": 2,
-  "links": 0,
-  "links_failed": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 2,
   "repeats": 0,
   "repeats_refused": 0,
-  "by_kind": {}
+  "by_kind": {
+   "crossword": 1
+  }
  }
 }

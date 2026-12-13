@@ -60,17 +60,15 @@
    "where": "not said"
   },
   "doubts": [],
-  "held": [
-   "pages (solution): no printed key in the window fits the puzzle's black squares"
-  ],
   "pairing": {
-   "version": "pair/1",
-   "decision": "none",
+   "version": "pair/2",
+   "decision": "unsolved",
    "pairing_json": "issues/1925-03-21/pairing.json"
-  }
+  },
+  "unsolved": "a person said to read it unsolved (owner): 2026-12-13: read it unsolved; its key is added when found"
  },
  "batches": [],
- "state": "held",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-13T18:36:28Z",
@@ -92,6 +90,336 @@
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:17:42Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none; a person said to read it unsolved (owner): 2026-12-13: read it unsolved; its key is added when found",
+   "state": "located"
+  },
+  {
+   "at": "2026-12-13T19:20:29Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none; a person said to read it unsolved (owner): 2026-12-13: read it unsolved; its key is added when found"
+  },
+  {
+   "at": "2026-12-13T19:48:14Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T19:48:15Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T19:49:20Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "464 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T19:49:28Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 24, page only 0; squares grid tight, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:49:28Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-13T19:49:28Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:49:37Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T19:50:16Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T19:50:16Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-13T19:50:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D81: reading 1 proposes 'winds' be corrected to 'wings' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D68"
+  ],
+  "settled_by_model": [
+   "clue:D2"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D4",
+    "printed": "Halg",
+    "meant": "Half",
+    "by": "reading 1",
+    "why": "misprint? letter after \"Hal\" looks like g",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:D81",
+    "printed": "winds",
+    "meant": "wings",
+    "by": "reading 1",
+    "why": "misprint? blurred; read as winds",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "Halg cooked",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Half cooked",
+    "why": "misprint? letter after \"Hal\" looks like g"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "Scared",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Seared",
+    "why": "second letter small and blurred; c or e"
+   },
+   {
+    "value": "clue:D81",
+    "reading": 1,
+    "where": "D81",
+    "wrote": "Having winds",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Having wings",
+    "why": "misprint? blurred; read as winds"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "heading over the grid; may be meant as title, not feature"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "Halg cooked",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Half cooked",
+    "why": "misprint? letter has a g descender, unlike the f in A50"
+   },
+   {
+    "value": "clue:D81",
+    "reading": 2,
+    "where": "D81",
+    "wrote": "Having winds",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Having wings",
+    "why": "bold type blur; misprint?"
+   },
+   {
+    "value": "clue:D68",
+    "reading": 2,
+    "where": "D68",
+    "wrote": "Opposed to basic",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Opposed to basie",
+    "why": "c and e blur together in this bold type"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Title",
+    "why": "generic weekly heading over the grid; may be the title rather than a feature name"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D81",
+    "why": "reading 1 proposes 'winds' be corrected to 'wings' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c3": 2,
+   "r1c5": 3,
+   "r1c6": 4,
+   "r1c8": 5,
+   "r1c10": 6,
+   "r1c12": 7,
+   "r1c14": 8,
+   "r1c15": 9,
+   "r1c17": 10,
+   "r1c19": 11,
+   "r2c5": 12,
+   "r2c12": 13,
+   "r3c1": 14,
+   "r3c8": 15,
+   "r3c14": 16,
+   "r4c5": 17,
+   "r4c7": 18,
+   "r4c12": 19,
+   "r4c13": 20,
+   "r5c1": 21,
+   "r5c2": 22,
+   "r5c4": 23,
+   "r5c7": 24,
+   "r5c9": 25,
+   "r5c11": 26,
+   "r5c15": 27,
+   "r5c16": 28,
+   "r5c18": 29,
+   "r6c1": 30,
+   "r6c6": 31,
+   "r6c11": 32,
+   "r6c14": 33,
+   "r6c16": 34,
+   "r7c4": 35,
+   "r7c5": 36,
+   "r7c13": 37,
+   "r7c15": 38,
+   "r8c1": 39,
+   "r8c3": 40,
+   "r8c8": 41,
+   "r8c10": 42,
+   "r8c12": 43,
+   "r8c14": 44,
+   "r8c17": 45,
+   "r8c19": 46,
+   "r9c5": 47,
+   "r9c12": 48,
+   "r10c1": 49,
+   "r10c8": 50,
+   "r10c15": 51,
+   "r11c5": 52,
+   "r11c6": 53,
+   "r11c12": 54,
+   "r11c14": 55,
+   "r12c1": 56,
+   "r12c2": 57,
+   "r12c4": 58,
+   "r12c8": 59,
+   "r12c9": 60,
+   "r12c11": 61,
+   "r12c14": 62,
+   "r12c16": 63,
+   "r12c18": 64,
+   "r13c4": 65,
+   "r13c7": 66,
+   "r13c13": 67,
+   "r14c1": 68,
+   "r14c3": 69,
+   "r14c6": 70,
+   "r14c8": 71,
+   "r14c11": 72,
+   "r14c12": 73,
+   "r14c16": 74,
+   "r14c17": 75,
+   "r14c19": 76,
+   "r15c1": 77,
+   "r15c5": 78,
+   "r15c7": 79,
+   "r15c10": 80,
+   "r15c15": 81,
+   "r16c5": 82,
+   "r16c6": 83,
+   "r16c12": 84,
+   "r16c14": 85,
+   "r17c1": 86,
+   "r17c8": 87,
+   "r17c14": 88,
+   "r18c5": 89,
+   "r18c12": 90,
+   "r19c1": 91,
+   "r19c8": 92,
+   "r19c14": 93
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+    "source": "afroamerican puzzles.tsv heading column (the same for all sixteen)"
+   },
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either",
+    "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
+   }
+  ],
+  "transcription": "sha256:8ea590de34b36e06e1d8f4267cce0c1188ae6249e0f670332f227966f5814748",
+  "inputs": {
+   "readings/1.xd": "sha256:d8132593d35d77a3d45b95cb2cda9dbc35293a658373951cfc5f11f76632f457",
+   "readings/1.doubts.tsv": "sha256:5fe43c3c05a9119fc1d56eb04a120d59982ced7a15fcf54b5d95dcc1422b4df4",
+   "readings/2.xd": "sha256:bff42bd7c295d7e5d165773dc015456dc64069ea742f348d37ec9777b3b14413",
+   "readings/2.doubts.tsv": "sha256:8f41bcf240931daa031b1435668bdbaf0dbc62d3d345c81c7787d5a80521ebe1",
+   "compare.json": "sha256:797d6a6aab01522a8336f8f0cf76bbcf7bd7c980d6d23b70356660e2f9712bc3",
+   "trace.json": "sha256:e110da28ffe33ba791c426a7e8f146bd6f7db4a63c0fbc1610c396dd0f5dee93",
+   "checks.json": "sha256:9582f6503a2ef4543542eecab086678657fea63894d2b4a03ec59d218abf2088",
+   "calls.jsonl": "sha256:b6a86314f7b15a0c18c902e76a617a0313dc43b1f49df912de8b9c813d30efed",
+   "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
+  }
+ }
 }

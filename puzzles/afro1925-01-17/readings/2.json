@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:20ff390235f7540af7e85d876b905cfb14a5f1dc49aabbb966f9f86788167a85",
+  "s2-leaf0000": "sha256:e0e6f4450e9c927554955d172dfb58c11878a5a44d0fb21a373d212cebe7f66f"
+ },
+ "tokens": 1067218,
+ "seconds": 97.6,
+ "made": "2026-12-13T19:48:07Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f02198736d1e3a7ebf4c7c111be67dd43a19fc1a130a92def5e0dc08a225deec",
+ "doubts": "sha256:504c12e5f88cdf9ab710246f1116d645aca784f80a9868a99c4853826d5cfcde",
+ "notes": "GRID: 7x7 (7 across by 7 down), 10 black squares, under the heading \"THIS WEEK'S AFRO'S CROSSWORD PUZZLE\" on leaf0000 (Afro-American Magazine Page).\n\nKey used: s2-leaf0000: the list \"Afro's Crossword Puzzle Answer\" at the top of \"Aunt Dilsey's Puzzle Corner\" (left column). It has no date, but its numbers and words match this puzzle's clues one for one (1, 2, 3--Urn; 4, 5, 6--Lop; 7, 8, 9, 10, 11--Noose; ... 32, 38--Virginia (Va.)). The other grid on s2-leaf0000 is the next week's puzzle, not a key.\n\nNumbering: every letter square carries its own printed number (1 to 40, reading order), and each clue lists all the squares of its word (\"1, 2, 3--A round vessel ...\"). Labels in out.xd use the first printed number of each word; the list of square numbers is left out of the clue text. Single squares (5, 15, 20, 21, 26 across, 29, 36) have no clue of their own.\n\nKey conflicts: square r7c3 is crossed by 35 across, keyed \"Era\" (A), and 30 down, keyed \"Northeast (N. E.)\" (E). I wrote E (agrees with the down key and the clue \"Before; sooner than\"); listed as a guess. The key also prints \"26, 30--Do\" where the clue reads 26, 31, and \"12, 3--Urn\" for 1, 2, 3 (smudge); the grid letters are not affected.\n\nA24 is printed \"On indefinite article\" (misprint? for \"An\"), transcribed as printed.\n\nNo title, author or byline printed. No circled or shaded squares.\n\nSELF-CHECK: script work/check.py, using the printed every-square numbering: 22 slots (12 across, 10 down), 22 clues, every clue matches a slot, every answer matches its slot's letters and length; highest printed number 40 matches the grid.\n",
+ "usage": {
+  "input": 26,
+  "output": 9167,
+  "cache_read": 1000062,
+  "cache_write": 57963
+ },
+ "dollars": 0.6733,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ade4c633bf8fa5805.jsonl): every model call's usage, at list prices"
+}

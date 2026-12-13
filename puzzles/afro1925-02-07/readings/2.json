@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:b72e46a821d62f32b74276b1172f703d699406cfb7dc6f019a5d714948499f5f",
+  "s2-leaf0000": "sha256:ad16a564940674edf9bce3baed7bd209eec95dd2e93d683d21b2a1460eccc71e"
+ },
+ "tokens": 3192873,
+ "seconds": 310.2,
+ "made": "2026-12-13T19:48:11Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5c133ed502ad6dad9b48fe42123bf3afb162f49ae8a9ac8715ceedd667f310f1",
+ "doubts": "sha256:1f2fc96ada8098c2482b21f35d52cb5c14650fdfd4d46334fd4e150cd55ed0de",
+ "notes": "GRID: 15x15 (counted on leaf0000; 1 to 70 numbering matches the printed numbers).\n\nKey used: s2-leaf0000.jpg: \"LAST WEEK'S CROSS-WORD PUZZLE\" in Aunt Dilsey's Puzzle Corner (left column), noted as \"submitted by the janitor at School No. 100\" (our A39 clue is \"Teacher at School No. 100\"); its words fit this grid's numbers and lengths (Shames, Cooper, Arena, Organ, ... Lockerman, Strait). It is a word list, not a solved grid; letters placed by number.\n\nKey gaps and mismatches:\n- No key entry for A39, A58, A63. A58 and most of A39 come from crossing downs; r8c7 and r8c9 (A39) have no down word, so they are `?`.\n- Key D10 \"Pa.\" covers 2 of 3 squares (r3c12 is a white square in the printed grid) -> r3c12 `?`. Key D45 \"Ever\" covers 4 of 5 squares -> r13c14 `?`.\n- Key misprints: A34 \"Spirit\" for a 5-square slot (grid SPRIT from downs); A29 \"N\" (grid NO); D5 \"Eenact\" (grid ENACT); D46 printed as \"45, Regret\"; D40 \"Scalpe\" written as printed.\n- Key gives A16 \"As\" but no clue 16 Horizontal is printed: A16 (AS) has no clue line.\n\nUnchecked/single squares: r1c14, r2c1, r2c15, r3c4, r3c12, r5c4, r5c12, r7c8, r8c7, r8c9, r9c8, r11c4, r11c12, r13c4, r13c12, r14c1, r14c15 (single-letter in one direction).\nNo circled or shaded squares. No title, author or byline printed.\nD40 clue contains stray type (\"b .ip ETAOIN grows.\"), transcribed as printed.\n\nSELF-CHECK: script over out.xd: 38 across + 39 down clues; every answer length equals its slot; computed numbering matches all printed clue numbers; only slot without a clue is A16 (no printed clue); no clue without a slot.\n",
+ "usage": {
+  "input": 66,
+  "output": 23184,
+  "cache_read": 3085921,
+  "cache_write": 83702
+ },
+ "dollars": 1.4996,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a242323ae08b99282.jsonl): every model call's usage, at list prices"
+}

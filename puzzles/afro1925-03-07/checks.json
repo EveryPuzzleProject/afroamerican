@@ -1,0 +1,91 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T19:49:20Z",
+ "inputs": {
+  "readings/1.xd": "sha256:f1b90ba72f2b05779128d2a46f39d21779fa432a016a07fa868fe6fb09ec77dc",
+  "readings/2.xd": "sha256:90c8629066842467fd8bdd8344939b7eb745f4d18446eb74b9ddf0dcc0b96cdf",
+  "compare.json": "sha256:80237e5e66deb8ade77f42f2af78ac09564a8d1cab8f3d5def3c13e478d75779",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:336d55f588540b066b5a04527478e1aa786c510ca0bb7fc423b4723b0d3caaa7",
+  "trace.json": "sha256:f62176dbafea79d475ba03a9d7f63b74586e56a6251d648a0db8e78b5f0fb0bf"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (3 differences unsettled: reading 1's value stands in)",
+ "passed": 4,
+ "failed": 2,
+ "skipped": 3,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "21x20"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": null,
+   "says": "skipped: no printed solution (every letter square is '.')"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "95 clues for 95 slots; no clue for A25, A28, A35, A38, A47, A52, A57, A62, A68, A70, A72, A82; no slot for A24, A27, A33, A36, A44, A48, A56, A58, A67, A69, A71, A78"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Title and no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": null,
+   "says": "skipped: no printed solution"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "95 clues for 95 slots; no clue for A25, A28, A35, A38, A47, A52, A57, A62, A68, A70, A72, A82; no slot for A24, A27, A33, A36, A44, A48, A56, A58, A67, A69, A71, A78"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title and no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "95 clues for 96 slots; no clue for D6"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title and no Author"
+   }
+  ]
+ }
+}

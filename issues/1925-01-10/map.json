@@ -2,25 +2,14 @@
  "format": "issue-map/1",
  "issue": "1925-01-10",
  "publication": "afro",
- "made": "2026-12-13T18:41:03Z",
+ "made": "2026-12-13T19:15:12Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": 294300,
- "seconds": 13.5,
- "usage": {
-  "input": 8,
-  "output": 1079,
-  "cache_read": 250387,
-  "cache_write": 42826
- },
- "dollars": 0.2858,
- "models": [
-  "claude-opus-5-5"
- ],
- "dollars_from": "the subagent transcript (agent-a530b1d1e1db7f985.jsonl): every model call's usage, at list prices",
+ "tokens": null,
+ "seconds": null,
  "inputs": {
-  "pages.json": "sha256:94c2874e625d8a17929d2c534fb7e3d5bd0d2514106c8a1975beef7759c368f2"
+  "pages.json": "sha256:ff913d3637edb4694ffef418e80077a7e20a4696cdcc9f2faf1d35c81e2498f1"
  },
  "shown": {
   "s0-L000": {
@@ -29,24 +18,58 @@
    "source": "sha256:5f9ede1b9716284089b4e3d7f1d75dfa967773500885438221ccefb80b36ba14"
   }
  },
- "grids": [],
- "gridless": [],
- "doubts": [
+ "grids": [
   {
-   "page": "s0-L000",
-   "what": "grid missed",
-   "why": "A numbered crossword grid is printed under the heading 'THIS WEEK'S AFRO'S CROSSWORD PUZZLE' (b9), top of the second column (inside block b17's area, about x 560-1260, y 540-1060 of the page). Its Horizontal and Vertical clue lists are below it in b17. The finder drew no grid there."
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b10"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists are below the grid in b10. The grid as printed looks wider than the 8x8 the finder reported (numbers run to 21); check the cell count. Readers are asked to send answers to the Puzzle Editor; no answer location is printed.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "22 of 329 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.786,
+     "share_valid": 0.647,
+     "says": "11 of the grid's 14 clue numbers start OCR lines in the areas named (79%, at least 40%); 11 of the 17 numbers read are start squares of the grid (65%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
   }
  ],
- "notes": "One crossword this issue ('This Week's Afro's Crossword Puzzle'), grid not found by the finder; clues in b17. Aunt Dilsey's Puzzle Corner (b2) prints last week's answers as a word list ('Answer to Last Week's ...'), not a grid.",
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword this issue. Aunt Dilsey's Puzzle Corner (b2) prints the answers to an earlier puzzle as a word list ('Answer to Last Week's ...'), not a grid.",
  "counts": {
-  "grids": 0,
+  "grids": 1,
   "gridless": 0,
-  "doubts": 1,
-  "links": 0,
-  "links_failed": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 2,
   "repeats": 0,
   "repeats_refused": 0,
-  "by_kind": {}
+  "by_kind": {
+   "crossword": 1
+  }
  }
 }

@@ -1,0 +1,101 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T19:48:21Z",
+ "inputs": {
+  "readings/1.xd": "sha256:ac3e4001eae0da8c0c8e0e63431ca16c26f496f980a575e1e5a0f11dfce3c346",
+  "readings/2.xd": "sha256:f865ef250800fa0f48fdf84f4f8ee1f4803d9ac9ec8d53b79706cfe6a634893f",
+  "compare.json": "sha256:fdc1389f7475e8d4f7f5f6add9c8ea957d632e416ab6e7077d22eee437feaeee",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:4a57f1c7b707cdaf37137679ab81702364ca2fd58547c8979347ad10e3b88546",
+  "trace.json": "sha256:5dde9c933666bab31d263a4d11d104f2f10540a6a014550b1c0cbb53caf04ed6"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "7x7"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "20 clues for 20 slots; no clue for A6, A8, A10, A12, A13, A15, A18, D5, D7, D9, D16, D17; no slot for A7, A14, A19, A22, A25, A28, A32, D6, D12, D24, D28, D30"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A11, A16, D10, D14; reading 2: answer not the slot's: A11, A16, D10, D14"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "20 clues for 20 slots; no clue for A6, A8, A10, A12, A13, A15, A18, D5, D7, D9, D16, D17; no slot for A7, A14, A19, A22, A25, A28, A32, D6, D12, D24, D28, D30"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A11, A16, D10, D14"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "20 clues for 20 slots; no clue for A6, A8, A10, A12, A13, A15, A18, D5, D7, D9, D16, D17; no slot for A7, A14, A19, A22, A25, A28, A32, D6, D12, D24, D28, D30"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A11, A16, D10, D14"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title and no Author"
+   }
+  ]
+ }
+}

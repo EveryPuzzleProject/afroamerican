@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:6f1384f7e91d4ec6dc58af43c778020422f3a252b489759bf40d5865e3dc3408",
+  "s2-leaf0000": "sha256:5f9ede1b9716284089b4e3d7f1d75dfa967773500885438221ccefb80b36ba14"
+ },
+ "tokens": 1245867,
+ "seconds": 145.6,
+ "made": "2026-12-13T19:48:02Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f5f0b22ce45b90023dc1f3cce9115c3f808de0bc6dd25893ced2d8d90d71a8e9",
+ "doubts": "sha256:c8a9e0a6243cf8c8fc1bb2ab57e7d007e244a78ab873fea804c43fe1877412b1",
+ "notes": "GRID: 11x11 (counted on leaf0000: 11 squares across, 11 down). The grid prints no clue numbers; numbers taken from the clue lists and the usual numbering.\n\nKey used: s2-leaf0000.jpg: \"Afro's Crossword Puzzle / Answer to Last Week's Puzzle\" (Aunt Dilsey's Puzzle Corner, top left, Jan 10 issue). Its words match this puzzle's clues one for one (Stop, Fire, Forethought, Education, ... Life; So, Trod, Oe, Fo, ... Clef) and fit this grid; the Jan 10 page's own puzzle (A. B. Koger) has different clues.\n\nKey oddities:\n- 1, 2, 3, 4 -- Stop and 5, 6, 7, 8 -- Fire (across words given with the downs' numbers).\n- 15-Across AH is listed as a second \"14\".\n- 4-Down has no answer in the key; P and T come from STOP and FORETHOUGHT.\n- 7-Down printed \"R.GDO\"; slot is 4 squares, written RGDO.\n- 12-Down printed \"Icila\" (5 letters): its last letter A conflicts with 20-Across REENFORCE (R). Kept R at r8c8; r7c8 (no across) written L as the key prints, though the clue (\"comparative of icy\") suggests ICIER. Answer line reads ICILR.\n\nWords with no printed clue: six 2-letter downs in rows 10-11 (cols 2,4,5,7,8,10: AS, EV, FE, LI, NF, SE); they get no printed number, so 24 and 25 Across follow 23 directly (shape doubt).\n\nClue print: A1 \"pets\" (key STOP) and A25 \"Anmated\" as printed; A10 \"a full\" damaged; D3's number not legible (\"--\"); D22 \"in\" nearly gone. No author or byline printed with the puzzle. No circled or shaded squares.\n\nSELF-CHECK: work/check.py (numbering skipping the unclued row-10 downs): all answer lengths match slots, clue labels match numbering, 14 across / 14 down clues = 14 / 14 slots.\n",
+ "usage": {
+  "input": 28,
+  "output": 14207,
+  "cache_read": 1160492,
+  "cache_write": 71140
+ },
+ "dollars": 0.8721,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad8160b138e2b1370.jsonl): every model call's usage, at list prices"
+}

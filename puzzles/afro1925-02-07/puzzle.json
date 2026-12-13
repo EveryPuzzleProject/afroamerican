@@ -1,0 +1,653 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "afro1925-02-07",
+ "publication": "afro",
+ "issue": "1925-02-07",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "This Week's Afro's Crossword Puzzle",
+ "pages": [
+  {
+   "source": "scan:afro-american-1925-02-07",
+   "scan": "afro-american-1925-02-07",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    543,
+    496,
+    1688,
+    1594
+   ],
+   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:afro-american-1925-02-07",
+   "scan": "afro-american-1925-02-07",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    507,
+    1609,
+    1555,
+    3993
+   ],
+   "area_from": "OCR text blocks b6, b10 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b6",
+    "b10"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:afro-american-1925-02-21",
+   "scan": "afro-american-1925-02-21",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "form": "word list",
+   "area_from": "no area: a list of words, not a grid, named by the era rule",
+   "how": "the era rule (rules/harvest.json keys: answers printed as a list of words 2 issue(s) later, not a solved grid); no pattern can fit a list, so the readers check it is this puzzle's"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:b166ed135d13afaebe29aac6a30679f3caeb91e7d8573b25a9c9472620becd71",
+  "map_json": "sha256:5cd280a71044f751990f96d79f56c7bb3ecbf3c2ba52c44be9436b4b4aaf9683",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-02-07/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page",
+   "clues-text: 57 of 303 OCR lines start with a clue number"
+  ],
+  "link_confirmed": {
+   "by": "Claude for the owner",
+   "at": "2026-12-13T19:17:27Z"
+  },
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1925-02-07/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:15:12Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 57 of 303 OCR lines start with a clue number); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:15:25Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-02-14 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:18:38Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1925-02-07/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page; clues-text: 57 of 303 OCR lines start with a clue number); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:18:49Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-02-14 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:20:29Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-02-21 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:48:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T19:48:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T19:48:58Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "303 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T19:49:07Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 61, loose 14, page only 2; squares grid loose, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:49:07Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:49:07Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 12 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:49:37Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D40: the readings differ (not adjudicated)",
+   "cell:r8c7: reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
+   "cell:r8c9: reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
+   "cell:r3c12: reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)",
+   "cell:r13c14: reading 1 guessed “?” (key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed)",
+   "cell:r8c7: reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
+   "cell:r8c9: reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
+   "cell:r3c12: reading 2 guessed “?” (key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter)",
+   "cell:r13c14: reading 2 guessed “?” (key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key)",
+   "check squares-known: 4 square(s) not read ('?')",
+   "check labels-match: 77 clues for 78 slots; no clue for A16",
+   "no box on the page for 2 clue(s): A70, D23"
+  ],
+  "solved_not_read": [
+   "clue:A29",
+   "clue:A34",
+   "clue:A39",
+   "clue:A51",
+   "clue:A58",
+   "clue:A63",
+   "clue:D46",
+   "clue:D5"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D40"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r8c7",
+    "reading": 1,
+    "where": "cell r8c7",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "no key letter: 39 Across not in the printed key list; no down word crosses this square"
+   },
+   {
+    "value": "cell:r8c9",
+    "reading": 1,
+    "where": "cell r8c9",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "no key letter: 39 Across not in the printed key list; no down word crosses this square"
+   },
+   {
+    "value": "cell:r3c12",
+    "reading": 1,
+    "where": "cell r3c12",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed"
+   },
+   {
+    "value": "cell:r13c14",
+    "reading": 1,
+    "where": "cell r13c14",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed"
+   },
+   {
+    "value": "cell:r14c1",
+    "reading": 1,
+    "where": "cell r14c1",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "S",
+    "why": "key prints 40 Down 'Scalpe'; clue asks plural: misprint?"
+   },
+   {
+    "value": "clue:D40",
+    "reading": 1,
+    "where": "D40",
+    "wrote": "Part of the head on which hair grows. (Plaural).",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Part of the head on which hair grows. b .ip ETAOIN grows. (Plaural).",
+    "why": "a stray typesetting line 'grows. b .ip ETAOIN' printed inside the clue; left out"
+   },
+   {
+    "value": "clue:A63",
+    "reading": 1,
+    "where": "A63",
+    "wrote": "Old fashioned pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "stray dotted/dashed rules printed after the clue; left out"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 1,
+    "where": "A34",
+    "wrote": "SPRIT",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "SPIRIT",
+    "why": "key prints 'Spirit' (6 letters) for a 5-square slot; letters taken from the down words: misprint?"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 1,
+    "where": "D5",
+    "wrote": "ENACT",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "EENACT",
+    "why": "key prints 'Eenact' (6 letters) for a 5-square slot; letters taken from the across words: misprint?"
+   },
+   {
+    "value": "clue:A29",
+    "reading": 1,
+    "where": "A29",
+    "wrote": "NO",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "N",
+    "why": "key prints only 'N'; O taken from 15 Down COYOTE"
+   },
+   {
+    "value": "clue:A51",
+    "reading": 1,
+    "where": "A51",
+    "wrote": "AX",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second letter of the key word blotted; X taken from 41 Down TAXES"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Title",
+    "why": "the heading over the grid; may be a title rather than a feature name"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no Feature; heading is the page's caption)",
+    "why": "unsure whether the heading counts as a feature name"
+   },
+   {
+    "value": "cell:r8c7",
+    "reading": 2,
+    "where": "cell r8c7",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "A39 not in the printed key; square has no down word, so no key letter"
+   },
+   {
+    "value": "cell:r8c9",
+    "reading": 2,
+    "where": "cell r8c9",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "A39 not in the printed key; square has no down word, so no key letter"
+   },
+   {
+    "value": "cell:r3c12",
+    "reading": 2,
+    "where": "cell r3c12",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter"
+   },
+   {
+    "value": "cell:r13c14",
+    "reading": 2,
+    "where": "cell r13c14",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key"
+   },
+   {
+    "value": "clue:A39",
+    "reading": 2,
+    "where": "A39",
+    "wrote": "HEN?E?SON",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "no key entry; letters taken from crossing down answers only"
+   },
+   {
+    "value": "clue:A63",
+    "reading": 2,
+    "where": "A63",
+    "wrote": "?E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "no key entry; E from D46 'Regret'"
+   },
+   {
+    "value": "clue:A58",
+    "reading": 2,
+    "where": "A58",
+    "wrote": "PS",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "no key entry; letters from D40 'Scalpe' and D41 'Taxes'"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 2,
+    "where": "A34",
+    "wrote": "SPRIT",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "SPIRIT",
+    "why": "key prints 'Spirit' (6 letters) for 5 squares; letters from D34 Spool, D28 Spinner, D35 Re, D20 Tonic, D15 Coyote"
+   },
+   {
+    "value": "clue:A29",
+    "reading": 2,
+    "where": "A29",
+    "wrote": "NO",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "N",
+    "why": "key prints only 'N'; O from D15 'Coyote'"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "ENACT",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "EENACT",
+    "why": "misprint? key prints 'Eenact' (6 letters) for 5 squares; letters from crossing across answers"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 2,
+    "where": "D46",
+    "wrote": "REGRET",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key labels it '45, Regret' (second 45); misprint? placed by length and position"
+   },
+   {
+    "value": "clue:D40",
+    "reading": 2,
+    "where": "D40",
+    "wrote": "SCALPE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "SCALPS",
+    "why": "misprint? key prints 'Scalpe'; clue says plural; r14c1 E from key only"
+   },
+   {
+    "value": "clue:D40",
+    "reading": 2,
+    "where": "D40",
+    "wrote": "Part of the head on which hair grows. b .ip ETAOIN grows. (Plaural).",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "stray type 'b .ip ETAOIN grows.' printed inside the clue; transcribed as printed"
+   },
+   {
+    "value": "clue:A63",
+    "reading": 2,
+    "where": "A63",
+    "wrote": "Old fashioned pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Old fashioned pronoun. ...... --- ....",
+    "why": "clue followed by a row of dots and dashes (leader/filler), left out"
+   },
+   {
+    "value": "clue:A70",
+    "reading": 2,
+    "where": "A70",
+    "wrote": "Narrow passage of water connecting two seas.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Nafrow",
+    "why": "smudged r"
+   },
+   {
+    "value": "clue:A51",
+    "reading": 2,
+    "where": "A51",
+    "wrote": "AX",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter after A blurred ('A:;'); X from D41 'Taxes'"
+   },
+   {
+    "value": "clue:D28",
+    "reading": 2,
+    "where": "D28",
+    "wrote": "One who draks out and twists into threads.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit of the number smudged; 'draks' as printed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D40",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c7",
+    "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)"
+   },
+   {
+    "value": "cell:r8c9",
+    "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)"
+   },
+   {
+    "value": "cell:r3c12",
+    "why": "reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)"
+   },
+   {
+    "value": "cell:r13c14",
+    "why": "reading 1 guessed “?” (key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed)"
+   },
+   {
+    "value": "cell:r8c7",
+    "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)"
+   },
+   {
+    "value": "cell:r8c9",
+    "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)"
+   },
+   {
+    "value": "cell:r3c12",
+    "why": "reading 2 guessed “?” (key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter)"
+   },
+   {
+    "value": "cell:r13c14",
+    "why": "reading 2 guessed “?” (key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key)"
+   },
+   {
+    "value": "clue:A70",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r2c1": 12,
+   "r2c3": 13,
+   "r2c9": 14,
+   "r2c15": 15,
+   "r3c1": 16,
+   "r3c2": 17,
+   "r3c6": 18,
+   "r3c9": 19,
+   "r3c14": 20,
+   "r4c1": 21,
+   "r4c5": 22,
+   "r4c8": 23,
+   "r4c13": 24,
+   "r5c1": 25,
+   "r5c4": 26,
+   "r5c6": 27,
+   "r5c12": 28,
+   "r5c14": 29,
+   "r6c1": 30,
+   "r6c3": 31,
+   "r6c5": 32,
+   "r6c7": 33,
+   "r6c11": 34,
+   "r6c13": 35,
+   "r7c1": 36,
+   "r7c6": 37,
+   "r7c10": 38,
+   "r8c4": 39,
+   "r9c1": 40,
+   "r9c2": 41,
+   "r9c3": 42,
+   "r9c10": 43,
+   "r9c13": 44,
+   "r9c14": 45,
+   "r9c15": 46,
+   "r10c1": 47,
+   "r10c7": 48,
+   "r10c9": 49,
+   "r10c11": 50,
+   "r11c1": 51,
+   "r11c6": 52,
+   "r11c10": 53,
+   "r11c14": 54,
+   "r12c1": 55,
+   "r12c5": 56,
+   "r12c13": 57,
+   "r13c1": 58,
+   "r13c4": 59,
+   "r13c6": 60,
+   "r13c9": 61,
+   "r13c12": 62,
+   "r13c14": 63,
+   "r14c3": 64,
+   "r14c5": 65,
+   "r14c9": 66,
+   "r14c11": 67,
+   "r14c13": 68,
+   "r15c2": 69,
+   "r15c9": 70
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+    "source": "afroamerican puzzles.tsv heading column (the same for all sixteen)"
+   },
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either",
+    "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
+   }
+  ],
+  "transcription": "sha256:4f2731edc44601111740525d5c7bbab8a850e8e5a447d2f587085c2c66b1b38c",
+  "inputs": {
+   "readings/1.xd": "sha256:566e74e7c84bffcc0b7e3e24773e52439ebb7ef3fca8bb0ffb2311dcd3c3c588",
+   "readings/1.doubts.tsv": "sha256:409a1d8af42e89f3e3d57b8d276bf1520f75ad8f96efe05c17c6ec72fda61794",
+   "readings/2.xd": "sha256:5c133ed502ad6dad9b48fe42123bf3afb162f49ae8a9ac8715ceedd667f310f1",
+   "readings/2.doubts.tsv": "sha256:1f2fc96ada8098c2482b21f35d52cb5c14650fdfd4d46334fd4e150cd55ed0de",
+   "compare.json": "sha256:649365397e2ea2c2c1cdc64abf36ff00613fc54a5779bc8489ba7025825213ae",
+   "trace.json": "sha256:f34abb9a0b2d9d919c185af40bdc02685377a11c8c5e0cbdddcf3c031326bea3",
+   "checks.json": "sha256:d22f2d6afc10f3fd8e74a0d06319f7c8775db51a2d494809e74263d53bdd386b",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
+  }
+ }
+}

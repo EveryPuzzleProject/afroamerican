@@ -39,5 +39,22 @@
    "stage": "ocr",
    "version": "ocr/4"
   }
+ },
+ "scan:afro-american-1924-12-13/0000#fit-4a617d723c7d1e20": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:244adc93d60ee80f1010fc19b2ca9153f26ee9e144096a32c97b3dc01a786e99",
+    "image": "sha256:36be87e9e844a16d40228b3c0700c9a2519d937d9eb408ab0974260779852b05"
+   },
+   "made": "2026-12-13T19:15:19+00:00",
+   "output": "sha256:6149c6d2f28b8edabe3be1a5dfe92c324d000cefbecf8a5cae5f7219cc7cb9c6",
+   "settings": {
+    "max_pitch": 80.0,
+    "min_pitch": 15.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
  }
 }

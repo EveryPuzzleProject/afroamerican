@@ -57,6 +57,23 @@
    "version": "keyfit/2"
   }
  },
+ "scan:afro-american-1925-02-28/0000#fit-b365e83654c5371e": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:944d2347c189a0b77b3f3ad3b789d7cbe6eb087060327518b3ddf7a5f227115c",
+    "image": "sha256:6ec155ae8215df9a989a334e3093d53d4e26a4a52c3f01d02de09d47d5f2f6ea"
+   },
+   "made": "2026-12-13T19:15:24+00:00",
+   "output": "sha256:5465bd8ea4d1111490f698fd5c0d82bdb638484af0d9ba68f90d82d4965b3a60",
+   "settings": {
+    "max_pitch": 80.0,
+    "min_pitch": 15.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
  "scan:afro-american-1925-02-28/0000#fit-ef207a7c751b08d3": {
   "keyfit": {
    "code": "xword-ocr==1.0.1",

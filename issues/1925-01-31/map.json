@@ -2,25 +2,14 @@
  "format": "issue-map/1",
  "issue": "1925-01-31",
  "publication": "afro",
- "made": "2026-12-13T18:41:05Z",
+ "made": "2026-12-13T19:15:12Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": 291394,
- "seconds": 12.7,
- "usage": {
-  "input": 8,
-  "output": 920,
-  "cache_read": 248734,
-  "cache_write": 41732
- },
- "dollars": 0.2768,
- "models": [
-  "claude-opus-5-5"
- ],
- "dollars_from": "the subagent transcript (agent-afc404a7352a42960.jsonl): every model call's usage, at list prices",
+ "tokens": null,
+ "seconds": null,
  "inputs": {
-  "pages.json": "sha256:ce181d3dc41c92a40984e29a1de9700595a0949827b8a2361204fb421c1a8364"
+  "pages.json": "sha256:435a13edcdfc70d4a9da5b03a8f215ab29c91264b0082c5aa50aa89864a90f58"
  },
  "shown": {
   "s0-L000": {
@@ -29,24 +18,58 @@
    "source": "sha256:e0e6f4450e9c927554955d172dfb58c11878a5a44d0fb21a373d212cebe7f66f"
   }
  },
- "grids": [],
- "gridless": [],
- "doubts": [
+ "grids": [
   {
-   "page": "s0-L000",
-   "what": "grid missed",
-   "why": "'This Week's Afro's Crossword Puzzle' (heading b6) prints a numbered crossword grid at the top of the second column, about x 200-500, y 205-450 on the drawn page (scan px roughly 580-1270, 600-1250), with its Horizontal/Vertical clue lists below it inside block b5; the grid finder drew no grid. Aunt Dilsey's Puzzle Corner (b1) prints the answers to an earlier puzzle as a word list, not a grid."
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b5"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal and Vertical clue lists print below the grid inside b5, a large block that also holds 'What Baby Said', 'Marriage and Happiness' and other columns. Per the publication's pattern, answers appear in Aunt Dilsey's Puzzle Corner two weeks later, but no pointer is printed here.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "14 of 620 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.48,
+     "share_valid": 1.0,
+     "says": "12 of the grid's 25 clue numbers start OCR lines in the areas named (48%, at least 40%); 12 of the 12 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
   }
  ],
- "notes": "One crossword on the Magazine Page, its grid missed by the finder; no grids listed, so nothing mapped. The crossword's clues are in b5 (which also holds 'What Baby Said' and other columns).",
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword on the Magazine Page. Aunt Dilsey's Puzzle Corner (b1) prints the answers to an earlier puzzle as a word list, not a grid.",
  "counts": {
-  "grids": 0,
+  "grids": 1,
   "gridless": 0,
-  "doubts": 1,
-  "links": 0,
-  "links_failed": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
   "repeats": 0,
   "repeats_refused": 0,
-  "by_kind": {}
+  "by_kind": {
+   "crossword": 1
+  }
  }
 }
