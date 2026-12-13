@@ -22,7 +22,7 @@
     1273,
     1185
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 9x9",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 9x9",
    "grid": "s0-L000-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -180,6 +180,12 @@
    "tool": "blitz 0.1.0",
    "says": "shipped: afro1925-01-24 (its date's next free letter (pinned in fixes/xdids.tsv)), batch afro-1924-25; edition made, manifest held (not-published: the edition of the batch afro-1924-25 has not been published)",
    "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T21:45:14Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 9x9)"
   }
  ],
  "decision": {
@@ -423,5 +429,8 @@
    "edition": "9327091f78c4763e"
   },
   "grade": "clean"
+ },
+ "pages_provenance_only_since": {
+  "sha256:f0830b88c825a076e9438e7e2db139c04e15f8f5dcd3eb4ffd0f1ce4ae132376": "sha256:131eea64e90310a33d96b11b57bebc08fef09f9c8274d1a24ed35a8e9394494b"
  }
 }

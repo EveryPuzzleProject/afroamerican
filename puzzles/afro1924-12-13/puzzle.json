@@ -22,7 +22,7 @@
     1189,
     1231
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7",
    "grid": "s0-L000-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -148,6 +148,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: every letter square carries a number (1-36), so the usual numbering does not give the printed numbers; clue order printed out of sequence (14 before 11, 19 before 16); reading 2: every white square carries a printed number (1-36), so the usual numbering does not give the printed numbers; one-letter squares have no clue",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:45:13Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7)"
   }
  ],
  "decision": {
@@ -349,5 +355,8 @@
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:4a57f1c7b707cdaf37137679ab81702364ca2fd58547c8979347ad10e3b88546": "sha256:31e730cafc5eb646684cc6348d7237f43226c426889b1e45e8c5adb1c5b50691"
  }
 }

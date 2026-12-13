@@ -22,7 +22,7 @@
     1248,
     1226
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x9",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x9",
    "grid": "s0-L000-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -148,6 +148,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: printed numbers are not in the usual order (10,11,12,14 on row 5, 9 and 13 on row 6) and squares for A5 and D6 (r3c4, r3c5) carry no printed number; usual numbering does not give the printed numbers; reading 2: printed grid numbers are out of order and 5 and 6 are not printed in the grid; usual numbering does not give the printed numbers",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:45:14Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x9)"
   }
  ],
  "decision": {
@@ -358,5 +364,8 @@
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:832c40c345879a86ec9efd209ff839772a31f49492881dbc5657346f8dbdec84": "sha256:1d60147f8fede8ce150351fcbe43643368468e7d502a030c36b04d96b44c81a2"
  }
 }

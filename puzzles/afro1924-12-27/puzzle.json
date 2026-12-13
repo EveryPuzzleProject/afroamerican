@@ -22,7 +22,7 @@
     1566,
     1259
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 11x11",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 11x11",
    "grid": "s0-L000-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -148,6 +148,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: grid prints no numbers; six 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no clue and get no printed number, so standard numbering gives 30/31 where the list prints 24/25; reading 2: grid prints no numbers; 2-letter down runs in rows 10-11 (cols 2,4,5,7,8,10) have no number or clue, so standard numbering (30,31) does not give printed A24, A25",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:45:14Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 11x11)"
   }
  ],
  "decision": {
@@ -536,5 +542,8 @@
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:2455c2a329cacee75bb7b47ef66040f20defc7709bf75a31d49b258cb06658db": "sha256:77aecd9ef3b3c7e780b9b16ead2c208563a04f60b670ff75801a869f4f38c5a6"
  }
 }

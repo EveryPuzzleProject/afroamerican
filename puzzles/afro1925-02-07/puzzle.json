@@ -22,7 +22,7 @@
     1688,
     1594
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15",
    "grid": "s0-L000-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -161,15 +161,34 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-13T21:45:14Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 15x15)"
+  },
+  {
+   "at": "2026-12-13T21:45:25Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:45:26Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 12 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
   "waits": [
-   "clue:D40: the readings differ (not adjudicated)",
+   "clue:D40: the readings differ (the text's box is loose)",
    "cell:r8c7: reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
    "cell:r8c9: reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
    "cell:r3c12: reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)",
@@ -508,47 +527,58 @@
   "waits_on": [
    {
     "value": "clue:D40",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "cell:r8c7",
-    "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)"
+    "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
+    "kind": "guess"
    },
    {
     "value": "cell:r8c9",
-    "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)"
+    "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
+    "kind": "guess"
    },
    {
     "value": "cell:r3c12",
-    "why": "reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)"
+    "why": "reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)",
+    "kind": "guess"
    },
    {
     "value": "cell:r13c14",
-    "why": "reading 1 guessed “?” (key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed)"
+    "why": "reading 1 guessed “?” (key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed)",
+    "kind": "guess"
    },
    {
     "value": "cell:r8c7",
-    "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)"
+    "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
+    "kind": "guess"
    },
    {
     "value": "cell:r8c9",
-    "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)"
+    "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
+    "kind": "guess"
    },
    {
     "value": "cell:r3c12",
-    "why": "reading 2 guessed “?” (key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter)"
+    "why": "reading 2 guessed “?” (key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter)",
+    "kind": "guess"
    },
    {
     "value": "cell:r13c14",
-    "why": "reading 2 guessed “?” (key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key)"
+    "why": "reading 2 guessed “?” (key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key)",
+    "kind": "guess"
    },
    {
     "value": "clue:A70",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D23",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -643,11 +673,14 @@
    "readings/1.doubts.tsv": "sha256:409a1d8af42e89f3e3d57b8d276bf1520f75ad8f96efe05c17c6ec72fda61794",
    "readings/2.xd": "sha256:5c133ed502ad6dad9b48fe42123bf3afb162f49ae8a9ac8715ceedd667f310f1",
    "readings/2.doubts.tsv": "sha256:1f2fc96ada8098c2482b21f35d52cb5c14650fdfd4d46334fd4e150cd55ed0de",
-   "compare.json": "sha256:649365397e2ea2c2c1cdc64abf36ff00613fc54a5779bc8489ba7025825213ae",
+   "compare.json": "sha256:e817cc1f17cbd8301948b03b080be5214a5c8368ec483667fd62a66285604d77",
    "trace.json": "sha256:f34abb9a0b2d9d919c185af40bdc02685377a11c8c5e0cbdddcf3c031326bea3",
-   "checks.json": "sha256:d22f2d6afc10f3fd8e74a0d06319f7c8775db51a2d494809e74263d53bdd386b",
+   "checks.json": "sha256:3c2b445566c12044d487b8bb503f78fef5a614d3f6fb089eaa9107accee1949b",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:fbcfb8885f85cc5823ebd786533a3617f2ade8f552f91ff3160a46ed98c8c5e0": "sha256:b10b6e3658193ccbaf8b071b95b895f50d60dce6fcd2e9604899d5e85ffa6522"
  }
 }

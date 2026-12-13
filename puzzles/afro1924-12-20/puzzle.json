@@ -22,7 +22,7 @@
     1278,
     1138
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7",
    "grid": "s0-L000-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -207,6 +207,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: grid prints a number in every letter square (1-35), not only word starts; clue numbers follow those printed numbers; reading 2: every white square carries a number, so standard numbering does not give the printed clue numbers; several 1-letter words have no clue",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:45:13Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7)"
   }
  ],
  "decision": {
@@ -446,5 +452,8 @@
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:cbe3bbb7a543d061554e2f2e13d9a73ae57d4243b43a7502299196adca2cc874": "sha256:94ac3e30d3edd0ca3980313e170d1b468248b7cba041fdd4e0de722a9d83b4e8"
  }
 }
