@@ -1,0 +1,93 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-21",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:06Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 528249,
+ "seconds": 24.1,
+ "usage": {
+  "input": 14,
+  "output": 1591,
+  "cache_read": 482744,
+  "cache_write": 43900
+ },
+ "dollars": 0.3479,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4ff99988a3f08a67.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:2ec6fd2b928031b27afcef85377d94c3aadecae91a618a663c29ad27438688b9"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.38471,
+   "source": "sha256:ad16a564940674edf9bce3baed7bd209eec95dd2e93d683d21b2a1460eccc71e"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "This Week's Afro's Crossword Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b9",
+      "b10"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "The solution will appear in next issue.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "b10 holds the Horizontal list; b9 spans the whole clue area under the grid, including the Vertical list. Heading printed in capitals.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "41 of 82 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.705,
+     "share_valid": 0.912,
+     "says": "31 of the grid's 44 clue numbers start OCR lines in the areas named (70%, at least 40%); 31 of the 34 numbers read are start squares of the grid (91%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "the quote is in the OCR of s0-L000"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Aunt Dilsey's Puzzle Corner (b1) prints last week's crossword answers as a word list, not a grid.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

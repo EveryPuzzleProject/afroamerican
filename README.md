@@ -46,12 +46,16 @@ printed, where its answers were seen, and notes.
 
 `wanted.tsv` lists the pages that would settle these.
 
-## Status (2026-11-19)
+## Status (2026-12-13)
 
-All sixteen puzzle pages are saved. Nothing has been read yet: the next step is the OCR
-harvest ([xword-ocr](https://github.com/EveryPuzzleProject/xword-ocr)), then review on the
-[review site](https://blitz.xwordapp.com/review/). Clues and answers are not typed in here;
-puzzle content comes from that pipeline, so nothing typed by hand gets in silently.
+All sixteen puzzle pages are saved, and on 2026-12-13 they went through the project's pipeline for the first
+time (batch afro-1924-25; [the run's report](batches/afro-1924-25.md)): 1 shipped (1925-03-14), 1 waiting for a
+person's call, 4 held, and the 10 home-made puzzles not yet counted, because the grid finder does not find their
+hand-ruled grids. Nothing is on the [review site](https://blitz.xwordapp.com/review/) yet. Clues and answers are
+not typed in here; puzzle content comes from that pipeline, so nothing typed by hand gets in silently.
+
+How the pipeline reads this paper is in `rules/` (harvest.json, run.json); each puzzle's record is in
+`puzzles/<id>/`, each issue's in `issues/<date>/`.
 
 ## Images
 

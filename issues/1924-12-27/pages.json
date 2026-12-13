@@ -1,0 +1,544 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1924-12-27",
+ "publication": "afro",
+ "made": "2026-12-13T18:38:33Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "scans": [
+  {
+   "n": 0,
+   "scan": "afro-american-1924-12-27",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:21d73089bb51862f9df4a530c281cc517aa5ef013a62fcbab6d04ffd62ab7c4b",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "afro-american-1924-12-27",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3390,
+    4149
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:6f1384f7e91d4ec6dc58af43c778020422f3a252b489759bf40d5865e3dc3408"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:825e4659bda512e143ab789bf7d96cd42e7172b2714d41afbf405a8281b5e2d4"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c"
+    }
+   },
+   "grids": [],
+   "lines": 1688,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      120,
+      2590,
+      135,
+      2607
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "to",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      178,
+      117,
+      1565,
+      487
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Page Ten",
+     "n": 4
+    },
+    {
+     "id": "b3",
+     "box": [
+      151,
+      454,
+      542,
+      532
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AFRO'S CROSS-WORD PUZZLE",
+     "n": 3
+    },
+    {
+     "id": "b4",
+     "box": [
+      154,
+      577,
+      567,
+      3947
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      82
+     ],
+     "first": "1color; 2, of; 3 la, 4 or, 6 yacht, 7 for,",
+     "n": 198
+    },
+    {
+     "id": "b5",
+     "box": [
+      563,
+      1270,
+      1398,
+      3984
+     ],
+     "clue_lines": 25,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "first": "answers to the Puzzle Editor,ThsAfro-Aierican.",
+     "n": 273
+    },
+    {
+     "id": "b6",
+     "box": [
+      460,
+      2152,
+      560,
+      2175
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "and in-",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      756,
+      113,
+      1072,
+      158
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Call VErnon 6016",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      1032,
+      3611,
+      1144,
+      3659
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4.517",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      968,
+      3743,
+      1178,
+      3883
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "N.",
+     "n": 8
+    },
+    {
+     "id": "b10",
+     "box": [
+      974,
+      3965,
+      1039,
+      3984
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "dress.",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      1282,
+      99,
+      3326,
+      4003
+     ],
+     "clue_lines": 1,
+     "heading": "DOWN ",
+     "numbers": [
+      415
+     ],
+     "first": "can—South's Biggest and Best Weekly",
+     "n": 979
+    },
+    {
+     "id": "b12",
+     "box": [
+      1239,
+      1270,
+      1560,
+      1298
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Prize given forcc.rect answer.",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      1256,
+      3664,
+      1367,
+      3707
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4936",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      1167,
+      3833,
+      1500,
+      3901
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "APRON AND CAP.",
+     "n": 2
+    },
+    {
+     "id": "b15",
+     "box": [
+      1475,
+      239,
+      1662,
+      367
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "福",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      1355,
+      1332,
+      1752,
+      2926
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ed Recipes",
+     "n": 107
+    },
+    {
+     "id": "b17",
+     "box": [
+      1529,
+      3244,
+      1549,
+      3266
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "(0",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      1559,
+      3629,
+      1580,
+      3662
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "8",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      1390,
+      3716,
+      1481,
+      3737
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "stamps",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      1473,
+      3716,
+      1523,
+      3737
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "only",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1559,
+      3716,
+      1771,
+      3980
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "rders should be ad-",
+     "n": 14
+    },
+    {
+     "id": "b22",
+     "box": [
+      1369,
+      3829,
+      1643,
+      3860
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "-Cut in One Size--Medium.",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      1662,
+      640,
+      1678,
+      656
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "0",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      1759,
+      3101,
+      2160,
+      3997
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Helpful Hints",
+     "n": 74
+    },
+    {
+     "id": "b25",
+     "box": [
+      2231,
+      201,
+      3268,
+      390
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "YEAR'S MOST THRILLING RACE",
+     "n": 7
+    },
+    {
+     "id": "b26",
+     "box": [
+      1955,
+      1388,
+      2026,
+      1410
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Street.",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      2420,
+      93,
+      2739,
+      141
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Call VErnon 6017",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      2948,
+      89,
+      3319,
+      148
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Saturday, December 27",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      3373,
+      2714,
+      3389,
+      2737
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "tr",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      3278,
+      3937,
+      3307,
+      3967
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "tf",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "continued",
+     "quote": "Continued",
+     "line": "(Continued",
+     "box": [
+      3026,
+      3275,
+      3153,
+      3302
+     ],
+     "folios": [],
+     "leaves": []
+    },
+    {
+     "kind": "answer-heading",
+     "quote": "answers to the Puzzle",
+     "line": "answers to the Puzzle Editor,ThsAfro-Aierican.",
+     "box": [
+      706,
+      1270,
+      1230,
+      1302
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 0,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 2,
+  "duplicates": 0
+ }
+}

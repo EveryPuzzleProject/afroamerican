@@ -1,0 +1,832 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-03-21",
+ "publication": "afro",
+ "made": "2026-12-13T18:38:34Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "scans": [
+  {
+   "n": 0,
+   "scan": "afro-american-1925-03-21",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:a396419c36ae51a6989b87259b1d02550028fbd588fae9be9f9360ed8a6a270f",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "afro-american-1925-03-21",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3313,
+    4176
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:93ea54d1bafa677df7f9cc85d83301b0b5df753d971b3394f714b38b50cda0e5"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:b89a5f045cea350ac21b2ede1e28c4c1e7829e9fb5763180f6ec4c2ff79ef7eb"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:cd403448a03dc998c0ee3b703a1db77700b1a9347d15e71591b03ddfa75b4097"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      560,
+      493,
+      1274,
+      1180
+     ],
+     "quad": [
+      [
+       565.8,
+       498.9
+      ],
+      [
+       1274.0,
+       492.9
+      ],
+      [
+       1268.7,
+       1180.2
+      ],
+      [
+       559.8,
+       1179.9
+      ]
+     ],
+     "rows": 19,
+     "cols": 19,
+     "filled": false,
+     "cells": [
+      "......#.....#......",
+      ".#.#....#.#....#.#.",
+      "......#.....#......",
+      ".#.#....#.#....#.#.",
+      ".....#.......#.....",
+      "....#....#....#....",
+      "#.#....#.#.#....#.#",
+      "......#.....#......",
+      ".#.#....#.#....#.#.",
+      ".....##.....##.....",
+      ".#.#....#.#....#.#.",
+      "......#.....#......",
+      "#.#....#.#.#....#.#",
+      "....#....#....#....",
+      ".....#.......#.....",
+      ".#.#....#.#....#.#.",
+      "......#.....#......",
+      ".#.#....#.#....#.#.",
+      "......#.....#......"
+     ],
+     "pitch": 35.0,
+     "from": "layout"
+    }
+   ],
+   "lines": 1842,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      88,
+      90,
+      1506,
+      825
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Call ViErnon 6016",
+     "n": 22
+    },
+    {
+     "id": "b2",
+     "box": [
+      70,
+      852,
+      486,
+      4021
+     ],
+     "clue_lines": 15,
+     "heading": "DOWN",
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      16,
+      420
+     ],
+     "first": "Address",
+     "n": 295
+    },
+    {
+     "id": "b3",
+     "box": [
+      429,
+      2814,
+      472,
+      2837
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Md.",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      655,
+      1210,
+      774,
+      1238
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Horizontal.",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      508,
+      1231,
+      898,
+      2174
+     ],
+     "clue_lines": 39,
+     "heading": null,
+     "numbers": [
+      1,
+      5,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      21,
+      24,
+      40,
+      41,
+      44,
+      47,
+      48,
+      50,
+      51,
+      54,
+      56,
+      59,
+      62,
+      68,
+      70,
+      72,
+      74,
+      77,
+      79,
+      80,
+      81,
+      82,
+      84,
+      85,
+      88,
+      90,
+      91,
+      92
+     ],
+     "first": "1-Aneient goblet",
+     "n": 52
+    },
+    {
+     "id": "b6",
+     "box": [
+      480,
+      2165,
+      1277,
+      2970
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Week's Best Motto",
+     "n": 107
+    },
+    {
+     "id": "b7",
+     "box": [
+      508,
+      2200,
+      676,
+      2263
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ORD",
+     "n": 4
+    },
+    {
+     "id": "b8",
+     "box": [
+      512,
+      2217,
+      843,
+      2404
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "POLDGTES",
+     "n": 20
+    },
+    {
+     "id": "b9",
+     "box": [
+      603,
+      3677,
+      698,
+      3723
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4716",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      474,
+      3721,
+      1273,
+      4027
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4997",
+     "n": 23
+    },
+    {
+     "id": "b11",
+     "box": [
+      822,
+      1183,
+      1187,
+      2109
+     ],
+     "clue_lines": 41,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      3,
+      7,
+      10,
+      11,
+      18,
+      20,
+      22,
+      23,
+      25,
+      28,
+      31,
+      33,
+      38,
+      40,
+      41,
+      42,
+      43,
+      45,
+      46,
+      55,
+      57,
+      58,
+      60,
+      64,
+      66,
+      67,
+      68,
+      69,
+      71,
+      73,
+      75,
+      76,
+      78,
+      80,
+      81,
+      83,
+      85,
+      89
+     ],
+     "first": "(Copyright, 1925.)",
+     "n": 51
+    },
+    {
+     "id": "b12",
+     "box": [
+      1213,
+      86,
+      1788,
+      136
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      1
+     ],
+     "first": "1 he Atro-American—Sopth's Bigg",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      1276,
+      90,
+      2138,
+      4005
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      4,
+      114,
+      227
+     ],
+     "first": "n—Sopth's Biggest and Best Weekly",
+     "n": 467
+    },
+    {
+     "id": "b14",
+     "box": [
+      1289,
+      446,
+      1689,
+      1188
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      2
+     ],
+     "first": "Home-Tested Recipes",
+     "n": 44
+    },
+    {
+     "id": "b15",
+     "box": [
+      1076,
+      1208,
+      1172,
+      1239
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Vertical.",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      1054,
+      3647,
+      1156,
+      3690
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4669",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      1309,
+      2871,
+      1445,
+      2900
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "After the",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      1435,
+      2955,
+      1536,
+      2983
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "her very",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      1363,
+      3571,
+      1602,
+      3671
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mov King",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      1306,
+      3574,
+      1374,
+      3686
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NU.",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1454,
+      3757,
+      1509,
+      3787
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "50",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      1365,
+      3957,
+      1613,
+      4001
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PENNSYLVANIA AVE.",
+     "n": 2
+    },
+    {
+     "id": "b23",
+     "box": [
+      1323,
+      3959,
+      1373,
+      3982
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1510",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      2071,
+      806,
+      2488,
+      4041
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PART II.",
+     "n": 329
+    },
+    {
+     "id": "b25",
+     "box": [
+      2351,
+      88,
+      2670,
+      128
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Call VErnon 6017",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      2522,
+      80,
+      3253,
+      540
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Saturday, March21",
+     "n": 4
+    },
+    {
+     "id": "b27",
+     "box": [
+      2525,
+      688,
+      3235,
+      747
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Copyrighted By Famous Writers' Guild",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      2480,
+      798,
+      2893,
+      2692
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Shouts and laughter and clapping",
+     "n": 106
+    },
+    {
+     "id": "b29",
+     "box": [
+      2525,
+      2739,
+      2860,
+      3279
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THERE ARE OTHER HAIR-",
+     "n": 31
+    },
+    {
+     "id": "b30",
+     "box": [
+      2634,
+      3365,
+      3228,
+      4020
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      1,
+      316
+     ],
+     "first": "The East Indian",
+     "n": 63
+    },
+    {
+     "id": "b31",
+     "box": [
+      2887,
+      797,
+      3255,
+      1980
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "He gloww",
+     "n": 67
+    },
+    {
+     "id": "b32",
+     "box": [
+      2914,
+      2028,
+      3241,
+      2651
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      64,
+      300
+     ],
+     "first": "A Magazine of Merit",
+     "n": 19
+    },
+    {
+     "id": "b33",
+     "box": [
+      3294,
+      439,
+      3312,
+      459
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "D",
+     "n": 1
+    },
+    {
+     "id": "b34",
+     "box": [
+      3283,
+      511,
+      3312,
+      854
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RE",
+     "n": 6
+    },
+    {
+     "id": "b35",
+     "box": [
+      3286,
+      921,
+      3312,
+      1374
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C",
+     "n": 21
+    },
+    {
+     "id": "b36",
+     "box": [
+      3275,
+      1575,
+      3312,
+      1606
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Hu",
+     "n": 1
+    },
+    {
+     "id": "b37",
+     "box": [
+      3267,
+      1674,
+      3312,
+      2277
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "str",
+     "n": 31
+    },
+    {
+     "id": "b38",
+     "box": [
+      3170,
+      2404,
+      3239,
+      2428
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "news-",
+     "n": 1
+    },
+    {
+     "id": "b39",
+     "box": [
+      3272,
+      2452,
+      3312,
+      2482
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Son",
+     "n": 1
+    },
+    {
+     "id": "b40",
+     "box": [
+      3255,
+      2544,
+      3312,
+      3048
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "T",
+     "n": 27
+    },
+    {
+     "id": "b41",
+     "box": [
+      3273,
+      3137,
+      3312,
+      3295
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C",
+     "n": 7
+    },
+    {
+     "id": "b42",
+     "box": [
+      3290,
+      3632,
+      3312,
+      3665
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "0",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWERS TO PUZZLES",
+     "line": "ANSWERS TO PUZZLES",
+     "box": [
+      158,
+      1376,
+      419,
+      1396
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

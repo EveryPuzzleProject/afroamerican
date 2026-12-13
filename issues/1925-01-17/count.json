@@ -1,0 +1,45 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-01-17",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:09Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:954c4fc6ca29df83a1529a789d297664d193f7c914c52cf51ec84cd3890f4a3a",
+  "map.json": "sha256:81b3bf20246bae3613e400ec0e689ea2a22be7ae2f6e64eefb569ba74f100945"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "'This Week's Afro's Crossword Puzzle' (heading block b4) prints a home-made grid that numbers every square, top of the second column below b4 (roughly x 560-1250, y 440-1290 in page pixels); its Horizontal and Vertical clue lists are printed directly below it, inside block b3 (which also takes in the Home Tested Recipes column). The grid finder drew no grid for it."
+  }
+ ],
+ "counts": {
+  "printed": 0,
+  "by_kind": {
+   "crossword": 0,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 0,
+  "letter_grid": 0,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

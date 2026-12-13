@@ -1,0 +1,97 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "afro1925-03-21",
+ "publication": "afro",
+ "issue": "1925-03-21",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 19,
+  "rows": 19
+ },
+ "title_printed": "This Week's Afro's Crossword Puzzle",
+ "pages": [
+  {
+   "source": "scan:afro-american-1925-03-21",
+   "scan": "afro-american-1925-03-21",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    560,
+    493,
+    1274,
+    1180
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:cd403448a03d): its quad's bounding box, grid s0-L000-g1 19x19",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:afro-american-1925-03-21",
+   "scan": "afro-american-1925-03-21",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    508,
+    1183,
+    1187,
+    2174
+   ],
+   "area_from": "OCR text blocks b5, b11 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b5",
+    "b11"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:bf9c0f9392e3494cd24741e87739fe0b33bcc767d5a9d5e5b473aa695f3c6b6f",
+  "map_json": "sha256:a6761d9de109c4ebd646dc532c341db2c348c0e81a8eff611a24e6e7ec314e81",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "held": [
+   "pages (solution): no printed key in the window fits the puzzle's black squares"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "none",
+   "pairing_json": "issues/1925-03-21/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T18:36:28Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 0 of 103 OCR lines start with a clue number; numbers-fit: 0 of the grid's 93 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T18:41:09Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T18:41:31Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  }
+ ]
+}

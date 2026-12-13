@@ -1,0 +1,97 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T18:49:09Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:b3939052167b15b6fc729334dbf9bafe24d4f59960bee1b01fe15b6659230728",
+  "readings/2.xd": "sha256:a1fa19cfc53627a6b9dd25faaca7fc506138663815d5f6d88076e639495ec845"
+ },
+ "counts": {
+  "values": 387,
+  "agreed": 385,
+  "differ": 2,
+  "agreement": 0.9948,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 289,
+    "agreed": 288
+   },
+   "clue": {
+    "values": 96,
+    "agreed": 95
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r10c10",
+   "kind": "cell",
+   "values": {
+    "1": "P",
+    "2": "F"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "P",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "cell",
+    "id": "v001",
+    "crop": "sha256:a03bdf6fc03c8acfaff881cd7f404e5773bcd670b00e40f161d5f06ef29c8f68"
+   }
+  },
+  {
+   "id": "clue:D37",
+   "kind": "clue",
+   "values": {
+    "1": "Vessel used in constructing bridg[unreadable]",
+    "2": "Vessel used in constructing bridg"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Vessel used in constructing bridg",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:99341eab00fbc904034dd11e37a828d4c4a0846c8290bdac886cbe6f8729c704"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 572523,
+  "seconds": 28.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 2,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 16,
+   "output": 2317,
+   "cache_read": 531250,
+   "cache_write": 38940
+  },
+  "dollars": 0.3474,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a0058a5bc3a9b43d9.jsonl): every model call's usage, at list prices"
+ }
+}

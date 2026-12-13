@@ -1,0 +1,50 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1924-12-20",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:09Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:7650f641b6576034e160da81be4638b6147c46bb746982af1bc111a06c8909a2",
+  "map.json": "sha256:d0d7143722d15bd4b78f2ffcebb1ca018fa4bafb1ea6150896e25b212158bf55"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "'This Week's Afro's Crossword Puzzle' grid (numbered squares, about 13 wide) is printed top centre under its heading (b10, above b20); its Horizontal/Vertical clue lists sit below the grid, inside block b3's clue lines (1-31). The finder drew no grid."
+  },
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "A small solved answer grid is printed in Aunt Dilsey's Puzzle Corner (left column, below the honorable mentions, inside b3's area): the answers to the puzzle of two weeks before. The finder drew no grid."
+  }
+ ],
+ "counts": {
+  "printed": 0,
+  "by_kind": {
+   "crossword": 0,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 0,
+  "letter_grid": 0,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

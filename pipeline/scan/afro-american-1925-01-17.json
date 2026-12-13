@@ -1,0 +1,43 @@
+{
+ "scan:afro-american-1925-01-17/0000": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-13T18:29:32+00:00",
+   "output": "sha256:20ff390235f7540af7e85d876b905cfb14a5f1dc49aabbb966f9f86788167a85",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:20ff390235f7540af7e85d876b905cfb14a5f1dc49aabbb966f9f86788167a85"
+   },
+   "made": "2026-12-13T18:29:32+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:20ff390235f7540af7e85d876b905cfb14a5f1dc49aabbb966f9f86788167a85"
+   },
+   "made": "2026-12-13T18:29:58+00:00",
+   "output": "sha256:e72245ff585b323896bc6e091a8caaf631528b390c4287c0117eb71b02fb0edc",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}

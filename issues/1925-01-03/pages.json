@@ -1,0 +1,1348 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-01-03",
+ "publication": "afro",
+ "made": "2026-12-13T18:38:34Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_dash": true,
+ "scans": [
+  {
+   "n": 0,
+   "scan": "afro-american-1925-01-03",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:bb28276a8e57009fe958e44b941262843ba88e4667b6055e6a88ef2b81319860",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "afro-american-1925-01-03",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3321,
+    4147
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:5f1afbc27a38a439ae8a924cc389bba6bd926dc9f356bb4d5b5be36d6fea38a3"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:3258b7aa8244f19f8a44beece5f949f0f2badeea70d2dc3e3669cea8636ddc3d"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c"
+    }
+   },
+   "grids": [],
+   "lines": 1606,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      100,
+      128,
+      1507,
+      3990
+     ],
+     "clue_lines": 13,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      4,
+      10,
+      11,
+      12,
+      13,
+      15,
+      22,
+      28,
+      29,
+      607
+     ],
+     "first": "Page Ten",
+     "n": 195
+    },
+    {
+     "id": "b2",
+     "box": [
+      356,
+      903,
+      440,
+      925
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Vertical",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      690,
+      120,
+      1010,
+      166
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Call VErnon 6016",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      556,
+      617,
+      576,
+      639
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "7",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      558,
+      713,
+      586,
+      738
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "11",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      666,
+      713,
+      695,
+      737
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "12",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      663,
+      810,
+      695,
+      836
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "19",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      552,
+      811,
+      584,
+      835
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "18",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      555,
+      910,
+      587,
+      937
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "22",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      663,
+      912,
+      694,
+      936
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "23",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      558,
+      1010,
+      587,
+      1034
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "29",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      665,
+      1107,
+      696,
+      1131
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "34",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      557,
+      1108,
+      587,
+      1132
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "33",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      504,
+      1230,
+      709,
+      1265
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Th, Afro-Aterican.",
+     "n": 2
+    },
+    {
+     "id": "b15",
+     "box": [
+      498,
+      1309,
+      1294,
+      3286
+     ],
+     "clue_lines": 15,
+     "heading": null,
+     "numbers": [
+      1,
+      3,
+      4,
+      11,
+      12,
+      16,
+      20,
+      22,
+      24,
+      26,
+      33,
+      36
+     ],
+     "first": "VERTICAL",
+     "n": 169
+    },
+    {
+     "id": "b16",
+     "box": [
+      511,
+      3680,
+      886,
+      4024
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "So many married couples yearn for chlidrem",
+     "n": 17
+    },
+    {
+     "id": "b17",
+     "box": [
+      985,
+      617,
+      1006,
+      638
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "9",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      767,
+      621,
+      797,
+      649
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "8",
+     "n": 2
+    },
+    {
+     "id": "b19",
+     "box": [
+      772,
+      712,
+      805,
+      739
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "13",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      882,
+      712,
+      911,
+      736
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "14",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      988,
+      713,
+      1019,
+      737
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "15",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      770,
+      911,
+      800,
+      934
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "24",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      879,
+      911,
+      908,
+      934
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "25",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      985,
+      911,
+      1015,
+      934
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "26",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      769,
+      1010,
+      800,
+      1033
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "30",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      983,
+      1010,
+      1014,
+      1033
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "31",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      780,
+      1107,
+      809,
+      1131
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "35",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      988,
+      1107,
+      1020,
+      1131
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "36",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      912,
+      1223,
+      1286,
+      1254
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Send answers to the Puzzle Editor,",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      725,
+      1224,
+      895,
+      1250
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Prize given for",
+     "n": 1
+    },
+    {
+     "id": "b31",
+     "box": [
+      981,
+      3569,
+      1089,
+      3613
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4551",
+     "n": 1
+    },
+    {
+     "id": "b32",
+     "box": [
+      897,
+      3676,
+      1692,
+      3918
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      4,
+      6,
+      40,
+      44
+     ],
+     "first": "6 and 48 inches",
+     "n": 21
+    },
+    {
+     "id": "b33",
+     "box": [
+      1224,
+      115,
+      2147,
+      542
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "an—South's Biggest and Best Weekly",
+     "n": 21
+    },
+    {
+     "id": "b34",
+     "box": [
+      1292,
+      456,
+      1695,
+      2872
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "What Baby Said",
+     "n": 129
+    },
+    {
+     "id": "b35",
+     "box": [
+      1204,
+      615,
+      1233,
+      638
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "10",
+     "n": 1
+    },
+    {
+     "id": "b36",
+     "box": [
+      1095,
+      711,
+      1124,
+      736
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "16",
+     "n": 1
+    },
+    {
+     "id": "b37",
+     "box": [
+      1205,
+      712,
+      1233,
+      736
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "17",
+     "n": 1
+    },
+    {
+     "id": "b38",
+     "box": [
+      1091,
+      810,
+      1123,
+      833
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "20",
+     "n": 1
+    },
+    {
+     "id": "b39",
+     "box": [
+      1202,
+      810,
+      1232,
+      834
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "21",
+     "n": 1
+    },
+    {
+     "id": "b40",
+     "box": [
+      1093,
+      911,
+      1125,
+      938
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "27",
+     "n": 1
+    },
+    {
+     "id": "b41",
+     "box": [
+      1200,
+      912,
+      1230,
+      934
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "28",
+     "n": 1
+    },
+    {
+     "id": "b42",
+     "box": [
+      1199,
+      1010,
+      1229,
+      1034
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "32",
+     "n": 1
+    },
+    {
+     "id": "b43",
+     "box": [
+      1188,
+      1103,
+      1248,
+      1139
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "38",
+     "n": 1
+    },
+    {
+     "id": "b44",
+     "box": [
+      1093,
+      1106,
+      1125,
+      1133
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "37",
+     "n": 1
+    },
+    {
+     "id": "b45",
+     "box": [
+      1295,
+      1422,
+      1506,
+      1473
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Fine for decorating",
+     "n": 2
+    },
+    {
+     "id": "b46",
+     "box": [
+      1027,
+      2496,
+      1277,
+      2755
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      512
+     ],
+     "first": "BE",
+     "n": 10
+    },
+    {
+     "id": "b47",
+     "box": [
+      1030,
+      2701,
+      1079,
+      2738
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "97c",
+     "n": 1
+    },
+    {
+     "id": "b48",
+     "box": [
+      1260,
+      3553,
+      1345,
+      3599
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4492",
+     "n": 1
+    },
+    {
+     "id": "b49",
+     "box": [
+      1046,
+      3687,
+      1580,
+      3721
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "A a6 inch size requires 5 yards of 40 inch material.",
+     "n": 1
+    },
+    {
+     "id": "b50",
+     "box": [
+      1159,
+      3930,
+      1424,
+      3955
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FASHION BOOK NOTICE",
+     "n": 1
+    },
+    {
+     "id": "b51",
+     "box": [
+      1298,
+      1283,
+      1465,
+      1306
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "dip in chocolate.",
+     "n": 1
+    },
+    {
+     "id": "b52",
+     "box": [
+      1298,
+      2088,
+      1474,
+      2107
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "mixing the salad.",
+     "n": 1
+    },
+    {
+     "id": "b53",
+     "box": [
+      1484,
+      2100,
+      1504,
+      2119
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "0",
+     "n": 1
+    },
+    {
+     "id": "b54",
+     "box": [
+      1540,
+      2916,
+      1650,
+      2971
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BLOUSE",
+     "n": 2
+    },
+    {
+     "id": "b55",
+     "box": [
+      1367,
+      3029,
+      1395,
+      3053
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "O",
+     "n": 1
+    },
+    {
+     "id": "b56",
+     "box": [
+      1527,
+      3547,
+      1577,
+      3611
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RT",
+     "n": 2
+    },
+    {
+     "id": "b57",
+     "box": [
+      1527,
+      3951,
+      1696,
+      4036
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NG AND SUM-",
+     "n": 5
+    },
+    {
+     "id": "b58",
+     "box": [
+      1695,
+      541,
+      2093,
+      1911
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "By Ralph D. Matthews",
+     "n": 69
+    },
+    {
+     "id": "b59",
+     "box": [
+      1691,
+      1905,
+      2092,
+      4034
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "For a",
+     "n": 206
+    },
+    {
+     "id": "b60",
+     "box": [
+      2090,
+      454,
+      2502,
+      4040
+     ],
+     "clue_lines": 0,
+     "heading": "ACROS",
+     "numbers": [],
+     "first": "Coninued from Last Week",
+     "n": 307
+    },
+    {
+     "id": "b61",
+     "box": [
+      2361,
+      108,
+      2681,
+      156
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Call VErnon 6017",
+     "n": 1
+    },
+    {
+     "id": "b62",
+     "box": [
+      2185,
+      217,
+      3210,
+      392
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "YEAR'S MOST THRILLING RACE",
+     "n": 5
+    },
+    {
+     "id": "b63",
+     "box": [
+      2495,
+      455,
+      2901,
+      2114
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"She dislikes us-I don't know why.",
+     "n": 97
+    },
+    {
+     "id": "b64",
+     "box": [
+      2546,
+      2158,
+      3226,
+      2344
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Call for Service",
+     "n": 6
+    },
+    {
+     "id": "b65",
+     "box": [
+      2545,
+      2365,
+      3103,
+      2446
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "511-519 Wilson Street",
+     "n": 3
+    },
+    {
+     "id": "b66",
+     "box": [
+      2541,
+      2538,
+      3099,
+      2719
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "After Christmas",
+     "n": 4
+    },
+    {
+     "id": "b67",
+     "box": [
+      2524,
+      2774,
+      2995,
+      2987
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Ladies' Coats",
+     "n": 11
+    },
+    {
+     "id": "b68",
+     "box": [
+      2534,
+      3037,
+      3226,
+      3349
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Do not hesitate but come in and take advantage of",
+     "n": 11
+    },
+    {
+     "id": "b69",
+     "box": [
+      2696,
+      3426,
+      3216,
+      4014
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MME. MABEL KING",
+     "n": 21
+    },
+    {
+     "id": "b70",
+     "box": [
+      2497,
+      3499,
+      2518,
+      3541
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "0",
+     "n": 2
+    },
+    {
+     "id": "b71",
+     "box": [
+      2572,
+      3925,
+      2906,
+      4014
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mme. M. King",
+     "n": 3
+    },
+    {
+     "id": "b72",
+     "box": [
+      2923,
+      105,
+      3239,
+      173
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Saturday, January 3",
+     "n": 1
+    },
+    {
+     "id": "b73",
+     "box": [
+      2899,
+      448,
+      3250,
+      621
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Bennet looked at the drooping gin",
+     "n": 6
+    },
+    {
+     "id": "b74",
+     "box": [
+      2897,
+      670,
+      3251,
+      2108
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "future.",
+     "n": 76
+    },
+    {
+     "id": "b75",
+     "box": [
+      2993,
+      2774,
+      3084,
+      2941
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "20%",
+     "n": 4
+    },
+    {
+     "id": "b76",
+     "box": [
+      3303,
+      383,
+      3320,
+      407
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "sl",
+     "n": 1
+    },
+    {
+     "id": "b77",
+     "box": [
+      3296,
+      499,
+      3320,
+      529
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "le",
+     "n": 1
+    },
+    {
+     "id": "b78",
+     "box": [
+      3283,
+      581,
+      3320,
+      1150
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "p",
+     "n": 30
+    },
+    {
+     "id": "b79",
+     "box": [
+      3280,
+      1212,
+      3320,
+      1524
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "B",
+     "n": 20
+    },
+    {
+     "id": "b80",
+     "box": [
+      3280,
+      1616,
+      3320,
+      2516
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      18
+     ],
+     "first": "mor",
+     "n": 59
+    },
+    {
+     "id": "b81",
+     "box": [
+      3040,
+      2359,
+      3223,
+      2395
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Baltimore, Md.",
+     "n": 1
+    },
+    {
+     "id": "b82",
+     "box": [
+      3064,
+      2550,
+      3194,
+      2607
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Saie",
+     "n": 1
+    },
+    {
+     "id": "b83",
+     "box": [
+      3273,
+      2579,
+      3320,
+      2930
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "B",
+     "n": 25
+    },
+    {
+     "id": "b84",
+     "box": [
+      3111,
+      2661,
+      3223,
+      2690
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "reduction",
+     "n": 1
+    },
+    {
+     "id": "b85",
+     "box": [
+      3072,
+      2778,
+      3196,
+      2985
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "to",
+     "n": 8
+    },
+    {
+     "id": "b86",
+     "box": [
+      3207,
+      2814,
+      3225,
+      2964
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "66",
+     "n": 4
+    },
+    {
+     "id": "b87",
+     "box": [
+      3167,
+      3282,
+      3223,
+      3311
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Ave.",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      102,
+      767,
+      493,
+      799
+     ],
+     "folios": [],
+     "leaves": []
+    },
+    {
+     "kind": "answer-heading",
+     "quote": "answers to the Puzzle",
+     "line": "Send answers to the Puzzle Editor,",
+     "box": [
+      912,
+      1223,
+      1286,
+      1254
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 0,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 2,
+  "duplicates": 0
+ }
+}

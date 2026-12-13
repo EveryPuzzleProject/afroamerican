@@ -1,0 +1,52 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-01-17",
+ "publication": "afro",
+ "made": "2026-12-13T18:41:04Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 291526,
+ "seconds": 13.8,
+ "usage": {
+  "input": 8,
+  "output": 934,
+  "cache_read": 248791,
+  "cache_write": 41793
+ },
+ "dollars": 0.2774,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a9de970511c375cea.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:954c4fc6ca29df83a1529a789d297664d193f7c914c52cf51ec84cd3890f4a3a"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.38195,
+   "source": "sha256:20ff390235f7540af7e85d876b905cfb14a5f1dc49aabbb966f9f86788167a85"
+  }
+ },
+ "grids": [],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "'This Week's Afro's Crossword Puzzle' (heading block b4) prints a home-made grid that numbers every square, top of the second column below b4 (roughly x 560-1250, y 440-1290 in page pixels); its Horizontal and Vertical clue lists are printed directly below it, inside block b3 (which also takes in the Home Tested Recipes column). The grid finder drew no grid for it."
+  }
+ ],
+ "notes": "One crossword in this issue, not in the grid list (see doubts). Aunt Dilsey's Puzzle Corner (b1, left column) prints the answers to an earlier puzzle as a word list by runs of squares, not a grid. No other grids on the page.",
+ "counts": {
+  "grids": 0,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 0,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {}
+ }
+}

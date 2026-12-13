@@ -1,0 +1,309 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "afro1925-02-21",
+ "publication": "afro",
+ "issue": "1925-02-21",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 11,
+  "rows": 11
+ },
+ "title_printed": "This Week's Afro's Crossword Puzzle",
+ "pages": [
+  {
+   "source": "scan:afro-american-1925-02-21",
+   "scan": "afro-american-1925-02-21",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    582,
+    483,
+    1308,
+    1189
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:6d4153d003f8): its quad's bounding box, grid s0-L000-g1 11x11",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:afro-american-1925-02-21",
+   "scan": "afro-american-1925-02-21",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    528,
+    1189,
+    1324,
+    2105
+   ],
+   "area_from": "OCR text blocks b9, b10 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b9",
+    "b10"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:afro-american-1925-03-07",
+   "scan": "afro-american-1925-03-07",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    498,
+    2126,
+    832,
+    2460
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:02023144363d): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): later issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:2ec6fd2b928031b27afcef85377d94c3aadecae91a618a663c29ad27438688b9",
+  "map_json": "sha256:5a93d3e1f8501e2c760e148bb5ad77d3c1a2a57f6a7f5b31740ea5e35da75e57",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "The solution will appear in next issue.",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-02-21/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T18:36:28Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 1 of 82 OCR lines start with a clue number; numbers-fit: 1 of the grid's 44 clue numbers start OCR lines in the areas named (2%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T18:41:09Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T18:41:31Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-03-07 leaf 0"
+  },
+  {
+   "at": "2026-12-13T18:48:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T18:48:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T18:48:54Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "174 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T18:49:01Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 48, loose 3, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T18:49:01Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T18:49:02Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: nonstandard numbering: across numbered 1-26, downs 27-44 or sharing an across number; standard numbering does not give the printed numbers; 37 (NEE, r5c9) has no number printed in the grid; reading 2: nonstandard numbering: across numbered 1-26 in odd order (9 at r3c5, 6 at r3c9; 19 at r8c1, 17 at r8c4, 18 at r9c5), downs not starting an across get 27-44; D37 slot (r5c9) has no number printed in the grid; A5 (r3c1-3, OAT) has a number but no printed clue",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: nonstandard numbering: across numbered 1-26, downs 27-44 or sharing an across number; standard numbering does not give the printed numbers; 37 (NEE, r5c9) has no number printed in the grid; reading 2: nonstandard numbering: across numbered 1-26 in odd order (9 at r3c5, 6 at r3c9; 19 at r8c1, 17 at r8c4, 18 at r9c5), downs not starting an across get 27-44; D37 slot (r5c9) has no number printed in the grid; A5 (r3c1-3, OAT) has a number but no printed clue"
+  ],
+  "waits": [
+   "check labels-match: 51 clues for 52 slots; no clue for A5, A27, A29, A31, A33, A35, A36, A38, A39, A40, A42, A43; no slot for A2, A3, A4, A6, A7, A8, A9, A11, A15, A19, A23, A26",
+   "check headers-present: no Title and no Author",
+   "check answers-fit: reading 1: answer not the slot's: A10, A12, A13, A14, A16, A17, A18, A20, A21, A22, A24, A25; reading 2: answer not the slot's: A10, A12, A13, A14, A16, A17, A18, A20, A21, A22, A24, A25"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D32",
+    "printed": "Caudel",
+    "meant": "Caudal",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "(printed numbering)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "nonstandard numbering: across numbered 1-26, downs 27-44 or sharing an across number; standard numbering does not give the printed numbers; 37 (NEE, r5c9) has no number printed in the grid"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Title",
+    "why": "generic heading over the grid; may be a title rather than a feature name"
+   },
+   {
+    "value": "clue:D32",
+    "reading": 1,
+    "where": "D32",
+    "wrote": "Caudel appendage",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Caudal appendage",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D30",
+    "reading": 1,
+    "where": "D30",
+    "wrote": "A disease (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A disense (abbr.)",
+    "why": "worn type; a/e read"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "printed numbers",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "nonstandard numbering: across numbered 1-26 in odd order (9 at r3c5, 6 at r3c9; 19 at r8c1, 17 at r8c4, 18 at r9c5), downs not starting an across get 27-44; D37 slot (r5c9) has no number printed in the grid; A5 (r3c1-3, OAT) has a number but no printed clue"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "page heading; may be a title rather than a feature name"
+   },
+   {
+    "value": "clue:D32",
+    "reading": 2,
+    "where": "D32",
+    "wrote": "Caudel appendage",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Caudal appendage",
+    "why": "misprint?"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r2c1": 10,
+   "r2c6": 11,
+   "r2c8": 12,
+   "r3c1": 13,
+   "r3c5": 14,
+   "r3c7": 15,
+   "r3c9": 16,
+   "r4c1": 17,
+   "r4c4": 18,
+   "r4c8": 19,
+   "r4c10": 20,
+   "r5c3": 21,
+   "r5c7": 22,
+   "r5c9": 23,
+   "r6c2": 24,
+   "r6c8": 25,
+   "r7c1": 26,
+   "r7c3": 27,
+   "r7c5": 28,
+   "r7c7": 29,
+   "r7c11": 30,
+   "r8c1": 31,
+   "r8c2": 32,
+   "r8c4": 33,
+   "r8c6": 34,
+   "r8c10": 35,
+   "r9c1": 36,
+   "r9c3": 37,
+   "r9c5": 38,
+   "r9c9": 39,
+   "r10c1": 40,
+   "r10c4": 41,
+   "r10c8": 42,
+   "r11c1": 43,
+   "r11c7": 44
+  },
+  "transcription": "sha256:cbeac5d2d73041d6063a5b0a76bebf84f1975f57b3a79cd7e3746fc5850e77e7",
+  "inputs": {
+   "readings/1.xd": "sha256:6e144a83ec4ede8ad5de73be44ba963625b6ec524582b53bfdab8e9cb977e575",
+   "readings/1.doubts.tsv": "sha256:cf14fac3a518bab9c9f1229d290db679d8021299d3e43205ebdba0c41e8041f8",
+   "readings/2.xd": "sha256:6e144a83ec4ede8ad5de73be44ba963625b6ec524582b53bfdab8e9cb977e575",
+   "readings/2.doubts.tsv": "sha256:4497ac62254d9f7a20151ad57169030dd5224a09686b179196c5e658cbba655b",
+   "compare.json": "sha256:0a213a54da51ca4cfe92bf13c77e280f79881d0efeff89eb16c85700c39e4b67",
+   "trace.json": "sha256:e2cd8a4a7ff70ab70cf4dfc348c61d3229b6db9ceefa0c43b7325efb2ffcf174",
+   "checks.json": "sha256:898dc4af13e5f0f1a58a8e195ee1d62719d782c5c9680c51aab9f39c6e6f4fb4",
+   "calls.jsonl": null,
+   "../../rules/run.json": null
+  }
+ }
+}
