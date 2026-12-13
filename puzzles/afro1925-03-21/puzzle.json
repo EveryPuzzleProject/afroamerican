@@ -65,7 +65,7 @@
    "decision": "unsolved",
    "pairing_json": "issues/1925-03-21/pairing.json"
   },
-  "unsolved": "a person said to read it unsolved (owner): 2026-12-13: read it unsolved; its key is added when found"
+  "unsolved": "said to read it unsolved by Claude for the owner: 2026-12-13: the owner's rule for this batch, applied here: \"you can leave key-less puzzles unsolved; we can fill in the keys later\"; its key is added when found"
  },
  "batches": [],
  "state": "waiting",
@@ -166,6 +166,12 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:45:14Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: located_by.unsolved (was: a person said to read it unsolved (owner): 2026-12-13: read it unsolved; its key is added when found)"
   }
  ],
  "decision": {

@@ -22,7 +22,7 @@
     1227,
     1066
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 8x8",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 8x8",
    "grid": "s0-L000-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -149,6 +149,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: the grid prints no number in r3c4; slot placed for printed 22 Across (AX) from the key; printed numbering differs from standard numbering. Also a printed clue \"11--Self\" in the Horizontal list has no across slot and is left out; reading 2: printed numbering is irregular: 22 (AX, r3c4) has no number in the grid; printed Horizontal 11 \"Self\" has no across slot (key lists no horizontal 11); usual numbering would not give printed numbers",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:45:14Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 8x8)"
   }
  ],
  "decision": {
@@ -306,5 +312,8 @@
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:20e9d46d503ccc777b8d461a0c2877658a4d7c98078e33db7944c1893edb450a": "sha256:d0e80363a9210ca80fd2d38084fde35314975bc5bd2f82fd9179bb826a7d75b7"
  }
 }

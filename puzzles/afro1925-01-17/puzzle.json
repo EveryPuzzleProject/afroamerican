@@ -22,7 +22,7 @@
     1301,
     1193
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7",
    "grid": "s0-L000-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -149,6 +149,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: every letter square carries its own number (1-40) and clues are labelled by the list of squares; labels use the first number of each list, so printed numbering is not the standard xd numbering; reading 2: every letter square carries its own printed number (1-40) and clues list all squares (e.g. 1, 2, 3--); usual numbering does not give printed numbers; labels use the first printed number of each word",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:45:14Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7)"
   }
  ],
  "decision": {
@@ -392,5 +398,8 @@
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:a7279ae5a05fb6f465bee63d05dd196c5a44312edd064199b1a41a275ceedf86": "sha256:9d205404d43709ae33876346fd1dc45d62285e6de538075e2f869ef05e332b3c"
  }
 }

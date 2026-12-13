@@ -22,7 +22,7 @@
     1280,
     1236
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x10",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x10",
    "grid": "s0-L000-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -154,6 +154,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 2: 32 across (STERNS) has no printed clue unless \"30--Repellings\" is it; 35 across (TOES) has no printed clue; across list prints a 30 with no across slot",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:45:14Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 10x10)"
   }
  ],
  "decision": {
@@ -453,5 +459,8 @@
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:4764b69d2e8e79c9e495024c8117102d1ed2eebb2c70fd3287b3dfe080e5db86": "sha256:52ef55622ae531cfa47db2374d766ff31718798118fbe94878a37af0cdffd545"
  }
 }
