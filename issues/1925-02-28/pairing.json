@@ -2,9 +2,9 @@
  "format": "issue-pairing/1",
  "version": "pair/2",
  "issue": "1925-02-28",
- "made": "2026-12-13T19:20:29Z",
+ "made": "2026-12-13T20:27:44Z",
  "tool": "blitz 0.1.0",
- "pins": "sha256:3cefcba5455d0ac6ee0650c3e7fbfd4481f8340111752e4cc700fa501d9503f3",
+ "pins": "sha256:7e144eba189c1a3d5f275afe75b5e4be1152d0ca583f68065854d95feccf5c6a",
  "puzzles": [
   {
    "pid": "afro1925-02-28",
@@ -102,6 +102,6 @@
   "1925-03-14/pages.json": "sha256:2dd825f98968d21a63dc8d86ae2e61b936a8e5cf66dccd42495b8b8eb69618d6",
   "1925-03-21/pages.json": "sha256:bf9c0f9392e3494cd24741e87739fe0b33bcc767d5a9d5e5b473aa695f3c6b6f",
   "rules/harvest.json": "sha256:191fa51186dde1c6d5ca998db47542371678e41ce6b83d93cac13a1dbb23efe9",
-  "rules/pins.tsv": "sha256:3cefcba5455d0ac6ee0650c3e7fbfd4481f8340111752e4cc700fa501d9503f3"
+  "rules/pins.tsv": "sha256:7e144eba189c1a3d5f275afe75b5e4be1152d0ca583f68065854d95feccf5c6a"
  }
 }

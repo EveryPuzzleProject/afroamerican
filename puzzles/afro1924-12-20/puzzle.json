@@ -18,8 +18,8 @@
    "folio": null,
    "area": [
     536,
-    448,
-    1307,
+    449,
+    1278,
     1138
    ],
    "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7",
@@ -59,8 +59,8 @@
  "located_by": {
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/2",
-  "pages_json": "sha256:650afdc7dcc674d05b2b8c4de188ba605c9a337b5cb9ffb22a7555a768b8689e",
-  "map_json": "sha256:af76f06fc9c81e35595fda0f1a7adca84ab773f1eeb3f8a70b0461fbe79288e7",
+  "pages_json": "sha256:55d0a9a27a36200a1c22f670fa53d41119849c6a9926012347a99fde5bb716e0",
+  "map_json": "sha256:e1212ad5c002e83f2f1af04db605a079f9a5ca8ab49040ef23c8b041dce62619",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/3 sha256:853458b465a0",
   "solution_pointer": {
@@ -145,6 +145,64 @@
   },
   {
    "at": "2026-12-13T19:48:26Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: grid prints a number in every letter square (1-35), not only word starts; clue numbers follow those printed numbers; reading 2: every white square carries a number, so standard numbering does not give the printed clue numbers; several 1-letter words have no clue",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T20:27:35Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1924-12-20/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page; clues-text: 15 of 332 OCR lines start with a clue number; numbers-fit: 8 of the grid's 15 clue numbers start OCR lines in the areas named (53%, at least 40%); 8 of the 13 numbers read are start squares of the grid (62%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:27:44Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-01-03 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:10Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude for the owner 2026-12-13 over the failed checks below (issues/1924-12-20/decisions.jsonl): home-made grid drawn by hand (rules/grids.tsv); its numbering and the OCR of its merged clue lists are past the checks; the map's grid and clue blocks checked on the page; clues-text: 15 of 332 OCR lines start with a clue number; numbers-fit: 8 of the grid's 15 clue numbers start OCR lines in the areas named (53%, at least 40%); 8 of the 13 numbers read are start squares of the grid (62%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:29:17Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-01-03 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "located again from the same pages its two readings were made from: they stand",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:29:18Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "65 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:29:24Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 16, loose 0, page only 1; squares grid loose, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:29:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:29:24Z",
    "step": "decide",
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: grid prints a number in every letter square (1-35), not only word starts; clue numbers follow those printed numbers; reading 2: every white square carries a number, so standard numbering does not give the printed clue numbers; several 1-letter words have no clue",
@@ -382,9 +440,9 @@
    "readings/1.doubts.tsv": "sha256:5bab5aecf37fd523e1da49f919db16caee0b20b4dba999d2bf08a78f224ed426",
    "readings/2.xd": "sha256:903cb2005c161ac983e9eddedb60232a34c4288f822475e0f4beca73a3f7e40b",
    "readings/2.doubts.tsv": "sha256:4371e7762cb03d81421184310e4f007bec38c50199a07f77fb318692f011aff1",
-   "compare.json": "sha256:dd8af86d46a4309cd973e98cad28ebc3464e99f3e766d6310a267d7ec5fe5a34",
-   "trace.json": "sha256:fd48e3ebb6230d5d35dfe574eabfcc2ffc2e68d64d72a78c37fb2ee390b24505",
-   "checks.json": "sha256:55e59a1904516abf4f4bc39c8fbfe1eb92bfcbe4adb69587eb1ec2ea944b3f06",
+   "compare.json": "sha256:12dd01e6e93f25c8fd070e31a01dc0ae0891900982e81c897d13aec2b11c860c",
+   "trace.json": "sha256:e06f121df698bc67bd5b7cd0eb06b8224e90989078bf7ec7469930eb89fd2026",
+   "checks.json": "sha256:ec7f97d4a3bdf27c84e313d1416c568445a9dd046a4d6ff16331e4ab35d82bdf",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }

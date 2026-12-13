@@ -2,14 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-13T19:48:26Z",
+ "made": "2026-12-13T20:29:24Z",
  "inputs": {
   "readings/1.xd": "sha256:0b3e467d7b301d3ae587dd97f81cdd77afbd40ba4b2ece0f1a0fbcd188eec7ac",
   "readings/2.xd": "sha256:903cb2005c161ac983e9eddedb60232a34c4288f822475e0f4beca73a3f7e40b",
-  "compare.json": "sha256:dd8af86d46a4309cd973e98cad28ebc3464e99f3e766d6310a267d7ec5fe5a34",
+  "compare.json": "sha256:12dd01e6e93f25c8fd070e31a01dc0ae0891900982e81c897d13aec2b11c860c",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:dd7693cfed3498cc822917bc664378f3e81da73135ccf6c1e753729ba7338090",
-  "trace.json": "sha256:fd48e3ebb6230d5d35dfe574eabfcc2ffc2e68d64d72a78c37fb2ee390b24505"
+  "puzzle.json#pages": "sha256:cbe3bbb7a543d061554e2f2e13d9a73ae57d4243b43a7502299196adca2cc874",
+  "trace.json": "sha256:e06f121df698bc67bd5b7cd0eb06b8224e90989078bf7ec7469930eb89fd2026"
  },
  "of": "the merge of readings 1 and 2 with the calls (3 differences unsettled: reading 1's value stands in)",
  "passed": 5,

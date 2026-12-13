@@ -3,11 +3,11 @@
  "version": "count/2",
  "issue": "1924-12-20",
  "publication": "afro",
- "made": "2026-12-13T19:17:34Z",
+ "made": "2026-12-13T20:29:10Z",
  "tool": "blitz 0.1.0",
  "inputs": {
-  "pages.json": "sha256:650afdc7dcc674d05b2b8c4de188ba605c9a337b5cb9ffb22a7555a768b8689e",
-  "map.json": "sha256:af76f06fc9c81e35595fda0f1a7adca84ab773f1eeb3f8a70b0461fbe79288e7",
+  "pages.json": "sha256:55d0a9a27a36200a1c22f670fa53d41119849c6a9926012347a99fde5bb716e0",
+  "map.json": "sha256:e1212ad5c002e83f2f1af04db605a079f9a5ca8ab49040ef23c8b041dce62619",
   "decisions.jsonl": "sha256:8114725cdd11a1a7617ec4911c679cb503d49571e2ac5c18a7b1987a800661d3"
  },
  "repeats_confirmed": [],
@@ -35,9 +35,8 @@
     "page": "",
     "where": "not said"
    },
-   "notes": "The finder's box (7x7) covers the whole printed grid, which looks about 9 squares wide; the Horizontal/Vertical lists are printed under the grid and fall inside the large block b3 with the left column's text. The 'answers to the Puzzle' pointer is the line under the grid asking readers to send answers to the Puzzle Editor, not a solution pointer; by this paper's practice the answers run in Aunt Dilsey's Puzzle Corner about two weeks later.",
-   "letter_grid": true,
-   "kept": "written before from the same inputs"
+   "notes": "Horizontal and Vertical clue lists printed below the grid; OCR block b3 also takes in Aunt Dilsey's Puzzle Corner column to the left.",
+   "letter_grid": true
   }
  ],
  "answer_grids": [],
@@ -46,7 +45,7 @@
   {
    "page": "s0-L000",
    "what": "grid missed",
-   "why": "A small solved answer grid (5 rows, letters in the squares) is printed in Aunt Dilsey's Puzzle Corner, left column below the honorable mentions (inside b3's area): the answers to an earlier puzzle. The finder drew no grid there."
+   "why": "Small solved 5x5 letter grid (answer grid) in Aunt Dilsey's Puzzle Corner, left column under the honorable mention list, inside block b2/b3; likely the answer to an earlier issue's puzzle."
   }
  ],
  "counts": {

@@ -75,7 +75,7 @@
   },
   "doubts": [],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "paired",
    "pairing_json": "issues/1925-02-21/pairing.json"
   }
@@ -140,6 +140,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: nonstandard numbering: across numbered 1-26, downs 27-44 or sharing an across number; standard numbering does not give the printed numbers; 37 (NEE, r5c9) has no number printed in the grid; reading 2: nonstandard numbering: across numbered 1-26 in odd order (9 at r3c5, 6 at r3c9; 19 at r8c1, 17 at r8c4, 18 at r9c5), downs not starting an across get 27-44; D37 slot (r5c9) has no number printed in the grid; A5 (r3c1-3, OAT) has a number but no printed clue",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T20:27:44Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: afro-american-1925-03-07 leaf 0"
   }
  ],
  "decision": {

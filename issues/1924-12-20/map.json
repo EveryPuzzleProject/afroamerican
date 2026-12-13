@@ -2,14 +2,25 @@
  "format": "issue-map/1",
  "issue": "1924-12-20",
  "publication": "afro",
- "made": "2026-12-13T19:15:12Z",
+ "made": "2026-12-13T20:29:10Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": null,
- "seconds": null,
+ "tokens": 614786,
+ "seconds": 37.5,
+ "usage": {
+  "input": 16,
+  "output": 3183,
+  "cache_read": 565798,
+  "cache_write": 45789
+ },
+ "dollars": 0.4058,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a304d5fee2a1de853.jsonl): every model call's usage, at list prices",
  "inputs": {
-  "pages.json": "sha256:650afdc7dcc674d05b2b8c4de188ba605c9a337b5cb9ffb22a7555a768b8689e"
+  "pages.json": "sha256:55d0a9a27a36200a1c22f670fa53d41119849c6a9926012347a99fde5bb716e0"
  },
  "shown": {
   "s0-L000": {
@@ -38,7 +49,7 @@
     "page": "",
     "where": "not said"
    },
-   "notes": "The finder's box (7x7) covers the whole printed grid, which looks about 9 squares wide; the Horizontal/Vertical lists are printed under the grid and fall inside the large block b3 with the left column's text. The 'answers to the Puzzle' pointer is the line under the grid asking readers to send answers to the Puzzle Editor, not a solution pointer; by this paper's practice the answers run in Aunt Dilsey's Puzzle Corner about two weeks later.",
+   "notes": "Horizontal and Vertical clue lists printed below the grid; OCR block b3 also takes in Aunt Dilsey's Puzzle Corner column to the left.",
    "checks": [
     {
      "check": "clues-text",
@@ -62,10 +73,10 @@
   {
    "page": "s0-L000",
    "what": "grid missed",
-   "why": "A small solved answer grid (5 rows, letters in the squares) is printed in Aunt Dilsey's Puzzle Corner, left column below the honorable mentions (inside b3's area): the answers to an earlier puzzle. The finder drew no grid there."
+   "why": "Small solved 5x5 letter grid (answer grid) in Aunt Dilsey's Puzzle Corner, left column under the honorable mention list, inside block b2/b3; likely the answer to an earlier issue's puzzle."
   }
  ],
- "notes": "One Magazine Page. The week's crossword sits top centre beside Aunt Dilsey's Puzzle Corner; the corner holds a small answer grid the finder missed.",
+ "notes": "One crossword on the Magazine Page plus a small answer grid in Aunt Dilsey's Puzzle Corner that the finder missed.",
  "counts": {
   "grids": 1,
   "gridless": 0,

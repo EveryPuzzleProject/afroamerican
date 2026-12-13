@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "afro",
- "made": "2026-12-13T19:50:22Z",
+ "made": "2026-12-13T20:29:26Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -29,10 +29,10 @@
      "printed": 1,
      "in_scope": 1,
      "out": 0,
-     "map_tokens": 0,
-     "map_seconds": 0.0,
-     "map_dollars": 0.0,
-     "map_measured": false,
+     "map_tokens": 614786,
+     "map_seconds": 37.5,
+     "map_dollars": 0.4058,
+     "map_measured": true,
      "mapped": true,
      "map_unmeasured_attempts": 0,
      "counted": true
@@ -262,16 +262,16 @@
      "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
     },
     "harvest_map": {
-     "tokens": 1993420,
-     "seconds": 93.0,
-     "hours": 0.03,
-     "dollars": 1.77,
+     "tokens": 2608206,
+     "seconds": 130.5,
+     "hours": 0.04,
+     "dollars": 2.17,
      "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
     },
     "operating": {
-     "tokens": 36353818,
-     "hours": 0.9,
-     "owner_messages": 0,
+     "tokens": 85755106,
+     "hours": 2.0,
+     "owner_messages": 1,
      "rows": [
       {
        "at": "2026-12-13",
@@ -371,9 +371,42 @@
        "dollars": "0",
        "by": "blitz drive (script, no model)",
        "note": "the driver is a script and uses no model; it collected 26 read the session ran as subagents ($21.47 from their transcripts, counted in their records, not here); wall clock 1.7 min; 0 exception(s); summary afro-1924-25-20261213T144937.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "afro 1924-12-13 1924-12-20 1924-12-27 1925-01-03 1925-01-10 1925-01-17 1925-01-24 1925-01-31 1925-02-07 1925-02-14 1925-02-21 1925-02-28 1925-03-07 1925-03-14 1925-03-21 1925-03-28: blitz drive, stages settle, adjudicate, ship, results",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 3 adjudicate the session ran as subagents ($0.83 from their transcripts, counted in their records, not here); wall clock 0.1 min; 0 exception(s); summary afro-1924-25-20261213T145022.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "the second map pass: 10 home-made issues with drawn grids, run as subagents",
+       "tokens": "3244907",
+       "hours": "0.1",
+       "owner_messages": "0",
+       "dollars": "3.08",
+       "by": "Claude Code subagents (Opus 5.5)",
+       "note": "the drive collected them unmeasured (it was given the wrong transcript folder); measured afterwards from the newest transcript naming each task folder, at list prices (blitz drive measure)"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "the driving session, second part: drawing 10 grids, five blitz fixes and two review rounds (blitz #175), starting 39 subagents",
+       "tokens": "46156381",
+       "hours": "1.0",
+       "owner_messages": "1",
+       "dollars": "13.38",
+       "by": "Claude Code session (Opus 5.5)",
+       "note": "measured from the session transcript at list prices (blitz drive measure), less the first part's row; one owner message (read the hand-ruled grids yourself; key-less puzzles unsolved)"
       }
      ],
-     "dollars": 14.67,
+     "dollars": 31.13,
      "from": "batches/afro-1924-25.cost.tsv"
     },
     "development": {
@@ -384,23 +417,23 @@
      "rows": [],
      "from": "no development rows"
     },
-    "tokens": 86416480,
-    "hours": 2.25,
-    "owner_messages": 0,
-    "dollars": 45.16,
+    "tokens": 136432554,
+    "hours": 3.36,
+    "owner_messages": 1,
+    "dollars": 62.03,
     "measured": {
      "tasks": 53,
-     "measured": 43,
+     "measured": 44,
      "unmeasured_attempts": 0,
      "floor": true,
-     "says": "dollars measured for 43 of 53 model tasks; for the other 10, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
+     "says": "dollars measured for 44 of 53 model tasks; for the other 9, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
     },
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 28805493.0,
-     "hours": 0.75,
-     "owner_messages": 0.0,
-     "dollars": 15.05
+     "tokens": 45477518.0,
+     "hours": 1.12,
+     "owner_messages": 0.33,
+     "dollars": 20.68
     }
    },
    "boxes": {
@@ -566,8 +599,8 @@
       "leaf": 0,
       "area": [
        536,
-       448,
-       1307,
+       449,
+       1278,
        1138
       ],
       "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
@@ -1313,8 +1346,8 @@
       "leaf": 0,
       "area": [
        536,
-       448,
-       1307,
+       449,
+       1278,
        1138
       ],
       "from": "grid page, the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 7x7"
@@ -1747,7 +1780,7 @@
      }
     }
    ],
-   "line": "16 puzzles: 3 shipped (2 clean, 1 unsolved), 3 waiting, 10 held, $15.05 and 28,805,493 tokens per shipped puzzle",
+   "line": "16 puzzles: 3 shipped (2 clean, 1 unsolved), 3 waiting, 10 held, $20.68 and 45,477,518 tokens per shipped puzzle",
    "repeats_out": [],
    "parts_out": [],
    "audit": null,
@@ -1782,16 +1815,16 @@
     },
     {
      "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
-     "value": "$15.05",
+     "value": "$20.68",
      "threshold": "$15",
      "met": true,
      "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
     },
     {
      "rule": "more than one owner message per five shipped puzzles",
-     "value": "0 for 3 shipped: 0.00 per five",
+     "value": "1 for 3 shipped: 1.67 per five",
      "threshold": "1 per five",
-     "met": false,
+     "met": true,
      "on": "the operating rows' owner_messages"
     }
    ],
@@ -1896,11 +1929,11 @@
    "shipped": 3,
    "waiting": 3,
    "held": 10,
-   "tokens": 86416480,
-   "dollars": 45.16,
-   "dollars_per_shipped": 15.05,
+   "tokens": 136432554,
+   "dollars": 62.03,
+   "dollars_per_shipped": 20.68,
    "dollars_floor": true,
-   "owner_messages": 0,
+   "owner_messages": 1,
    "accuracy": "no audit yet"
   }
  ],
@@ -1930,23 +1963,23 @@
    "puzzles": 0,
    "says": "no audit yet"
   },
-  "line": "16 puzzles: 3 shipped (2 clean, 1 unsolved), 3 waiting, 10 held, $10.16 and 16,687,554 tokens per shipped puzzle",
+  "line": "16 puzzles: 3 shipped (2 clean, 1 unsolved), 3 waiting, 10 held, $10.30 and 16,892,483 tokens per shipped puzzle",
   "cost": {
-   "tokens": 50062662,
-   "hours": 1.35,
-   "dollars": 30.49,
+   "tokens": 50677448,
+   "hours": 1.36,
+   "dollars": 30.9,
    "per_shipped": {
-    "tokens": 16687554.0,
+    "tokens": 16892483.0,
     "hours": 0.45,
     "owner_messages": 0.0,
-    "dollars": 10.16
+    "dollars": 10.3
    },
    "measured": {
     "tasks": 53,
-    "measured": 43,
+    "measured": 44,
     "unmeasured_attempts": 0,
     "floor": true,
-    "says": "dollars measured for 43 of 53 model tasks; for the other 10, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
+    "says": "dollars measured for 44 of 53 model tasks; for the other 9, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
    }
   }
  }
