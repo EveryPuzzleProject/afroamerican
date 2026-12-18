@@ -100,7 +100,7 @@ D68. Rhode Island. ~ RI
 
 
 Solved, not read: A29, A34, A39, A51, A58, A63, D46, D5
-Called by a person: D40 (Claude for the owner, reading 1); A16 (Claude for the owner, cannot tell); r3c12 (Claude for the owner, typed); r13c14 (Claude for the owner, typed); r8c7 (Claude for the owner, typed); r8c9 (Claude for the owner, typed); A70 (Claude for the owner, reading 1); D23 (Claude for the owner, reading 1)
+Called by a person: D40 (Claude for the owner, reading 1); A16 (Claude for the owner, cannot tell); r3c12 (Claude for the owner, typed); r13c14 (Claude for the owner, typed); r8c7 (the owner, typed); r8c9 (the owner, typed); A70 (Claude for the owner, reading 1); D23 (Claude for the owner, reading 1)
 Typed by hand: r3c12, r13c14, r8c7, r8c9
 Left unreadable by a person: A16
 Publication rule: no Title: the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own (rules/run.json headers_not_printed; afroamerican puzzles.tsv heading column (the same for all sixteen))

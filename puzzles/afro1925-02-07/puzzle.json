@@ -248,6 +248,38 @@
    "tool": "blitz 0.1.0",
    "says": "shipped: afro1925-02-07 (its date's next free letter (pinned in fixes/xdids.tsv)), batch afro-1924-25; edition made, manifest published",
    "state": "shipped"
+  },
+  {
+   "at": "2026-12-18T22:44:15Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: r8c7 typed by the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:44:16Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: r8c9 typed by the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:44:17Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-18T22:44:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as incomplete",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-18T22:44:40Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "reshipped: afro1925-02-07 (the id it shipped with), batch afro-1924-25; edition made, manifest published",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -678,7 +710,7 @@
     "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
    }
   ],
-  "transcription": "sha256:1094c025cc8b6b8a7f8bf6e91d40085d23821e06749277ed9e3c81c281a3b370",
+  "transcription": "sha256:8001185e46bcb40ee5423a13120671dde84d72c2cbf056111a67d84ce0ff5e30",
   "inputs": {
    "readings/1.xd": "sha256:566e74e7c84bffcc0b7e3e24773e52439ebb7ef3fca8bb0ffb2311dcd3c3c588",
    "readings/1.doubts.tsv": "sha256:409a1d8af42e89f3e3d57b8d276bf1520f75ad8f96efe05c17c6ec72fda61794",
@@ -686,25 +718,66 @@
    "readings/2.doubts.tsv": "sha256:1f2fc96ada8098c2482b21f35d52cb5c14650fdfd4d46334fd4e150cd55ed0de",
    "compare.json": "sha256:e817cc1f17cbd8301948b03b080be5214a5c8368ec483667fd62a66285604d77",
    "trace.json": "sha256:f34abb9a0b2d9d919c185af40bdc02685377a11c8c5e0cbdddcf3c031326bea3",
-   "checks.json": "sha256:20a0d7c587990a92e1606b5249cfa8d2e6d8c0f70df9fa16bf8797faa4ead2b1",
-   "calls.jsonl": "sha256:7752aafaf8ae66aafb82abe058184889b921b089b8557d5501fd0270dbfbca0a",
+   "checks.json": "sha256:d7050058140e4aa4f5e5f39e10cfc2404f3622c3d6a05bd1e6705e11a9338f75",
+   "calls.jsonl": "sha256:456658ea05c654f6daa38198acf43e9ded9a14dc197d29796065e977878cdbae",
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
  },
  "pages_provenance_only_since": {
   "sha256:fbcfb8885f85cc5823ebd786533a3617f2ade8f552f91ff3160a46ed98c8c5e0": "sha256:b10b6e3658193ccbaf8b071b95b895f50d60dce6fcd2e9604899d5e85ffa6522"
  },
- "ships": [],
+ "ships": [
+  {
+   "version": "ship/1",
+   "at": "2026-12-18T22:15:37Z",
+   "xdid": "afro1925-02-07",
+   "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+   "batch": "afro-1924-25",
+   "xd": "xd/afro1925-02-07.xd",
+   "xd_sha256": "sha256:015c0b6ae66a39bcf8ca01a32a50a971af2791b0a482b15f8885bb9b6d31554d",
+   "xd_fp": "50cac647382f",
+   "transcription": "sha256:1094c025cc8b6b8a7f8bf6e91d40085d23821e06749277ed9e3c81c281a3b370",
+   "headers": [
+    {
+     "header": "Date",
+     "value": "1925-02-07",
+     "from": "puzzle.json issue (the harvest's issue date)"
+    }
+   ],
+   "edition": {
+    "status": "made",
+    "path": "edition/afro1925-02-07.xd",
+    "sha256": "f3cd66443fe7d3185eee1f57fbc46fae6e8d5486533603728f87fccad6ea9504",
+    "held": [],
+    "kinds": [
+     "title"
+    ]
+   },
+   "manifest": {
+    "status": "published",
+    "why": "",
+    "updated_at": "2026-12-18"
+   },
+   "tools": {
+    "blitz": "blitz 0.1.0+gede1fff",
+    "ship": "ship/1",
+    "decide": "decide/7",
+    "trace": "xword-ocr==1.0.1",
+    "edition": "ab7a89c76d3dfafb"
+   },
+   "grade": "incomplete"
+  }
+ ],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-18T22:15:37Z",
+  "at": "2026-12-18T22:44:39Z",
   "xdid": "afro1925-02-07",
-  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "xdid_from": "the id it shipped with",
   "batch": "afro-1924-25",
   "xd": "xd/afro1925-02-07.xd",
   "xd_sha256": "sha256:015c0b6ae66a39bcf8ca01a32a50a971af2791b0a482b15f8885bb9b6d31554d",
   "xd_fp": "50cac647382f",
-  "transcription": "sha256:1094c025cc8b6b8a7f8bf6e91d40085d23821e06749277ed9e3c81c281a3b370",
+  "transcription": "sha256:8001185e46bcb40ee5423a13120671dde84d72c2cbf056111a67d84ce0ff5e30",
   "headers": [
    {
     "header": "Date",
