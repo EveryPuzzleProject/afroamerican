@@ -3,17 +3,17 @@ Feature: THIS WEEK'S AFRO'S CROSSWORD PUZZLE
 
 #SHAMES#COOPER#
 L#ARENA#ORGAN#C
-AS#M#AH#DI#?#TO
+AS#M#AH#DI#Y#TO
 STY#SCALDED#BOY
 SA#P#TROLL#S#NO
 ELIAS#ACE#SPRIT
 SETTLE#K#APIECE
-###HEN?E?SON###
+###HENDERSON###
 STOWED#R#PONDER
 CARAT#EMS#LEAVE
 AX#Y#TRAPS#R#EG
 LEG#TURNIPS#ERR
-PS#M#MA#CO#B#?E
+PS#M#MA#CO#B#YE
 E#HURON#ERROR#T
 #REGARD#STRAIT#
 
@@ -22,6 +22,7 @@ A1. Makes ashamed. ~ SHAMES
 A7. Principal. ~ COOPER
 A13. Place where combats are fought. ~ ARENA
 A14. Musical instrument. ~ ORGAN
+A16. [unreadable] ~ AS
 A18. Word meaning "Is that so?" ~ AH
 A19. Prefix meaning "Twice." ~ DI
 A20. Toward. ~ TO
@@ -36,7 +37,7 @@ A33. Playing card. ~ ACE
 A34. A spar on a boat for raising one of the sails. ~ SPRIT
 A36. Marry and establish a home. ~ SETTLE
 A38. To or for each. ~ APIECE
-A39. Teacher at School No. 100. ~ HEN?E?SON
+A39. Teacher at School No. 100. ~ HENDERSON
 A40. Packed away. ~ STOWED
 A43. Think about;- weigh mentally. ~ PONDER
 A47. Weight for measuring jewels. ~ CARAT
@@ -51,7 +52,7 @@ A57. To make a mistake. ~ ERR
 A58. At the bottom of a letter. ~ PS
 A60. Mother. ~ MA
 A61. Combany ~ CO
-A63. Old fashioned pronoun. ~ ?E
+A63. Old fashioned pronoun. ~ YE
 A64. One of the Great Lakes. ~ HURON
 A66. Mistake. ~ ERROR
 A69. Attention; respect. ~ REGARD
@@ -65,7 +66,7 @@ D6. Desert in Northern Africa. ~ SAHARA
 D7. To pet or pamper. ~ CODDLE
 D8. large bay window. ~ ORIEL
 D9. King of Bashan mentioned in the Bible. ~ OG
-D10. To settle a bill. ~ PA?
+D10. To settle a bill. ~ PAY
 D11. Half an "em". ~ EN
 D12. Young ladies. ~ LASSES
 D15. Prarie wolf. ~ COYOTE
@@ -84,7 +85,7 @@ D40. Part of the head on which hair grows. (Plaural). ~ SCALPE
 D41. Money paid yearly by property owners. ~ TAXES
 D42. Either. ~ OR
 D44. Abbreviation for "deputy adjutant." ~ DA
-D45. Each for all. ~ EVER?
+D45. Each for all. ~ EVERY
 D46. To feel sorry for. ~ REGRET
 D48. To go somewhere for someone. ~ ERRAND
 D49. Things like pepper, cinnamon, nutmegs, etc. ~ SPICES
@@ -99,5 +100,8 @@ D68. Rhode Island. ~ RI
 
 
 Solved, not read: A29, A34, A39, A51, A58, A63, D46, D5
+Called by a person: D40 (Claude for the owner, reading 1); A16 (Claude for the owner, cannot tell); r3c12 (Claude for the owner, typed); r13c14 (Claude for the owner, typed); r8c7 (the owner, typed); r8c9 (the owner, typed); A70 (Claude for the owner, reading 1); D23 (Claude for the owner, reading 1)
+Typed by hand: r3c12, r13c14, r8c7, r8c9
+Left unreadable by a person: A16
 Publication rule: no Title: the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own (rules/run.json headers_not_printed; afroamerican puzzles.tsv heading column (the same for all sixteen))
 Publication rule: no Author: the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either (rules/run.json headers_not_printed; afroamerican puzzles.tsv credit column (empty for 12 of 16))

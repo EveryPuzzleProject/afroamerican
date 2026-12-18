@@ -2,17 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-13T18:50:29Z",
+ "made": "2026-12-18T22:14:17Z",
  "inputs": {
   "readings/1.xd": "sha256:f4e237f745860b9fa29a6922c9e79bb51f352aace3cf09cc150594a1989fced7",
   "readings/2.xd": "sha256:56d99253b5557cb6a5e2e33a62ee9f9047050cb7063bfb75c05f7e5bd534c406",
   "compare.json": "sha256:da27f6b9484b5b05dd01d735ed575e091d0169023169dd53d80b6f85a14dbc00",
-  "calls.jsonl": "sha256:0728dfa5cd671a225daa376c15150633adc63b9bb369eaba7b24ff5ae8b8f75c",
-  "puzzle.json#pages": "sha256:8d842f3a098a3bfbbd2f27aa89afdc3746db49a42c8098c3858606bddcbaddc6"
+  "calls.jsonl": "sha256:6bc4d3015cf79885472060ecc336639a6b1e7d9127fa9c616bbdea55460a13b1",
+  "puzzle.json#pages": "sha256:dc664f6409fcd61e8cfbb78366face32613c79c8936b00ecd0ec53539e06383a",
+  "trace.json": "sha256:9262a043795f021c489b2202eec2b5d29828ad8b9577e84c17b877ed99506f1c"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 6,
- "failed": 2,
+ "passed": 7,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -32,8 +33,8 @@
   },
   {
    "code": "labels-match",
-   "ok": false,
-   "says": "79 clues for 80 slots; no clue for A29"
+   "ok": true,
+   "says": "80 clues for 80 slots"
   },
   {
    "code": "no-text-twice",

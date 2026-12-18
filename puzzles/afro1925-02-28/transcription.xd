@@ -31,6 +31,7 @@ A23. Eagles ~ ERNES
 A25. Fate ~ DOOM
 A27. Place oneself ~ SIT
 A28. One of the three forms of matter ~ GAS
+A29. [unreadable] ~ VIA
 A30. To engrave ~ ETCH
 A32. Virtuous ~ MORAL
 A34. Pinochle term ~ MELD
@@ -102,5 +103,7 @@ D70. French article ~ LE
 
 Solved, not read: D9
 Settled by a model, from sight: Feature
+Called by a person: A59 (Claude for the owner, reading 1); A29 (Claude for the owner, cannot tell)
+Left unreadable by a person: A29
 Publication rule: no Title: the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own (rules/run.json headers_not_printed; afroamerican puzzles.tsv heading column (the same for all sixteen))
 Publication rule: no Author: the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either (rules/run.json headers_not_printed; afroamerican puzzles.tsv credit column (empty for 12 of 16))

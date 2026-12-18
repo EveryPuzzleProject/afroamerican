@@ -80,7 +80,7 @@
   }
  },
  "batches": [],
- "state": "waiting",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T18:36:28Z",
@@ -171,39 +171,61 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 2 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-18T22:14:17Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): A59 reading by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:17Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): A29 cannot tell by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:17Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-18T22:14:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as incomplete",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-18T22:15:38Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: afro1925-02-28 (its date's next free letter (pinned in fixes/xdids.tsv)), batch afro-1924-25; edition made, manifest published",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/6",
-  "decision": "wait",
-  "grade": null,
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "incomplete",
   "held": [],
-  "waits": [
-   "check labels-match: 79 clues for 80 slots; no clue for A29",
-   "clue:A59: reading 2 proposes 'African' be corrected to 'American' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
-  ],
+  "waits": [],
   "solved_not_read": [
    "clue:D9"
   ],
   "settled_by_model": [
    "header:Feature"
   ],
-  "called_by_person": [],
+  "called_by_person": [
+   "clue:A29",
+   "clue:A59"
+  ],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [],
-  "misprints_waiting": [
-   {
-    "value": "clue:A59",
-    "printed": "African",
-    "meant": "American",
-    "by": "reading 2",
-    "why": "misprint? llama is South American",
-    "class": "the printed word is a real spelling",
-    "applies": false,
-    "unconfirmed": false
-   }
-  ],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -298,12 +320,7 @@
     "why": "pencil/ink stroke across this square in the key"
    }
   ],
-  "waits_on": [
-   {
-    "value": "clue:A59",
-    "why": "reading 2 proposes 'African' be corrected to 'American' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c2": 1,
    "r1c3": 2,
@@ -392,7 +409,7 @@
     "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
    }
   ],
-  "transcription": "sha256:3ea3df109aaf06a5eba51e8d259293fe77b3a38902158e746226031eb715fff4",
+  "transcription": "sha256:069c074a34135b7aa3fa938184b011a19d23d6bdfe34b296d1621dbf7156c10b",
   "inputs": {
    "readings/1.xd": "sha256:f4e237f745860b9fa29a6922c9e79bb51f352aace3cf09cc150594a1989fced7",
    "readings/1.doubts.tsv": "sha256:e267983d49ea1b13398c8ac085e51013ba22519715acc6d7a1f5b5b42adca2f7",
@@ -400,9 +417,50 @@
    "readings/2.doubts.tsv": "sha256:ca662eb5e01333b1e0fa1ec47a354b0a505584c38b93adf88a572daa9ade0496",
    "compare.json": "sha256:da27f6b9484b5b05dd01d735ed575e091d0169023169dd53d80b6f85a14dbc00",
    "trace.json": "sha256:9262a043795f021c489b2202eec2b5d29828ad8b9577e84c17b877ed99506f1c",
-   "checks.json": "sha256:f820f63d54ea9201aed339c659535fc90e4eff44c6a87fce71462955cd4820ca",
-   "calls.jsonl": "sha256:0728dfa5cd671a225daa376c15150633adc63b9bb369eaba7b24ff5ae8b8f75c",
+   "checks.json": "sha256:1dd8caeff9385e3cb35402ee098a85a5c0cd9c29b9dda7e9368ad659ba0cac32",
+   "calls.jsonl": "sha256:6bc4d3015cf79885472060ecc336639a6b1e7d9127fa9c616bbdea55460a13b1",
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-18T22:15:38Z",
+  "xdid": "afro1925-02-28",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "afro-1924-25",
+  "xd": "xd/afro1925-02-28.xd",
+  "xd_sha256": "sha256:6690973e969430a99fa41aab34830c9d8277246999399ecba9e40bb38cb59111",
+  "xd_fp": "b1512e3dfea1",
+  "transcription": "sha256:069c074a34135b7aa3fa938184b011a19d23d6bdfe34b296d1621dbf7156c10b",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1925-02-28",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/afro1925-02-28.xd",
+   "sha256": "7154140e606fc575fcb42a63b2930f1f5621f5a4d7f8eed6b00788090d0e0b36",
+   "held": [],
+   "kinds": [
+    "title"
+   ]
+  },
+  "manifest": {
+   "status": "published",
+   "why": "",
+   "updated_at": "2026-12-18"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gede1fff",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "ab7a89c76d3dfafb"
+  },
+  "grade": "incomplete"
  }
 }
