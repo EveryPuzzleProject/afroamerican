@@ -1,12 +1,12 @@
 {
  "_about": "blitz edition: what each puzzle's edition (edition/<xdid>.xd) was made from, so it is made again only when that changes. Format: blitz design/ship.md, \"The edition\".",
- "version": "9327091f78c4763e",
+ "version": "ab7a89c76d3dfafb",
  "puzzles": {
   "afro1925-01-24": {
    "status": "made",
-   "inputs_sha256": "70b9c56055a5076aa249cdb79252e4a35f39182301174e1e2413e86984667d6c",
+   "inputs_sha256": "ebe0b7379c678369f149dbcefd624481e28b80ae250fbd0afd8e7cb95e850c34",
    "inputs": {
-    "version": "9327091f78c4763e",
+    "version": "ab7a89c76d3dfafb",
     "transcription_sha256": "585b7caffda8a81d9d45b5356e3013cd22a5fd9d127b3bcec5cf101be6367983",
     "marks": [
      [
@@ -27,7 +27,7 @@
    },
    "marks_from": "provenance.jsonl",
    "notes_from": "no Notes rule recorded: the default (intro, instructions)",
-   "made_at": "2026-12-13",
+   "made_at": "2026-12-18",
    "held": [],
    "corrections": [
     {
@@ -55,9 +55,9 @@
   },
   "afro1925-03-14": {
    "status": "made",
-   "inputs_sha256": "b4d3c71743af90004c42f90670cd3e634c6b0a3e225b927d2cccd9ea85728200",
+   "inputs_sha256": "3d2ccefa1c85a57b2a6d9e002edc7029de1de789a269383cdb56bd0e8fdbc013",
    "inputs": {
-    "version": "8d820ad0b83aec4b",
+    "version": "ab7a89c76d3dfafb",
     "transcription_sha256": "da37dcdcb22479fdb72de8907c7ea8cc45bf4a7e7358b8cc6c1f852f7c72db5a",
     "marks": [
      [
@@ -78,7 +78,7 @@
    },
    "marks_from": "provenance.jsonl",
    "notes_from": "no Notes rule recorded: the default (intro, instructions)",
-   "made_at": "2026-12-13",
+   "made_at": "2026-12-18",
    "held": [],
    "corrections": [
     {
@@ -106,9 +106,9 @@
   },
   "afro1925-03-28": {
    "status": "made",
-   "inputs_sha256": "2df1012528d1ba5c81c43252253725526abfb9bd65de3c7093f3407c70c6872f",
+   "inputs_sha256": "971a04478684b41c52d3428c8b12beed0f1d6317debb8d4e77ce4399934ae12f",
    "inputs": {
-    "version": "9327091f78c4763e",
+    "version": "ab7a89c76d3dfafb",
     "transcription_sha256": "15aeb86823152a5ae774a764f33b6b5b027f0df4b788dfe91ed28c3546dbba21",
     "marks": [
      [
@@ -129,7 +129,7 @@
    },
    "marks_from": "provenance.jsonl",
    "notes_from": "no Notes rule recorded: the default (intro, instructions)",
-   "made_at": "2026-12-13",
+   "made_at": "2026-12-18",
    "held": [],
    "corrections": [
     {
