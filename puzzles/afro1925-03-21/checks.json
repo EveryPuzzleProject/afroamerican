@@ -2,13 +2,13 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-13T19:50:16Z",
+ "made": "2026-12-18T22:14:18Z",
  "inputs": {
   "readings/1.xd": "sha256:d8132593d35d77a3d45b95cb2cda9dbc35293a658373951cfc5f11f76632f457",
   "readings/2.xd": "sha256:bff42bd7c295d7e5d165773dc015456dc64069ea742f348d37ec9777b3b14413",
   "compare.json": "sha256:797d6a6aab01522a8336f8f0cf76bbcf7bd7c980d6d23b70356660e2f9712bc3",
-  "calls.jsonl": "sha256:b6a86314f7b15a0c18c902e76a617a0313dc43b1f49df912de8b9c813d30efed",
-  "puzzle.json#pages": "sha256:3abcd3930d71358adbd8e2c24cfc2c64a3b67c3c3f5d2f9e08aaf41bffd28629",
+  "calls.jsonl": "sha256:80f431ca3734c281aa7e0c76199312e34f9739428d2014bba83fce78695e99bc",
+  "puzzle.json#pages": "sha256:708c1e08b6780d53240b6c3da674baeaa1b25bae424761bf069da8e9c89d2c02",
   "trace.json": "sha256:e110da28ffe33ba791c426a7e8f146bd6f7db4a63c0fbc1610c396dd0f5dee93"
  },
  "of": "the merge of readings 1 and 2 with the calls",

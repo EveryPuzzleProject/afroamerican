@@ -2,18 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-13T21:45:25Z",
+ "made": "2026-12-18T22:14:15Z",
  "inputs": {
   "readings/1.xd": "sha256:566e74e7c84bffcc0b7e3e24773e52439ebb7ef3fca8bb0ffb2311dcd3c3c588",
   "readings/2.xd": "sha256:5c133ed502ad6dad9b48fe42123bf3afb162f49ae8a9ac8715ceedd667f310f1",
   "compare.json": "sha256:e817cc1f17cbd8301948b03b080be5214a5c8368ec483667fd62a66285604d77",
-  "calls.jsonl": null,
+  "calls.jsonl": "sha256:7752aafaf8ae66aafb82abe058184889b921b089b8557d5501fd0270dbfbca0a",
   "puzzle.json#pages": "sha256:b10b6e3658193ccbaf8b071b95b895f50d60dce6fcd2e9604899d5e85ffa6522",
   "trace.json": "sha256:f34abb9a0b2d9d919c185af40bdc02685377a11c8c5e0cbdddcf3c031326bea3"
  },
- "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
- "passed": 5,
- "failed": 3,
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 7,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -28,13 +28,13 @@
   },
   {
    "code": "squares-known",
-   "ok": false,
-   "says": "4 square(s) not read ('?')"
+   "ok": true,
+   "says": "every letter square read"
   },
   {
    "code": "labels-match",
-   "ok": false,
-   "says": "77 clues for 78 slots; no clue for A16"
+   "ok": true,
+   "says": "78 clues for 78 slots"
   },
   {
    "code": "no-text-twice",

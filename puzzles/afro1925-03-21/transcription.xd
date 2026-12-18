@@ -129,5 +129,6 @@ D85. By word of mouth ~ ....
 
 Solved, not read: D68
 Settled by a model, from sight: D2
+Called by a person: D81 (Claude for the owner, reading 1)
 Publication rule: no Title: the paper printed only its weekly heading, 'This Week's Afro's Crossword Puzzle', the same every week (the readers record it as Feature); no puzzle had a title of its own (rules/run.json headers_not_printed; afroamerican puzzles.tsv heading column (the same for all sixteen))
 Publication rule: no Author: the six '(Copyright, 1925.)' puzzles print no credit, and six of the ten home-made ones none either (rules/run.json headers_not_printed; afroamerican puzzles.tsv credit column (empty for 12 of 16))

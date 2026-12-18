@@ -68,7 +68,7 @@
   "unsolved": "said to read it unsolved by Claude for the owner: 2026-12-13: the owner's rule for this batch, applied here: \"you can leave key-less puzzles unsolved; we can fill in the keys later\"; its key is added when found"
  },
  "batches": [],
- "state": "waiting",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T18:36:28Z",
@@ -172,23 +172,49 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "labels brought to the records they quote, as they stand: located_by.unsolved (was: a person said to read it unsolved (owner): 2026-12-13: read it unsolved; its key is added when found)"
+  },
+  {
+   "at": "2026-12-18T22:14:18Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): D81 reading by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:18Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-18T22:14:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as unsolved",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-18T22:15:39Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: afro1925-03-21 (its date's next free letter (pinned in fixes/xdids.tsv)), batch afro-1924-25; edition made, manifest published",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/6",
-  "decision": "wait",
-  "grade": null,
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "unsolved",
   "held": [],
-  "waits": [
-   "clue:D81: reading 1 proposes 'winds' be corrected to 'wings' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
-  ],
+  "waits": [],
   "solved_not_read": [
    "clue:D68"
   ],
   "settled_by_model": [
    "clue:D2"
   ],
-  "called_by_person": [],
+  "called_by_person": [
+   "clue:D81"
+  ],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [
@@ -203,18 +229,7 @@
     "unconfirmed": true
    }
   ],
-  "misprints_waiting": [
-   {
-    "value": "clue:D81",
-    "printed": "winds",
-    "meant": "wings",
-    "by": "reading 1",
-    "why": "misprint? blurred; read as winds",
-    "class": "the printed word is a real spelling",
-    "applies": false,
-    "unconfirmed": false
-   }
-  ],
+  "misprints_waiting": [],
   "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
@@ -300,12 +315,7 @@
     "why": "generic weekly heading over the grid; may be the title rather than a feature name"
    }
   ],
-  "waits_on": [
-   {
-    "value": "clue:D81",
-    "why": "reading 1 proposes 'winds' be corrected to 'wings' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c1": 1,
    "r1c3": 2,
@@ -415,7 +425,7 @@
     "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
    }
   ],
-  "transcription": "sha256:8ea590de34b36e06e1d8f4267cce0c1188ae6249e0f670332f227966f5814748",
+  "transcription": "sha256:920384ede042e0f17babc22d06a7ddcd57472975086fa9dcbd206bcbe51e27cd",
   "inputs": {
    "readings/1.xd": "sha256:d8132593d35d77a3d45b95cb2cda9dbc35293a658373951cfc5f11f76632f457",
    "readings/1.doubts.tsv": "sha256:5fe43c3c05a9119fc1d56eb04a120d59982ced7a15fcf54b5d95dcc1422b4df4",
@@ -423,9 +433,51 @@
    "readings/2.doubts.tsv": "sha256:8f41bcf240931daa031b1435668bdbaf0dbc62d3d345c81c7787d5a80521ebe1",
    "compare.json": "sha256:797d6a6aab01522a8336f8f0cf76bbcf7bd7c980d6d23b70356660e2f9712bc3",
    "trace.json": "sha256:e110da28ffe33ba791c426a7e8f146bd6f7db4a63c0fbc1610c396dd0f5dee93",
-   "checks.json": "sha256:9582f6503a2ef4543542eecab086678657fea63894d2b4a03ec59d218abf2088",
-   "calls.jsonl": "sha256:b6a86314f7b15a0c18c902e76a617a0313dc43b1f49df912de8b9c813d30efed",
+   "checks.json": "sha256:1a268745bfebc7bf2fea5f3424e8801d34ff85a926e896890a66295a43600809",
+   "calls.jsonl": "sha256:80f431ca3734c281aa7e0c76199312e34f9739428d2014bba83fce78695e99bc",
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-18T22:15:39Z",
+  "xdid": "afro1925-03-21",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "afro-1924-25",
+  "xd": "xd/afro1925-03-21.xd",
+  "xd_sha256": "sha256:0b7a58d1b5f56833ed9563a98f2fb64899105c300b137d51c6dc0c3078dbc9ad",
+  "xd_fp": "5d258ac5ce1f",
+  "transcription": "sha256:920384ede042e0f17babc22d06a7ddcd57472975086fa9dcbd206bcbe51e27cd",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1925-03-21",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/afro1925-03-21.xd",
+   "sha256": "ac35e58551758d59a07f69f95a188e9af86191a7123b6593d384e40ce9049387",
+   "held": [],
+   "kinds": [
+    "title",
+    "misprint"
+   ]
+  },
+  "manifest": {
+   "status": "published",
+   "why": "",
+   "updated_at": "2026-12-18"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gede1fff",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "ab7a89c76d3dfafb"
+  },
+  "grade": "unsolved"
  }
 }

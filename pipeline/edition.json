@@ -53,6 +53,74 @@
    },
    "edition_sha256": "2f5027b92f40dfed94ef90f9ce51276fd8526cf2747a43e3ccf03f562709d91e"
   },
+  "afro1925-02-07": {
+   "status": "made",
+   "inputs_sha256": "050b775495fd32a33ed163efcfce60c3c5ba3ac1112df61f55e1d82978238e5a",
+   "inputs": {
+    "version": "ab7a89c76d3dfafb",
+    "transcription_sha256": "015c0b6ae66a39bcf8ca01a32a50a971af2791b0a482b15f8885bb9b6d31554d",
+    "marks": [],
+    "evidence": [],
+    "unrecorded": false,
+    "declines": [],
+    "notes_rule": [
+     "intro",
+     "instructions"
+    ],
+    "printed": [],
+    "key_corrections": []
+   },
+   "marks_from": "provenance.jsonl",
+   "notes_from": "no Notes rule recorded: the default (intro, instructions)",
+   "made_at": "2026-12-18",
+   "held": [],
+   "corrections": [],
+   "declined": [],
+   "notes": [],
+   "kinds": [
+    "title"
+   ],
+   "title": {
+    "text": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "from": "feature",
+    "feature": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE"
+   },
+   "edition_sha256": "f3cd66443fe7d3185eee1f57fbc46fae6e8d5486533603728f87fccad6ea9504"
+  },
+  "afro1925-02-28": {
+   "status": "made",
+   "inputs_sha256": "16b895a31569c2ebf1c61451ff35ce77e46dc424e7c9540a0396b4425134ed53",
+   "inputs": {
+    "version": "ab7a89c76d3dfafb",
+    "transcription_sha256": "6690973e969430a99fa41aab34830c9d8277246999399ecba9e40bb38cb59111",
+    "marks": [],
+    "evidence": [],
+    "unrecorded": false,
+    "declines": [],
+    "notes_rule": [
+     "intro",
+     "instructions"
+    ],
+    "printed": [],
+    "key_corrections": []
+   },
+   "marks_from": "provenance.jsonl",
+   "notes_from": "no Notes rule recorded: the default (intro, instructions)",
+   "made_at": "2026-12-18",
+   "held": [],
+   "corrections": [],
+   "declined": [],
+   "notes": [],
+   "kinds": [
+    "title"
+   ],
+   "title": {
+    "text": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "from": "feature",
+    "feature": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE"
+   },
+   "edition_sha256": "7154140e606fc575fcb42a63b2930f1f5621f5a4d7f8eed6b00788090d0e0b36"
+  },
   "afro1925-03-14": {
    "status": "made",
    "inputs_sha256": "3d2ccefa1c85a57b2a6d9e002edc7029de1de789a269383cdb56bd0e8fdbc013",
@@ -103,6 +171,57 @@
     "feature": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE"
    },
    "edition_sha256": "bc91cf883662ccda44f8d7c981521757ce23afd2cc0d736f664fbdfbfc6263f3"
+  },
+  "afro1925-03-21": {
+   "status": "made",
+   "inputs_sha256": "45df39de47e90b361dd45db81db94cc9850d05823cd27af4969068ea6db4f06f",
+   "inputs": {
+    "version": "ab7a89c76d3dfafb",
+    "transcription_sha256": "0b7a58d1b5f56833ed9563a98f2fb64899105c300b137d51c6dc0c3078dbc9ad",
+    "marks": [
+     [
+      "clue:D4",
+      "Halg",
+      "Half"
+     ]
+    ],
+    "evidence": [],
+    "unrecorded": false,
+    "declines": [],
+    "notes_rule": [
+     "intro",
+     "instructions"
+    ],
+    "printed": [],
+    "key_corrections": []
+   },
+   "marks_from": "provenance.jsonl",
+   "notes_from": "no Notes rule recorded: the default (intro, instructions)",
+   "made_at": "2026-12-18",
+   "held": [],
+   "corrections": [
+    {
+     "key": "clue:D4",
+     "printed": "Halg",
+     "meant": "Half",
+     "by": "reading 1's doubt: misprint? letter after \"Hal\" looks like g",
+     "done": "applied",
+     "note": "D4 is printed 'Halg'; corrected to 'Half' (proposed by a reader; no person has confirmed it).",
+     "kind": "proposed by a reader, unconfirmed"
+    }
+   ],
+   "declined": [],
+   "notes": [],
+   "kinds": [
+    "title",
+    "misprint"
+   ],
+   "title": {
+    "text": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE",
+    "from": "feature",
+    "feature": "THIS WEEK'S AFRO'S CROSSWORD PUZZLE"
+   },
+   "edition_sha256": "ac35e58551758d59a07f69f95a188e9af86191a7123b6593d384e40ce9049387"
   },
   "afro1925-03-28": {
    "status": "made",
