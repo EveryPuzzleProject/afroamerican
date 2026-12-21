@@ -186,6 +186,12 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g1 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: hand-ruled grid the finder cannot see; corners and size read off the page, black squares from the pixels (owner, 2026-12-13: read these yourself, no general finder)) stage, record ?): its quad's bounding box, grid s0-L000-g1 9x9)"
+  },
+  {
+   "at": "2026-12-18T21:58:30Z",
+   "step": "edition",
+   "tool": "blitz 0.1.0",
+   "says": "afro1925-01-24: manifest held → published; edition made"
   }
  ],
  "decision": {
@@ -417,8 +423,8 @@
    ]
   },
   "manifest": {
-   "status": "held",
-   "why": "not-published: the edition of the batch afro-1924-25 has not been published",
+   "status": "published",
+   "why": "",
    "updated_at": "2026-12-13"
   },
   "tools": {

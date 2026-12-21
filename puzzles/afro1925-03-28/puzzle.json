@@ -179,6 +179,12 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "labels brought to the records they quote, as they stand: located_by.unsolved (was: a person said to read it unsolved (owner): 2026-12-13: read it unsolved; its key is added when found)"
+  },
+  {
+   "at": "2026-12-18T21:58:30Z",
+   "step": "edition",
+   "tool": "blitz 0.1.0",
+   "says": "afro1925-03-28: manifest held → published; edition made"
   }
  ],
  "decision": {
@@ -509,8 +515,8 @@
    ]
   },
   "manifest": {
-   "status": "held",
-   "why": "not-published: the edition of the batch afro-1924-25 has not been published",
+   "status": "published",
+   "why": "",
    "updated_at": "2026-12-13"
   },
   "tools": {

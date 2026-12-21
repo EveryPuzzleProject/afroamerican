@@ -84,7 +84,7 @@
   }
  },
  "batches": [],
- "state": "waiting",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T19:15:12Z",
@@ -180,27 +180,114 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 12 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-18T22:14:14Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): D40 reading by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:14Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): A16 cannot tell by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:15Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): r3c12 typed by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:15Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): r13c14 typed by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:15Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): r8c7 typed by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:15Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): r8c9 typed by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:15Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): A70 reading by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:15Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: \"Settle them\" (answering whether Claude should settle the three waiting Afro puzzles itself): D23 reading by Claude for the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:14:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-18T22:14:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as incomplete",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-18T22:15:38Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: afro1925-02-07 (its date's next free letter (pinned in fixes/xdids.tsv)), batch afro-1924-25; edition made, manifest published",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-18T22:44:15Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: r8c7 typed by the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:44:16Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with Claude, 2026-12-18: r8c9 typed by the owner (person)"
+  },
+  {
+   "at": "2026-12-18T22:44:17Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-18T22:44:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as incomplete",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-18T22:44:40Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "reshipped: afro1925-02-07 (the id it shipped with), batch afro-1924-25; edition made, manifest published",
+   "state": "shipped"
   }
  ],
  "decision": {
   "version": "decide/7",
-  "decision": "wait",
-  "grade": null,
+  "decision": "ship",
+  "grade": "incomplete",
   "held": [],
-  "waits": [
-   "clue:D40: the readings differ (the text's box is loose)",
-   "cell:r8c7: reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
-   "cell:r8c9: reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
-   "cell:r3c12: reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)",
-   "cell:r13c14: reading 1 guessed “?” (key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed)",
-   "cell:r8c7: reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
-   "cell:r8c9: reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
-   "cell:r3c12: reading 2 guessed “?” (key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter)",
-   "cell:r13c14: reading 2 guessed “?” (key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key)",
-   "check squares-known: 4 square(s) not read ('?')",
-   "check labels-match: 77 clues for 78 slots; no clue for A16",
-   "no box on the page for 2 clue(s): A70, D23"
-  ],
+  "waits": [],
   "solved_not_read": [
    "clue:A29",
    "clue:A34",
@@ -212,16 +299,28 @@
    "clue:D5"
   ],
   "settled_by_model": [],
-  "called_by_person": [],
-  "typed": [],
+  "called_by_person": [
+   "cell:r13c14",
+   "cell:r3c12",
+   "cell:r8c7",
+   "cell:r8c9",
+   "clue:A16",
+   "clue:A70",
+   "clue:D23",
+   "clue:D40"
+  ],
+  "typed": [
+   "cell:r13c14",
+   "cell:r3c12",
+   "cell:r8c7",
+   "cell:r8c9"
+  ],
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
   "key_letters_from_sense": [],
   "marked_wrong": [],
-  "unsettled": [
-   "clue:D40"
-  ],
+  "unsettled": [],
   "doubts": [
    {
     "value": "cell:r8c7",
@@ -524,63 +623,7 @@
     "why": "first digit of the number smudged; 'draks' as printed"
    }
   ],
-  "waits_on": [
-   {
-    "value": "clue:D40",
-    "why": "the readings differ (the text's box is loose)",
-    "kind": "differ"
-   },
-   {
-    "value": "cell:r8c7",
-    "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
-    "kind": "guess"
-   },
-   {
-    "value": "cell:r8c9",
-    "why": "reading 1 guessed “?” (no key letter: 39 Across not in the printed key list; no down word crosses this square)",
-    "kind": "guess"
-   },
-   {
-    "value": "cell:r3c12",
-    "why": "reading 1 guessed “?” (key prints 10 Down as 'Pa.' for a 3-square slot; third letter not printed)",
-    "kind": "guess"
-   },
-   {
-    "value": "cell:r13c14",
-    "why": "reading 1 guessed “?” (key prints 45 Down as 'Ever' for a 5-square slot and has no 63 Across; last letter not printed)",
-    "kind": "guess"
-   },
-   {
-    "value": "cell:r8c7",
-    "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
-    "kind": "guess"
-   },
-   {
-    "value": "cell:r8c9",
-    "why": "reading 2 guessed “?” (A39 not in the printed key; square has no down word, so no key letter)",
-    "kind": "guess"
-   },
-   {
-    "value": "cell:r3c12",
-    "why": "reading 2 guessed “?” (key prints D10 as 'Pa.' (2 letters) for a 3-square slot; single-square across, no other key letter)",
-    "kind": "guess"
-   },
-   {
-    "value": "cell:r13c14",
-    "why": "reading 2 guessed “?” (key prints D45 as 'Ever' (4 letters) for a 5-square slot; A63 not in key)",
-    "kind": "guess"
-   },
-   {
-    "value": "clue:A70",
-    "why": "no box on the page",
-    "kind": "nobox"
-   },
-   {
-    "value": "clue:D23",
-    "why": "no box on the page",
-    "kind": "nobox"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c2": 1,
    "r1c3": 2,
@@ -667,7 +710,7 @@
     "source": "afroamerican puzzles.tsv credit column (empty for 12 of 16)"
    }
   ],
-  "transcription": "sha256:4f2731edc44601111740525d5c7bbab8a850e8e5a447d2f587085c2c66b1b38c",
+  "transcription": "sha256:8001185e46bcb40ee5423a13120671dde84d72c2cbf056111a67d84ce0ff5e30",
   "inputs": {
    "readings/1.xd": "sha256:566e74e7c84bffcc0b7e3e24773e52439ebb7ef3fca8bb0ffb2311dcd3c3c588",
    "readings/1.doubts.tsv": "sha256:409a1d8af42e89f3e3d57b8d276bf1520f75ad8f96efe05c17c6ec72fda61794",
@@ -675,12 +718,94 @@
    "readings/2.doubts.tsv": "sha256:1f2fc96ada8098c2482b21f35d52cb5c14650fdfd4d46334fd4e150cd55ed0de",
    "compare.json": "sha256:e817cc1f17cbd8301948b03b080be5214a5c8368ec483667fd62a66285604d77",
    "trace.json": "sha256:f34abb9a0b2d9d919c185af40bdc02685377a11c8c5e0cbdddcf3c031326bea3",
-   "checks.json": "sha256:3c2b445566c12044d487b8bb503f78fef5a614d3f6fb089eaa9107accee1949b",
-   "calls.jsonl": null,
+   "checks.json": "sha256:d7050058140e4aa4f5e5f39e10cfc2404f3622c3d6a05bd1e6705e11a9338f75",
+   "calls.jsonl": "sha256:456658ea05c654f6daa38198acf43e9ded9a14dc197d29796065e977878cdbae",
    "../../rules/run.json": "sha256:463096933d5f5cbcf2f75c631b90b7e6876003d58c165ffd61e064f17fee6b43"
   }
  },
  "pages_provenance_only_since": {
   "sha256:fbcfb8885f85cc5823ebd786533a3617f2ade8f552f91ff3160a46ed98c8c5e0": "sha256:b10b6e3658193ccbaf8b071b95b895f50d60dce6fcd2e9604899d5e85ffa6522"
+ },
+ "ships": [
+  {
+   "version": "ship/1",
+   "at": "2026-12-18T22:15:37Z",
+   "xdid": "afro1925-02-07",
+   "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+   "batch": "afro-1924-25",
+   "xd": "xd/afro1925-02-07.xd",
+   "xd_sha256": "sha256:015c0b6ae66a39bcf8ca01a32a50a971af2791b0a482b15f8885bb9b6d31554d",
+   "xd_fp": "50cac647382f",
+   "transcription": "sha256:1094c025cc8b6b8a7f8bf6e91d40085d23821e06749277ed9e3c81c281a3b370",
+   "headers": [
+    {
+     "header": "Date",
+     "value": "1925-02-07",
+     "from": "puzzle.json issue (the harvest's issue date)"
+    }
+   ],
+   "edition": {
+    "status": "made",
+    "path": "edition/afro1925-02-07.xd",
+    "sha256": "f3cd66443fe7d3185eee1f57fbc46fae6e8d5486533603728f87fccad6ea9504",
+    "held": [],
+    "kinds": [
+     "title"
+    ]
+   },
+   "manifest": {
+    "status": "published",
+    "why": "",
+    "updated_at": "2026-12-18"
+   },
+   "tools": {
+    "blitz": "blitz 0.1.0+gede1fff",
+    "ship": "ship/1",
+    "decide": "decide/7",
+    "trace": "xword-ocr==1.0.1",
+    "edition": "ab7a89c76d3dfafb"
+   },
+   "grade": "incomplete"
+  }
+ ],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-18T22:44:39Z",
+  "xdid": "afro1925-02-07",
+  "xdid_from": "the id it shipped with",
+  "batch": "afro-1924-25",
+  "xd": "xd/afro1925-02-07.xd",
+  "xd_sha256": "sha256:015c0b6ae66a39bcf8ca01a32a50a971af2791b0a482b15f8885bb9b6d31554d",
+  "xd_fp": "50cac647382f",
+  "transcription": "sha256:8001185e46bcb40ee5423a13120671dde84d72c2cbf056111a67d84ce0ff5e30",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1925-02-07",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/afro1925-02-07.xd",
+   "sha256": "f3cd66443fe7d3185eee1f57fbc46fae6e8d5486533603728f87fccad6ea9504",
+   "held": [],
+   "kinds": [
+    "title"
+   ]
+  },
+  "manifest": {
+   "status": "published",
+   "why": "",
+   "updated_at": "2026-12-18"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gede1fff",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "ab7a89c76d3dfafb"
+  },
+  "grade": "incomplete"
  }
 }
